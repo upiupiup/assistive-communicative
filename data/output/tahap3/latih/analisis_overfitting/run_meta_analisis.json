@@ -1,0 +1,31 @@
+{
+  "tanggal": "2026-11-16T20:18:08",
+  "tahap": "Tahap 3a1: analisis overfitting pelatihan pertama",
+  "sumber": {
+    "latih": "data/output/tahap3/latih",
+    "uji_coba": "data/output/tahap3/uji_coba/latih",
+    "sidik": "282f759eef5a3e9c"
+  },
+  "data": "hanya data validasi (149 segmen); data uji tidak dipakai",
+  "ringkasan": {
+    "langkah_terpilih": 400,
+    "WER_terpilih": 5.921,
+    "langkah_loss_validasi_terendah": 1200,
+    "loss_validasi_terendah": 0.16175,
+    "segmen_perulangan": [
+      "JARNIR-05_028"
+    ],
+    "WER_uji_coba_terendah": 5.627,
+    "langkah_uji_coba_terendah": 200
+  },
+  "berkas": [
+    "banding_uji_coba.csv",
+    "jadwal_learning_rate.png",
+    "jenis_kesalahan.csv",
+    "jenis_kesalahan.png",
+    "kurva_loss.png",
+    "loss_per_evaluasi.csv",
+    "run_meta_analisis.json",
+    "segmen_perulangan.csv"
+  ]
+}

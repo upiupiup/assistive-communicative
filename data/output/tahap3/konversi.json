@@ -1,0 +1,26 @@
+{
+ "T3": {
+  "nama": "T3",
+  "model_id": "openai/whisper-large-v3",
+  "adapter": "data/output/tahap3/latih/adapter_terbaik",
+  "skala_alpha_per_r": [
+   2.0
+  ],
+  "modul_digabung": 192,
+  "selisih_gabung_maks": 0.0,
+  "hf_mb": 2949.5,
+  "ct2_mb": 2949.1,
+  "n_mels": 128,
+  "detik": 44.8,
+  "langkah_adapter": 400
+ },
+ "dasar": {
+  "nama": "dasar",
+  "model_id": "openai/whisper-large-v3",
+  "adapter": null,
+  "hf_mb": 2949.5,
+  "ct2_mb": 2949.1,
+  "n_mels": 128,
+  "detik": 36.1
+ }
+}

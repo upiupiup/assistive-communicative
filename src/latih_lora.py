@@ -15,7 +15,7 @@ Alur:
    posisi data cukup ditentukan oleh nomor langkah optimizer. Satu langkah optimizer
    mengakumulasi ``akumulasi`` batch; langkah terakhir tiap epoch berisi sisa segmen
    dan loss-nya dirata-rata atas jumlah segmen yang sebenarnya.
-3. Laju belajar naik linear selama ``rasio_pemanasan`` x total langkah, lalu turun
+3. Learning rate naik linear selama ``rasio_pemanasan`` x total langkah, lalu turun
    linear ke nol. Autocast float16 dengan GradScaler.
 4. WER validasi (greedy, tanpa timestamp, tingkat korpus atas seluruh segmen
    validasi) dihitung di langkah 0 sebagai pembanding, tiap ``eval_tiap`` langkah,
@@ -25,9 +25,18 @@ Alur:
    sejauh ini, lalu state lengkap disimpan (adapter, optimizer, scheduler, GradScaler,
    status RNG, langkah, WER terbaik).
 
+Opsi tambahan (Tahap 3 v2). Bila kuncinya tidak ada atau bernilai None, perilakunya
+sama persis dengan pelatihan pertama dan sidik konfigurasinya tidak berubah:
+- ``spec_augment``: {"mask_time_prob": .., "mask_feature_prob": ..} mengaktifkan
+  SpecAugment bawaan Whisper. Masking hanya diterapkan saat ``model.train()``, jadi
+  validasi tetap memakai fitur utuh.
+- ``patience``: pelatihan berhenti dini bila WER validasi tidak lebih rendah dari
+  WER terbaik selama ``patience`` evaluasi berturut-turut. Penjadwal learning rate
+  tetap dihitung atas seluruh rencana langkah; status sesi ditulis ``berhenti_dini``.
+
 Berkas di ``folder`` (kecil, dibawa pulang bila dilatih di server):
 - ``konfigurasi.json``      konfigurasi terkunci beserta rencana langkah
-- ``log_langkah.jsonl``     satu baris per langkah optimizer: loss, laju belajar, norma gradien
+- ``log_langkah.jsonl``     satu baris per langkah optimizer: loss, learning rate (kolom ``laju_belajar``), norma gradien
 - ``log_validasi.jsonl``    satu baris per evaluasi: WER, S, D, I, N, loss validasi, waktu, memori GPU
 - ``validasi_segmen.jsonl`` hipotesis setiap segmen validasi pada setiap evaluasi
 - ``sesi.jsonl``            satu baris per sesi: perangkat, langkah awal dan akhir, durasi
@@ -52,13 +61,21 @@ from pathlib import Path
 import numpy as np
 
 __all__ = ["rencana", "urutan_epoch", "label_ids", "hitung_wer", "wer_korpus", "nilai", "muat_segmen",
-           "muat_model", "fitur_audio", "transkripsi_hf", "baca_jsonl", "jalankan"]
+           "muat_model", "fitur_audio", "transkripsi_hf", "baca_jsonl", "kunci_sidik", "jalankan"]
 
 # Kunci konfigurasi yang tidak boleh berubah setelah pelatihan dimulai (Tabel 3.6).
 KUNCI_TERKUNCI = ["model_id", "lora", "laju_belajar", "epoch", "batch", "akumulasi", "rasio_pemanasan",
                   "gradient_checkpointing", "seed", "eval_tiap", "eval_langkah_akhir", "eval_batch", "maks_token_baru",
                   "adamw", "segmen_latih", "kamus", "glosarium"]
+# Kunci tambahan Tahap 3 v2: ikut dikunci hanya bila ada dan tidak None, sehingga sidik
+# konfigurasi pelatihan pertama (tanpa kunci ini) tidak berubah.
+KUNCI_OPSIONAL = ["spec_augment", "patience"]
 MAKS_TARGET = 448  # max_target_positions Whisper
+
+
+def kunci_sidik(cfg: dict) -> list[str]:
+    """Kunci konfigurasi yang dikunci untuk ``cfg``: KUNCI_TERKUNCI ditambah kunci opsional yang dipakai."""
+    return KUNCI_TERKUNCI + [k for k in KUNCI_OPSIONAL if cfg.get(k) is not None]
 
 
 # ---------------------------------------------------------------------------
@@ -132,12 +149,15 @@ def wer_korpus(baris: list[dict]) -> dict:
 # ---------------------------------------------------------------------------
 
 def muat_model(model_id: str, perangkat: str, lora: dict | None = None, adapter: str | None = None,
-               gradient_checkpointing: bool = False, seed: int | None = None):
+               gradient_checkpointing: bool = False, seed: int | None = None,
+               spec_augment: dict | None = None):
     """Model Whisper dengan presisi Tabel 3.6.
 
     lora    : pasang modul LoRA baru (pelatihan).
     adapter : muat adapter tersimpan (evaluasi tanpa digabung).
     Tanpa keduanya: model apa adanya (model dasar atau model hasil gabung).
+    spec_augment : {"mask_time_prob", "mask_feature_prob"}; None = SpecAugment mati
+                   (bawaan Whisper). Hanya berlaku saat model.train().
     Di CUDA bobot dasar float16; parameter LoRA selalu float32.
     """
     import torch
@@ -149,6 +169,10 @@ def muat_model(model_id: str, perangkat: str, lora: dict | None = None, adapter:
     model.config.forced_decoder_ids = None
     model.generation_config.forced_decoder_ids = None
     model.config.use_cache = False
+    if spec_augment:
+        model.config.apply_spec_augment = True
+        model.config.mask_time_prob = float(spec_augment.get("mask_time_prob", 0.0))
+        model.config.mask_feature_prob = float(spec_augment.get("mask_feature_prob", 0.0))
     if gradient_checkpointing:
         model.gradient_checkpointing_enable(gradient_checkpointing_kwargs={"use_reentrant": False})
         model.enable_input_require_grads()
@@ -212,7 +236,7 @@ def _potong_log(path: Path, g: int) -> int:
 
 
 def _sidik_konfigurasi(cfg: dict) -> str:
-    return hashlib.sha1(json.dumps({k: cfg[k] for k in KUNCI_TERKUNCI}, sort_keys=True).encode()).hexdigest()[:16]
+    return hashlib.sha1(json.dumps({k: cfg[k] for k in kunci_sidik(cfg)}, sort_keys=True).encode()).hexdigest()[:16]
 
 
 def _simpan_atomik_folder(model, tujuan: Path, info: dict) -> None:
@@ -331,10 +355,10 @@ def jalankan(cfg: dict) -> str:
         lama = json.loads(p_cfg.read_text(encoding="utf-8"))
         assert lama["sidik"] == sidik, (
             "konfigurasi berbeda dengan pelatihan yang sudah berjalan "
-            f"({[k for k in KUNCI_TERKUNCI if lama['konfigurasi'].get(k) != cfg.get(k)]}). "
+            f"({[k for k in KUNCI_TERKUNCI + KUNCI_OPSIONAL if lama['konfigurasi'].get(k) != cfg.get(k)]}). "
             "Tabel 3.6 tidak boleh diubah di tengah pelatihan.")
     else:
-        p_cfg.write_text(json.dumps({"sidik": sidik, "konfigurasi": {k: cfg[k] for k in KUNCI_TERKUNCI},
+        p_cfg.write_text(json.dumps({"sidik": sidik, "konfigurasi": {k: cfg[k] for k in kunci_sidik(cfg)},
                                      "rencana": R, "n_latih": len(latih), "n_validasi": len(val),
                                      "dibuat": waktu_mulai}, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"[{cfg['nama']}] {len(latih)} segmen latih, {len(val)} segmen validasi; "
@@ -343,14 +367,17 @@ def jalankan(cfg: dict) -> str:
 
     if p_state.exists():
         st = torch.load(p_state, map_location="cpu", weights_only=False)
-        if st["sidik"] == sidik and st["langkah"] >= R["total_langkah"]:
-            print(f"[{cfg['nama']}] pelatihan sudah selesai ({st['langkah']} langkah); "
+        if st["sidik"] == sidik and (st["langkah"] >= R["total_langkah"] or st.get("berhenti_dini")):
+            status = "berhenti_dini" if st.get("berhenti_dini") else "selesai"
+            print(f"[{cfg['nama']}] pelatihan sudah {status} ({st['langkah']} langkah); "
                   f"terbaik di langkah {st['terbaik']['langkah']}", flush=True)
-            return "selesai"
+            return status
         del st
 
+    patience = cfg.get("patience")
     model, processor = muat_model(cfg["model_id"], perangkat, lora=cfg["lora"],
-                                  gradient_checkpointing=cfg["gradient_checkpointing"], seed=cfg["seed"])
+                                  gradient_checkpointing=cfg["gradient_checkpointing"], seed=cfg["seed"],
+                                  spec_augment=cfg.get("spec_augment"))
     tok = processor.tokenizer
     tok.set_prefix_tokens(language="indonesian", task="transcribe")
     label = [label_ids(tok, t) for t in latih.teks]
@@ -366,6 +393,7 @@ def jalankan(cfg: dict) -> str:
     skala = torch.amp.GradScaler("cuda", enabled=cuda)
 
     g, terbaik = 0, {"WER": math.inf, "langkah": None}
+    gagal = 0  # evaluasi berturut-turut tanpa WER lebih rendah dari terbaik (untuk patience)
     if p_state.exists():
         st = torch.load(p_state, map_location="cpu", weights_only=False)
         assert st["sidik"] == sidik, "state berasal dari konfigurasi lain"
@@ -378,7 +406,7 @@ def jalankan(cfg: dict) -> str:
             torch.cuda.set_rng_state_all(st["rng"]["cuda"])
         np.random.set_state(st["rng"]["numpy"])
         random.setstate(st["rng"]["python"])
-        g, terbaik = st["langkah"], st["terbaik"]
+        g, terbaik, gagal = st["langkah"], st["terbaik"], st.get("gagal", 0)
         print(f"[{cfg['nama']}] dilanjutkan dari langkah {g} (epoch {g // R['langkah_per_epoch'] + 1}); "
               f"WER terbaik {terbaik['WER']:.4f} di langkah {terbaik['langkah']}", flush=True)
     dibuang = {p.name: _potong_log(p, g) for p in (p_langkah, p_val, p_valseg)}
@@ -386,11 +414,12 @@ def jalankan(cfg: dict) -> str:
         print(f"[{cfg['nama']}] baris log sesudah langkah {g} dibuang karena dikerjakan ulang: {dibuang}", flush=True)
     g_awal = g
 
-    def simpan_state():
+    def simpan_state(berhenti_dini: bool = False):
         tmp = p_state.with_name(p_state.name + ".tmp")
         torch.save({"sidik": sidik, "langkah": g, "epoch": g // R["langkah_per_epoch"],
                     "indeks_dalam_epoch": (g % R["langkah_per_epoch"]) * R["segmen_per_langkah"],
-                    "terbaik": terbaik, "adapter": get_peft_model_state_dict(model),
+                    "terbaik": terbaik, "gagal": gagal, "berhenti_dini": berhenti_dini,
+                    "adapter": get_peft_model_state_dict(model),
                     "optimizer": opt.state_dict(), "scheduler": sched.state_dict(), "scaler": skala.state_dict(),
                     "rng": {"torch": torch.get_rng_state(),
                             "cuda": torch.cuda.get_rng_state_all() if cuda else None,
@@ -399,15 +428,19 @@ def jalankan(cfg: dict) -> str:
         os.replace(tmp, p_state)
 
     def validasi(boleh_terpilih: bool):
-        nonlocal terbaik
+        nonlocal terbaik, gagal
         m, seg = evaluasi(model, processor, val, fitur_val, norm, cfg, perangkat, label_val)
         jadi_terbaik = boleh_terpilih and m["WER"] < terbaik["WER"]
         if jadi_terbaik:
             terbaik = {"WER": m["WER"], "langkah": g}
             _simpan_atomik_folder(model, p_terbaik, {"langkah": g, "epoch": g / R["langkah_per_epoch"],
                                                       **m, "sidik": sidik})
+        if boleh_terpilih:
+            gagal = 0 if jadi_terbaik else gagal + 1
         b = {"langkah": g, "epoch": round(g / R["langkah_per_epoch"], 3), **m, "boleh_terpilih": boleh_terpilih,
              "terbaik": jadi_terbaik, "waktu": time.strftime("%Y-%m-%dT%H:%M:%S")}
+        if patience:
+            b["gagal_beruntun"] = gagal
         if cuda:
             b |= {"vram_puncak_dialokasikan_mb": round(torch.cuda.max_memory_allocated() / 2**20),
                   "vram_puncak_dicadangkan_mb": round(torch.cuda.max_memory_reserved() / 2**20)}
@@ -415,7 +448,9 @@ def jalankan(cfg: dict) -> str:
         for s in seg:
             _tambah(p_valseg, {"langkah": g, **s})
         print(f"[{cfg['nama']}] validasi langkah {g:5d}: WER {100 * m['WER']:.2f}%, loss {m['loss_validasi']:.4f} "
-              f"({m['detik_eval']:.0f} detik){'  <- terbaik' if jadi_terbaik else ''}", flush=True)
+              f"({m['detik_eval']:.0f} detik){'  <- terbaik' if jadi_terbaik else ''}"
+              f"{f'  [tanpa perbaikan {gagal}/{patience}]' if patience and boleh_terpilih and not jadi_terbaik else ''}",
+              flush=True)
         model.train()
 
     if cuda:
@@ -469,7 +504,14 @@ def jalankan(cfg: dict) -> str:
         akhir = g == R["total_langkah"]
         if g % cfg["eval_tiap"] == 0 or (akhir and cfg["eval_langkah_akhir"]):
             validasi(boleh_terpilih=True)
-            simpan_state()
+            dini = bool(patience) and not akhir and gagal >= patience
+            simpan_state(berhenti_dini=dini)
+            if dini:
+                status = "berhenti_dini"
+                print(f"[{cfg['nama']}] berhenti dini di langkah {g}: {gagal} evaluasi berturut-turut "
+                      f"tanpa WER lebih rendah dari {100 * terbaik['WER']:.2f}% (langkah {terbaik['langkah']})",
+                      flush=True)
+                break
             if batas and not akhir and (time.perf_counter() - t_sesi) / 3600 >= batas:
                 status = "berhenti_sementara"
                 break

@@ -1,0 +1,2099 @@
+{
+ "file_id": "PKK-02",
+ "konfigurasi": "T3",
+ "model": "c:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\output\\tahap3\\model\\ct2_t3",
+ "compute_type": "float16",
+ "parameter": {
+  "language": "id",
+  "task": "transcribe",
+  "beam_size": 5,
+  "temperature": [
+   0.0,
+   0.2,
+   0.4,
+   0.6,
+   0.8,
+   1.0
+  ],
+  "vad_filter": true,
+  "condition_on_previous_text": false,
+  "word_timestamps": false
+ },
+ "info": {
+  "duration": 1012.0135,
+  "duration_after_vad": 948.3175,
+  "language": "id"
+ },
+ "segmen": [
+  {
+   "id": 1,
+   "start": 0.66,
+   "end": 5.38,
+   "text": " Oke, Assalamualaikum warahmatullahi wabarakatuh, selamat pagi",
+   "temperature": 0.0,
+   "avg_logprob": -0.1362,
+   "compression_ratio": 1.464,
+   "no_speech_prob": 0.0106
+  },
+  {
+   "id": 2,
+   "start": 5.38,
+   "end": 12.82,
+   "text": " Semoga kalian diberi kesehatan, kelancaran untuk belajar di pagi ini",
+   "temperature": 0.0,
+   "avg_logprob": -0.1362,
+   "compression_ratio": 1.464,
+   "no_speech_prob": 0.0106
+  },
+  {
+   "id": 3,
+   "start": 12.82,
+   "end": 17.42,
+   "text": " Oke, perkenalkan dulu, nama saya Hadi Permana",
+   "temperature": 0.0,
+   "avg_logprob": -0.1362,
+   "compression_ratio": 1.464,
+   "no_speech_prob": 0.0106
+  },
+  {
+   "id": 4,
+   "start": 17.42,
+   "end": 25.66,
+   "text": " Saya tutor di PKBM Baitul Wildan, mengajar bidang informatika",
+   "temperature": 0.0,
+   "avg_logprob": -0.1362,
+   "compression_ratio": 1.464,
+   "no_speech_prob": 0.0106
+  },
+  {
+   "id": 5,
+   "start": 25.66,
+   "end": 34.92,
+   "text": " Oke, materi untuk hari ini",
+   "temperature": 0.0,
+   "avg_logprob": -0.1362,
+   "compression_ratio": 1.464,
+   "no_speech_prob": 0.0106
+  },
+  {
+   "id": 6,
+   "start": 34.92,
+   "end": 40.46,
+   "text": " Bab 1 itu tentang informatika dan pembelajarannya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1611,
+   "compression_ratio": 1.594,
+   "no_speech_prob": 0.0087
+  },
+  {
+   "id": 7,
+   "start": 40.46,
+   "end": 51.66,
+   "text": " Oke, disini ada pengenalan informatika",
+   "temperature": 0.0,
+   "avg_logprob": -0.1611,
+   "compression_ratio": 1.594,
+   "no_speech_prob": 0.0087
+  },
+  {
+   "id": 8,
+   "start": 51.66,
+   "end": 53.92,
+   "text": " Apa itu informatika?",
+   "temperature": 0.0,
+   "avg_logprob": -0.1611,
+   "compression_ratio": 1.594,
+   "no_speech_prob": 0.0087
+  },
+  {
+   "id": 9,
+   "start": 54.78,
+   "end": 56.7,
+   "text": " Yuk, kenali dunia digital",
+   "temperature": 0.0,
+   "avg_logprob": -0.1611,
+   "compression_ratio": 1.594,
+   "no_speech_prob": 0.0087
+  },
+  {
+   "id": 10,
+   "start": 56.7,
+   "end": 62.62,
+   "text": " Informatika adalah ilmu yang mempelajari cara mengumpulkan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1611,
+   "compression_ratio": 1.594,
+   "no_speech_prob": 0.0087
+  },
+  {
+   "id": 11,
+   "start": 62.62,
+   "end": 69.12,
+   "text": " Menyimpan, mengelola, dan menyebarkan informasi menggunakan komputer",
+   "temperature": 0.0,
+   "avg_logprob": -0.1611,
+   "compression_ratio": 1.594,
+   "no_speech_prob": 0.0087
+  },
+  {
+   "id": 12,
+   "start": 69.12,
+   "end": 73.78,
+   "text": " Dan teknologi digital dalam kehidupan sehari-hari",
+   "temperature": 0.0,
+   "avg_logprob": -0.1127,
+   "compression_ratio": 1.462,
+   "no_speech_prob": 0.0013
+  },
+  {
+   "id": 13,
+   "start": 73.78,
+   "end": 77.04,
+   "text": " Informatika ada di mana-mana",
+   "temperature": 0.0,
+   "avg_logprob": -0.1127,
+   "compression_ratio": 1.462,
+   "no_speech_prob": 0.0013
+  },
+  {
+   "id": 14,
+   "start": 77.04,
+   "end": 80.9,
+   "text": " Dari smartphone yang kamu gunakan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1127,
+   "compression_ratio": 1.462,
+   "no_speech_prob": 0.0013
+  },
+  {
+   "id": 15,
+   "start": 80.9,
+   "end": 83.1,
+   "text": " Aplikasi belajar online",
+   "temperature": 0.0,
+   "avg_logprob": -0.1127,
+   "compression_ratio": 1.462,
+   "no_speech_prob": 0.0013
+  },
+  {
+   "id": 16,
+   "start": 83.1,
+   "end": 85.74,
+   "text": " Hingga game favoritmu",
+   "temperature": 0.0,
+   "avg_logprob": -0.1127,
+   "compression_ratio": 1.462,
+   "no_speech_prob": 0.0013
+  },
+  {
+   "id": 17,
+   "start": 85.74,
+   "end": 89.24,
+   "text": " Mengapa informatika penting?",
+   "temperature": 0.0,
+   "avg_logprob": -0.1127,
+   "compression_ratio": 1.462,
+   "no_speech_prob": 0.0013
+  },
+  {
+   "id": 18,
+   "start": 89.24,
+   "end": 95.18,
+   "text": " Yang pertama itu membantu kita memecahkan masalah dengan logis",
+   "temperature": 0.0,
+   "avg_logprob": -0.1127,
+   "compression_ratio": 1.462,
+   "no_speech_prob": 0.0013
+  },
+  {
+   "id": 19,
+   "start": 95.18,
+   "end": 97.24,
+   "text": " Atau masuk akal",
+   "temperature": 0.0,
+   "avg_logprob": -0.1127,
+   "compression_ratio": 1.462,
+   "no_speech_prob": 0.0013
+  },
+  {
+   "id": 20,
+   "start": 97.24,
+   "end": 101.02,
+   "text": " Melatih kreativitas dan berpikir kritis",
+   "temperature": 0.0,
+   "avg_logprob": -0.1025,
+   "compression_ratio": 1.618,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 21,
+   "start": 101.02,
+   "end": 105.9,
+   "text": " Mempersiapkan kita untuk masa depan digital",
+   "temperature": 0.0,
+   "avg_logprob": -0.1025,
+   "compression_ratio": 1.618,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 22,
+   "start": 105.9,
+   "end": 110.64,
+   "text": " Membuka peluang karir di bidang teknologi",
+   "temperature": 0.0,
+   "avg_logprob": -0.1025,
+   "compression_ratio": 1.618,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 23,
+   "start": 110.64,
+   "end": 115.06,
+   "text": " Di kelas ini kita akan belajar bersama tentang dunia informatika",
+   "temperature": 0.0,
+   "avg_logprob": -0.1025,
+   "compression_ratio": 1.618,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 24,
+   "start": 115.06,
+   "end": 117.3,
+   "text": " Yang seru dan menarik",
+   "temperature": 0.0,
+   "avg_logprob": -0.1025,
+   "compression_ratio": 1.618,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 25,
+   "start": 117.3,
+   "end": 124.94,
+   "text": " Di sini ada 4 pilar informatika",
+   "temperature": 0.0,
+   "avg_logprob": -0.1025,
+   "compression_ratio": 1.618,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 26,
+   "start": 124.94,
+   "end": 129.42,
+   "text": " Yang pertama itu ada berpikir komputasional",
+   "temperature": 0.0,
+   "avg_logprob": -0.1025,
+   "compression_ratio": 1.618,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 27,
+   "start": 129.42,
+   "end": 132.28,
+   "text": " Apa itu berpikir komputasional?",
+   "temperature": 0.0,
+   "avg_logprob": -0.0834,
+   "compression_ratio": 1.655,
+   "no_speech_prob": 0.0011
+  },
+  {
+   "id": 28,
+   "start": 132.86,
+   "end": 141.26,
+   "text": " Yaitu kemampuan memecahkan masalah secara sistematis dan logis menggunakan cara berpikir seperti komputer",
+   "temperature": 0.0,
+   "avg_logprob": -0.0834,
+   "compression_ratio": 1.655,
+   "no_speech_prob": 0.0011
+  },
+  {
+   "id": 29,
+   "start": 141.26,
+   "end": 146.68,
+   "text": " Yang kedua ada teknologi informasi",
+   "temperature": 0.0,
+   "avg_logprob": -0.0834,
+   "compression_ratio": 1.655,
+   "no_speech_prob": 0.0011
+  },
+  {
+   "id": 30,
+   "start": 146.68,
+   "end": 157.9,
+   "text": " Yaitu memahami dan memanfaatkan perangkat teknologi untuk mengolah, menyimpan, dan berbagi informasi",
+   "temperature": 0.0,
+   "avg_logprob": -0.0834,
+   "compression_ratio": 1.655,
+   "no_speech_prob": 0.0011
+  },
+  {
+   "id": 31,
+   "start": 157.9,
+   "end": 163.44,
+   "text": " Yang ketiga ada praktik lintas bidang",
+   "temperature": 0.0,
+   "avg_logprob": -0.0839,
+   "compression_ratio": 1.686,
+   "no_speech_prob": 0.0047
+  },
+  {
+   "id": 32,
+   "start": 163.44,
+   "end": 173.4,
+   "text": " Yaitu menerapkan konsep informatika dalam berbagi bidang ilmu dan kehidupan sehari-hari",
+   "temperature": 0.0,
+   "avg_logprob": -0.0839,
+   "compression_ratio": 1.686,
+   "no_speech_prob": 0.0047
+  },
+  {
+   "id": 33,
+   "start": 173.4,
+   "end": 179.86,
+   "text": " Yang keempat untuk pilar informatika itu ada dampak sosial",
+   "temperature": 0.0,
+   "avg_logprob": -0.0839,
+   "compression_ratio": 1.686,
+   "no_speech_prob": 0.0047
+  },
+  {
+   "id": 34,
+   "start": 179.86,
+   "end": 187.08,
+   "text": " Yaitu dampak sosial memahami pengaruh teknologi terhadap kehidupan sosial",
+   "temperature": 0.0,
+   "avg_logprob": -0.0839,
+   "compression_ratio": 1.686,
+   "no_speech_prob": 0.0047
+  },
+  {
+   "id": 35,
+   "start": 187.08,
+   "end": 192.46,
+   "text": " Budaya dan etika di masyarakat",
+   "temperature": 0.0,
+   "avg_logprob": -0.1672,
+   "compression_ratio": 1.481,
+   "no_speech_prob": 0.0011
+  },
+  {
+   "id": 36,
+   "start": 192.46,
+   "end": 198.74,
+   "text": " Langkah berpikir komputasional",
+   "temperature": 0.0,
+   "avg_logprob": -0.1672,
+   "compression_ratio": 1.481,
+   "no_speech_prob": 0.0011
+  },
+  {
+   "id": 37,
+   "start": 198.74,
+   "end": 203.16,
+   "text": " Yaitu yang pertama ada dekoposisi",
+   "temperature": 0.0,
+   "avg_logprob": -0.1672,
+   "compression_ratio": 1.481,
+   "no_speech_prob": 0.0011
+  },
+  {
+   "id": 38,
+   "start": 203.16,
+   "end": 205.32,
+   "text": " Dekoposisi apa?",
+   "temperature": 0.0,
+   "avg_logprob": -0.1672,
+   "compression_ratio": 1.481,
+   "no_speech_prob": 0.0011
+  },
+  {
+   "id": 39,
+   "start": 205.86,
+   "end": 209.96,
+   "text": " Memecahkan masalah besar menjadi bagian-bagian kecil",
+   "temperature": 0.0,
+   "avg_logprob": -0.1672,
+   "compression_ratio": 1.481,
+   "no_speech_prob": 0.0011
+  },
+  {
+   "id": 40,
+   "start": 209.96,
+   "end": 213.54,
+   "text": " Yang lebih mudah diselesaikan satu per satu",
+   "temperature": 0.0,
+   "avg_logprob": -0.1672,
+   "compression_ratio": 1.481,
+   "no_speech_prob": 0.0011
+  },
+  {
+   "id": 41,
+   "start": 213.54,
+   "end": 217.06,
+   "text": " Yang kedua ada apa?",
+   "temperature": 0.0,
+   "avg_logprob": -0.1672,
+   "compression_ratio": 1.481,
+   "no_speech_prob": 0.0011
+  },
+  {
+   "id": 42,
+   "start": 217.06,
+   "end": 219.8,
+   "text": " Ada pengenalan pola",
+   "temperature": 0.0,
+   "avg_logprob": -0.1637,
+   "compression_ratio": 1.479,
+   "no_speech_prob": 0.0098
+  },
+  {
+   "id": 43,
+   "start": 219.8,
+   "end": 231.02,
+   "text": " Pengenalan pola itu menemukan kesamaan atau pola berulang dalam masalah untuk mempermudah penyelesaian",
+   "temperature": 0.0,
+   "avg_logprob": -0.1637,
+   "compression_ratio": 1.479,
+   "no_speech_prob": 0.0098
+  },
+  {
+   "id": 44,
+   "start": 231.02,
+   "end": 239.4,
+   "text": " Yang ketiga ada abstraksi dan algoritma",
+   "temperature": 0.0,
+   "avg_logprob": -0.1637,
+   "compression_ratio": 1.479,
+   "no_speech_prob": 0.0098
+  },
+  {
+   "id": 45,
+   "start": 239.4,
+   "end": 241.2,
+   "text": " Yaitu apa?",
+   "temperature": 0.0,
+   "avg_logprob": -0.1637,
+   "compression_ratio": 1.479,
+   "no_speech_prob": 0.0098
+  },
+  {
+   "id": 46,
+   "start": 241.2,
+   "end": 244.32,
+   "text": " Fokus pada informasi penting saja",
+   "temperature": 0.0,
+   "avg_logprob": -0.1637,
+   "compression_ratio": 1.479,
+   "no_speech_prob": 0.0098
+  },
+  {
+   "id": 47,
+   "start": 244.32,
+   "end": 251.04,
+   "text": " Lalu susun langkah-langkah solusi secara urut dan jelas",
+   "temperature": 0.0,
+   "avg_logprob": -0.0908,
+   "compression_ratio": 1.716,
+   "no_speech_prob": 0.0019
+  },
+  {
+   "id": 48,
+   "start": 251.04,
+   "end": 256.1,
+   "text": " Nah disitu ada 3 langkah berpikir komputasional",
+   "temperature": 0.0,
+   "avg_logprob": -0.0908,
+   "compression_ratio": 1.716,
+   "no_speech_prob": 0.0019
+  },
+  {
+   "id": 49,
+   "start": 256.1,
+   "end": 258.34,
+   "text": " Lanjut",
+   "temperature": 0.0,
+   "avg_logprob": -0.0908,
+   "compression_ratio": 1.716,
+   "no_speech_prob": 0.0019
+  },
+  {
+   "id": 50,
+   "start": 258.34,
+   "end": 265.81,
+   "text": " Disini ada manfaat berpikir komputasional itu ada 3",
+   "temperature": 0.0,
+   "avg_logprob": -0.0908,
+   "compression_ratio": 1.716,
+   "no_speech_prob": 0.0019
+  },
+  {
+   "id": 51,
+   "start": 265.81,
+   "end": 269.65,
+   "text": " Yang pertama memecahkan masalah",
+   "temperature": 0.0,
+   "avg_logprob": -0.0908,
+   "compression_ratio": 1.716,
+   "no_speech_prob": 0.0019
+  },
+  {
+   "id": 52,
+   "start": 269.65,
+   "end": 276.13,
+   "text": " Memecahkan masalah itu bermaksud membantu kita mengurangi masalah besar",
+   "temperature": 0.0,
+   "avg_logprob": -0.0908,
+   "compression_ratio": 1.716,
+   "no_speech_prob": 0.0019
+  },
+  {
+   "id": 53,
+   "start": 276.13,
+   "end": 281.21,
+   "text": " Menjadi bagian kecil yang lebih mudah diselesaikan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1172,
+   "compression_ratio": 1.558,
+   "no_speech_prob": 0.0001
+  },
+  {
+   "id": 54,
+   "start": 281.21,
+   "end": 286.87,
+   "text": " Yang kedua itu berpikir logis dan terstruktur",
+   "temperature": 0.0,
+   "avg_logprob": -0.1172,
+   "compression_ratio": 1.558,
+   "no_speech_prob": 0.0001
+  },
+  {
+   "id": 55,
+   "start": 286.87,
+   "end": 294.95,
+   "text": " Melatih kita berpikir runtut dan sistematis dalam mengambil keputusan sehari-hari",
+   "temperature": 0.0,
+   "avg_logprob": -0.1172,
+   "compression_ratio": 1.558,
+   "no_speech_prob": 0.0001
+  },
+  {
+   "id": 56,
+   "start": 294.95,
+   "end": 301.81,
+   "text": " Manfaat berpikir kompetasional yang ketiga itu ada meningkatkan kreativitas",
+   "temperature": 0.0,
+   "avg_logprob": -0.1172,
+   "compression_ratio": 1.558,
+   "no_speech_prob": 0.0001
+  },
+  {
+   "id": 57,
+   "start": 301.81,
+   "end": 310.85,
+   "text": " Mendorong kita menciptakan solusi baru dan inovatif menggunakan teknologi digital",
+   "temperature": 0.0,
+   "avg_logprob": -0.131,
+   "compression_ratio": 1.479,
+   "no_speech_prob": 0.002
+  },
+  {
+   "id": 58,
+   "start": 310.85,
+   "end": 316.67,
+   "text": " Disini ada data PS informasi",
+   "temperature": 0.0,
+   "avg_logprob": -0.131,
+   "compression_ratio": 1.479,
+   "no_speech_prob": 0.002
+  },
+  {
+   "id": 59,
+   "start": 316.67,
+   "end": 320.01,
+   "text": " Yang pertama itu ada data metah",
+   "temperature": 0.0,
+   "avg_logprob": -0.131,
+   "compression_ratio": 1.479,
+   "no_speech_prob": 0.002
+  },
+  {
+   "id": 60,
+   "start": 320.01,
+   "end": 327.57,
+   "text": " Data metah itu data adalah fakta atau angka yang belum diolah",
+   "temperature": 0.0,
+   "avg_logprob": -0.131,
+   "compression_ratio": 1.479,
+   "no_speech_prob": 0.002
+  },
+  {
+   "id": 61,
+   "start": 327.57,
+   "end": 333.43,
+   "text": " Contohnya disini ada nilai ulangan 75, 80, 90",
+   "temperature": 0.0,
+   "avg_logprob": -0.131,
+   "compression_ratio": 1.479,
+   "no_speech_prob": 0.002
+  },
+  {
+   "id": 62,
+   "start": 333.43,
+   "end": 339.79,
+   "text": " Data sendiri belum memberikan arti yang jelas tanpa diolah terlebih dahulu",
+   "temperature": 0.0,
+   "avg_logprob": -0.0936,
+   "compression_ratio": 1.503,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 63,
+   "start": 339.79,
+   "end": 344.09,
+   "text": " Sedangkan informasi bermakna",
+   "temperature": 0.0,
+   "avg_logprob": -0.0936,
+   "compression_ratio": 1.503,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 64,
+   "start": 344.09,
+   "end": 350.15,
+   "text": " Informasi adalah data yang sudah diolah sehingga memiliki makna",
+   "temperature": 0.0,
+   "avg_logprob": -0.0936,
+   "compression_ratio": 1.503,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 65,
+   "start": 350.15,
+   "end": 356.35,
+   "text": " Contoh, rata-rata nilai kelas 8A adalah 82",
+   "temperature": 0.0,
+   "avg_logprob": -0.0936,
+   "compression_ratio": 1.503,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 66,
+   "start": 356.35,
+   "end": 361.13,
+   "text": " Artinya, kelas tersebut berprestasi baik",
+   "temperature": 0.0,
+   "avg_logprob": -0.0936,
+   "compression_ratio": 1.503,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 67,
+   "start": 361.13,
+   "end": 368.59,
+   "text": " Oke, selanjutnya di sini ada jenis-jenis data.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1777,
+   "compression_ratio": 1.497,
+   "no_speech_prob": 0.0062
+  },
+  {
+   "id": 68,
+   "start": 369.13,
+   "end": 373.09,
+   "text": " Ada empat, yaitu yang pertama ada teks.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1777,
+   "compression_ratio": 1.497,
+   "no_speech_prob": 0.0062
+  },
+  {
+   "id": 69,
+   "start": 374.17,
+   "end": 379.73,
+   "text": " Teks adalah data berupa huruf, kata, atau kalimat.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1777,
+   "compression_ratio": 1.497,
+   "no_speech_prob": 0.0062
+  },
+  {
+   "id": 70,
+   "start": 380.11,
+   "end": 384.29,
+   "text": " Contohnya itu dokumen, artikel, dan pesan teks.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1777,
+   "compression_ratio": 1.497,
+   "no_speech_prob": 0.0062
+  },
+  {
+   "id": 71,
+   "start": 385.19,
+   "end": 387.15,
+   "text": " Yang kedua ada angka.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1777,
+   "compression_ratio": 1.497,
+   "no_speech_prob": 0.0062
+  },
+  {
+   "id": 72,
+   "start": 388.19,
+   "end": 391.45,
+   "text": " Data berupa bilangan untuk perhitungan.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1777,
+   "compression_ratio": 1.497,
+   "no_speech_prob": 0.0062
+  },
+  {
+   "id": 73,
+   "start": 391.45,
+   "end": 397.71,
+   "text": " Contohnya nilai ujian, data statistik, dan harga",
+   "temperature": 0.0,
+   "avg_logprob": -0.1103,
+   "compression_ratio": 1.558,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 74,
+   "start": 397.71,
+   "end": 401.87,
+   "text": " Yang ketiga jenis data itu ada gambar",
+   "temperature": 0.0,
+   "avg_logprob": -0.1103,
+   "compression_ratio": 1.558,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 75,
+   "start": 401.87,
+   "end": 406.53,
+   "text": " Data berupa foto atau ilustrasi visual",
+   "temperature": 0.0,
+   "avg_logprob": -0.1103,
+   "compression_ratio": 1.558,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 76,
+   "start": 406.53,
+   "end": 412.37,
+   "text": " Contohnya foto, ilustrasi, dan infografis",
+   "temperature": 0.0,
+   "avg_logprob": -0.1103,
+   "compression_ratio": 1.558,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 77,
+   "start": 412.37,
+   "end": 418.25,
+   "text": " Jenis data yang keempat itu ada audio dan video",
+   "temperature": 0.0,
+   "avg_logprob": -0.1103,
+   "compression_ratio": 1.558,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 78,
+   "start": 418.25,
+   "end": 428.85,
+   "text": " Data berupa suara dan rekaman visual, contohnya musik, broadcast, dan film pendek",
+   "temperature": 0.0,
+   "avg_logprob": -0.1372,
+   "compression_ratio": 1.466,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 79,
+   "start": 428.85,
+   "end": 440.59,
+   "text": " Selanjutnya, proses pengolahan informasi, yaitu yang pertama ada input data",
+   "temperature": 0.0,
+   "avg_logprob": -0.1372,
+   "compression_ratio": 1.466,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 80,
+   "start": 440.59,
+   "end": 443.23,
+   "text": " Apa input data?",
+   "temperature": 0.0,
+   "avg_logprob": -0.1372,
+   "compression_ratio": 1.466,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 81,
+   "start": 443.23,
+   "end": 449.45,
+   "text": " Input data adalah data mentah dikumpulkan dari berbagai sumber",
+   "temperature": 0.0,
+   "avg_logprob": -0.1372,
+   "compression_ratio": 1.466,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 82,
+   "start": 449.45,
+   "end": 454.09,
+   "text": " Seperti keyboard, sensor, atau dokumen",
+   "temperature": 0.0,
+   "avg_logprob": -0.1564,
+   "compression_ratio": 1.37,
+   "no_speech_prob": 0.0001
+  },
+  {
+   "id": 83,
+   "start": 454.09,
+   "end": 458.53,
+   "text": " Sebagai bahan awal pemprosesan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1564,
+   "compression_ratio": 1.37,
+   "no_speech_prob": 0.0001
+  },
+  {
+   "id": 84,
+   "start": 458.53,
+   "end": 460.73,
+   "text": " Yang disebut input data",
+   "temperature": 0.0,
+   "avg_logprob": -0.1564,
+   "compression_ratio": 1.37,
+   "no_speech_prob": 0.0001
+  },
+  {
+   "id": 85,
+   "start": 460.73,
+   "end": 466.39,
+   "text": " Yang kedua ada proses",
+   "temperature": 0.0,
+   "avg_logprob": -0.1564,
+   "compression_ratio": 1.37,
+   "no_speech_prob": 0.0001
+  },
+  {
+   "id": 86,
+   "start": 466.39,
+   "end": 473.11,
+   "text": " Proses itu data yang masuk diolah oleh komputer",
+   "temperature": 0.0,
+   "avg_logprob": -0.1564,
+   "compression_ratio": 1.37,
+   "no_speech_prob": 0.0001
+  },
+  {
+   "id": 87,
+   "start": 473.11,
+   "end": 482.47,
+   "text": " Menggunakan program atau algoritma untuk menghasilkan hasil yang berguna",
+   "temperature": 0.0,
+   "avg_logprob": -0.101,
+   "compression_ratio": 1.52,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 88,
+   "start": 482.47,
+   "end": 487.39,
+   "text": " Yang ketiga ada output",
+   "temperature": 0.0,
+   "avg_logprob": -0.101,
+   "compression_ratio": 1.52,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 89,
+   "start": 487.39,
+   "end": 494.37,
+   "text": " Output itu hasil pengolahan data ditampilkan dalam bentuk informasi",
+   "temperature": 0.0,
+   "avg_logprob": -0.101,
+   "compression_ratio": 1.52,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 90,
+   "start": 494.37,
+   "end": 502.79,
+   "text": " Yang dapat dibaca seperti teks, gambar, atau laporan di layar",
+   "temperature": 0.0,
+   "avg_logprob": -0.101,
+   "compression_ratio": 1.52,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 91,
+   "start": 502.79,
+   "end": 510.56,
+   "text": " Nah disini ada komponen komputer",
+   "temperature": 0.0,
+   "avg_logprob": -0.1562,
+   "compression_ratio": 1.864,
+   "no_speech_prob": 0.0024
+  },
+  {
+   "id": 92,
+   "start": 510.56,
+   "end": 514.64,
+   "text": " Disini ada hardware",
+   "temperature": 0.0,
+   "avg_logprob": -0.1562,
+   "compression_ratio": 1.864,
+   "no_speech_prob": 0.0024
+  },
+  {
+   "id": 93,
+   "start": 514.64,
+   "end": 519.7,
+   "text": " Software dan bandware atau data",
+   "temperature": 0.0,
+   "avg_logprob": -0.1562,
+   "compression_ratio": 1.864,
+   "no_speech_prob": 0.0024
+  },
+  {
+   "id": 94,
+   "start": 519.7,
+   "end": 523.94,
+   "text": " Hardware itu ada perangkat keras",
+   "temperature": 0.0,
+   "avg_logprob": -0.1562,
+   "compression_ratio": 1.864,
+   "no_speech_prob": 0.0024
+  },
+  {
+   "id": 95,
+   "start": 523.94,
+   "end": 526.9,
+   "text": " Contohnya disini ada monitor",
+   "temperature": 0.0,
+   "avg_logprob": -0.1562,
+   "compression_ratio": 1.864,
+   "no_speech_prob": 0.0024
+  },
+  {
+   "id": 96,
+   "start": 526.9,
+   "end": 531.08,
+   "text": " Termasuk perangkat keras atau hardware",
+   "temperature": 0.0,
+   "avg_logprob": -0.1562,
+   "compression_ratio": 1.864,
+   "no_speech_prob": 0.0024
+  },
+  {
+   "id": 97,
+   "start": 531.08,
+   "end": 534.68,
+   "text": " Software itu perangkat lunak",
+   "temperature": 0.0,
+   "avg_logprob": -0.1562,
+   "compression_ratio": 1.864,
+   "no_speech_prob": 0.0024
+  },
+  {
+   "id": 98,
+   "start": 534.68,
+   "end": 538.38,
+   "text": " Perangkat lunak itu disini ada sebuah aplikasi",
+   "temperature": 0.0,
+   "avg_logprob": -0.1562,
+   "compression_ratio": 1.864,
+   "no_speech_prob": 0.0024
+  },
+  {
+   "id": 99,
+   "start": 538.38,
+   "end": 541.7,
+   "text": " Itu termasuk ke dalam software",
+   "temperature": 0.0,
+   "avg_logprob": -0.1633,
+   "compression_ratio": 1.509,
+   "no_speech_prob": 0.0005
+  },
+  {
+   "id": 100,
+   "start": 541.7,
+   "end": 547.1,
+   "text": " Kalau brandware itu berarti pengguna atau user",
+   "temperature": 0.0,
+   "avg_logprob": -0.1633,
+   "compression_ratio": 1.509,
+   "no_speech_prob": 0.0005
+  },
+  {
+   "id": 101,
+   "start": 547.1,
+   "end": 550.12,
+   "text": " Sedangkan data",
+   "temperature": 0.0,
+   "avg_logprob": -0.1633,
+   "compression_ratio": 1.509,
+   "no_speech_prob": 0.0005
+  },
+  {
+   "id": 102,
+   "start": 550.12,
+   "end": 551.86,
+   "text": " Terakhir",
+   "temperature": 0.0,
+   "avg_logprob": -0.1633,
+   "compression_ratio": 1.509,
+   "no_speech_prob": 0.0005
+  },
+  {
+   "id": 103,
+   "start": 551.86,
+   "end": 553.96,
+   "text": " Lanjut",
+   "temperature": 0.0,
+   "avg_logprob": -0.1633,
+   "compression_ratio": 1.509,
+   "no_speech_prob": 0.0005
+  },
+  {
+   "id": 104,
+   "start": 553.96,
+   "end": 560.65,
+   "text": " Di sini ada jenis-jenis hardware, komputer",
+   "temperature": 0.0,
+   "avg_logprob": -0.1633,
+   "compression_ratio": 1.509,
+   "no_speech_prob": 0.0005
+  },
+  {
+   "id": 105,
+   "start": 560.65,
+   "end": 563.77,
+   "text": " Yang pertama ada input device",
+   "temperature": 0.0,
+   "avg_logprob": -0.1633,
+   "compression_ratio": 1.509,
+   "no_speech_prob": 0.0005
+  },
+  {
+   "id": 106,
+   "start": 563.77,
+   "end": 565.77,
+   "text": " Yaitu perangkat masukan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1633,
+   "compression_ratio": 1.509,
+   "no_speech_prob": 0.0005
+  },
+  {
+   "id": 107,
+   "start": 565.77,
+   "end": 569.81,
+   "text": " Perangkat untuk memasukkan data ke komputer",
+   "temperature": 0.0,
+   "avg_logprob": -0.1633,
+   "compression_ratio": 1.509,
+   "no_speech_prob": 0.0005
+  },
+  {
+   "id": 108,
+   "start": 569.81,
+   "end": 571.13,
+   "text": " Contohnya apa?",
+   "temperature": 0.0,
+   "avg_logprob": -0.1633,
+   "compression_ratio": 1.509,
+   "no_speech_prob": 0.0005
+  },
+  {
+   "id": 109,
+   "start": 571.23,
+   "end": 576.63,
+   "text": " Disini ada keyboard, mouse, scanner, mikrofon, dan kamera",
+   "temperature": 0.0,
+   "avg_logprob": -0.121,
+   "compression_ratio": 1.615,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 110,
+   "start": 576.63,
+   "end": 583.98,
+   "text": " Yang kedua jenis-jenis hardware komputer itu ada process device",
+   "temperature": 0.0,
+   "avg_logprob": -0.121,
+   "compression_ratio": 1.615,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 111,
+   "start": 583.98,
+   "end": 586.86,
+   "text": " Perangkat pemproses",
+   "temperature": 0.0,
+   "avg_logprob": -0.121,
+   "compression_ratio": 1.615,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 112,
+   "start": 586.86,
+   "end": 590.66,
+   "text": " Contohnya itu perangkat untuk mengelola data",
+   "temperature": 0.0,
+   "avg_logprob": -0.121,
+   "compression_ratio": 1.615,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 113,
+   "start": 590.66,
+   "end": 594.02,
+   "text": " Contohnya CPU atau prosesor",
+   "temperature": 0.0,
+   "avg_logprob": -0.121,
+   "compression_ratio": 1.615,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 114,
+   "start": 594.02,
+   "end": 597.46,
+   "text": " RAM, mainboard, VGA card",
+   "temperature": 0.0,
+   "avg_logprob": -0.121,
+   "compression_ratio": 1.615,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 115,
+   "start": 597.46,
+   "end": 602.28,
+   "text": " Yang ketiga itu ada jenis-jenis hardware komputer",
+   "temperature": 0.0,
+   "avg_logprob": -0.121,
+   "compression_ratio": 1.615,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 116,
+   "start": 602.28,
+   "end": 604.34,
+   "text": " ada output device",
+   "temperature": 0.0,
+   "avg_logprob": -0.1583,
+   "compression_ratio": 1.678,
+   "no_speech_prob": 0.0038
+  },
+  {
+   "id": 117,
+   "start": 604.34,
+   "end": 606.08,
+   "text": " perangkat keluaran",
+   "temperature": 0.0,
+   "avg_logprob": -0.1583,
+   "compression_ratio": 1.678,
+   "no_speech_prob": 0.0038
+  },
+  {
+   "id": 118,
+   "start": 606.08,
+   "end": 608.12,
+   "text": " perangkat untuk",
+   "temperature": 0.0,
+   "avg_logprob": -0.1583,
+   "compression_ratio": 1.678,
+   "no_speech_prob": 0.0038
+  },
+  {
+   "id": 119,
+   "start": 608.12,
+   "end": 610.46,
+   "text": " menampilkan hasil pengolahan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1583,
+   "compression_ratio": 1.678,
+   "no_speech_prob": 0.0038
+  },
+  {
+   "id": 120,
+   "start": 610.46,
+   "end": 612.44,
+   "text": " data, contohnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1583,
+   "compression_ratio": 1.678,
+   "no_speech_prob": 0.0038
+  },
+  {
+   "id": 121,
+   "start": 612.44,
+   "end": 614.42,
+   "text": " monitor, print",
+   "temperature": 0.0,
+   "avg_logprob": -0.1583,
+   "compression_ratio": 1.678,
+   "no_speech_prob": 0.0038
+  },
+  {
+   "id": 122,
+   "start": 614.42,
+   "end": 616.36,
+   "text": " speaker, dan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1583,
+   "compression_ratio": 1.678,
+   "no_speech_prob": 0.0038
+  },
+  {
+   "id": 123,
+   "start": 616.36,
+   "end": 617.8,
+   "text": " proyektor",
+   "temperature": 0.0,
+   "avg_logprob": -0.1583,
+   "compression_ratio": 1.678,
+   "no_speech_prob": 0.0038
+  },
+  {
+   "id": 124,
+   "start": 617.8,
+   "end": 623.91,
+   "text": " disini ada jenis-jenis software",
+   "temperature": 0.0,
+   "avg_logprob": -0.1583,
+   "compression_ratio": 1.678,
+   "no_speech_prob": 0.0038
+  },
+  {
+   "id": 125,
+   "start": 623.91,
+   "end": 625.37,
+   "text": " software itu perangkat",
+   "temperature": 0.0,
+   "avg_logprob": -0.1583,
+   "compression_ratio": 1.678,
+   "no_speech_prob": 0.0038
+  },
+  {
+   "id": 126,
+   "start": 625.37,
+   "end": 627.47,
+   "text": " lunak, adalah program",
+   "temperature": 0.0,
+   "avg_logprob": -0.1583,
+   "compression_ratio": 1.678,
+   "no_speech_prob": 0.0038
+  },
+  {
+   "id": 127,
+   "start": 627.47,
+   "end": 629.33,
+   "text": " yang menjalankan komputer",
+   "temperature": 0.0,
+   "avg_logprob": -0.1583,
+   "compression_ratio": 1.678,
+   "no_speech_prob": 0.0038
+  },
+  {
+   "id": 128,
+   "start": 629.33,
+   "end": 631.65,
+   "text": " ada tiga jenis utama",
+   "temperature": 0.0,
+   "avg_logprob": -0.1583,
+   "compression_ratio": 1.678,
+   "no_speech_prob": 0.0038
+  },
+  {
+   "id": 129,
+   "start": 631.65,
+   "end": 634.01,
+   "text": " software yang perlu kamu ketahui",
+   "temperature": 0.0,
+   "avg_logprob": -0.1583,
+   "compression_ratio": 1.678,
+   "no_speech_prob": 0.0038
+  },
+  {
+   "id": 130,
+   "start": 634.01,
+   "end": 637.69,
+   "text": " Yang pertama itu sistem operasi",
+   "temperature": 0.0,
+   "avg_logprob": -0.1361,
+   "compression_ratio": 1.536,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 131,
+   "start": 637.69,
+   "end": 643.11,
+   "text": " Software utama yang mengelola semua program di komputer",
+   "temperature": 0.0,
+   "avg_logprob": -0.1361,
+   "compression_ratio": 1.536,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 132,
+   "start": 643.11,
+   "end": 649.29,
+   "text": " Contohnya itu ada Windows, Mac OS, Linux, Android",
+   "temperature": 0.0,
+   "avg_logprob": -0.1361,
+   "compression_ratio": 1.536,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 133,
+   "start": 649.29,
+   "end": 652.01,
+   "text": " Itu semua ke dalam sistem operasi",
+   "temperature": 0.0,
+   "avg_logprob": -0.1361,
+   "compression_ratio": 1.536,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 134,
+   "start": 652.01,
+   "end": 656.31,
+   "text": " Yang kedua ada software aplikasi",
+   "temperature": 0.0,
+   "avg_logprob": -0.1361,
+   "compression_ratio": 1.536,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 135,
+   "start": 656.31,
+   "end": 661.79,
+   "text": " Software aplikasi itu program untuk kebutuhan tertentu",
+   "temperature": 0.0,
+   "avg_logprob": -0.1361,
+   "compression_ratio": 1.536,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 136,
+   "start": 661.79,
+   "end": 663.61,
+   "text": " Seperti menulis",
+   "temperature": 0.0,
+   "avg_logprob": -0.1361,
+   "compression_ratio": 1.536,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 137,
+   "start": 663.61,
+   "end": 666.71,
+   "text": " menghitung atau browsing",
+   "temperature": 0.0,
+   "avg_logprob": -0.1691,
+   "compression_ratio": 1.523,
+   "no_speech_prob": 0.005
+  },
+  {
+   "id": 138,
+   "start": 666.71,
+   "end": 668.11,
+   "text": " contohnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1691,
+   "compression_ratio": 1.523,
+   "no_speech_prob": 0.005
+  },
+  {
+   "id": 139,
+   "start": 668.11,
+   "end": 670.49,
+   "text": " mikroskop word, chrome",
+   "temperature": 0.0,
+   "avg_logprob": -0.1691,
+   "compression_ratio": 1.523,
+   "no_speech_prob": 0.005
+  },
+  {
+   "id": 140,
+   "start": 670.49,
+   "end": 672.17,
+   "text": " dan youtube",
+   "temperature": 0.0,
+   "avg_logprob": -0.1691,
+   "compression_ratio": 1.523,
+   "no_speech_prob": 0.005
+  },
+  {
+   "id": 141,
+   "start": 672.17,
+   "end": 674.63,
+   "text": " yang ketiga ada",
+   "temperature": 0.0,
+   "avg_logprob": -0.1691,
+   "compression_ratio": 1.523,
+   "no_speech_prob": 0.005
+  },
+  {
+   "id": 142,
+   "start": 674.63,
+   "end": 676.63,
+   "text": " software utility",
+   "temperature": 0.0,
+   "avg_logprob": -0.1691,
+   "compression_ratio": 1.523,
+   "no_speech_prob": 0.005
+  },
+  {
+   "id": 143,
+   "start": 676.63,
+   "end": 678.33,
+   "text": " yaitu program",
+   "temperature": 0.0,
+   "avg_logprob": -0.1691,
+   "compression_ratio": 1.523,
+   "no_speech_prob": 0.005
+  },
+  {
+   "id": 144,
+   "start": 678.33,
+   "end": 680.51,
+   "text": " pembantu untuk merawat dan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1691,
+   "compression_ratio": 1.523,
+   "no_speech_prob": 0.005
+  },
+  {
+   "id": 145,
+   "start": 680.51,
+   "end": 682.53,
+   "text": " mengoptimalkan kinerja",
+   "temperature": 0.0,
+   "avg_logprob": -0.1691,
+   "compression_ratio": 1.523,
+   "no_speech_prob": 0.005
+  },
+  {
+   "id": 146,
+   "start": 682.53,
+   "end": 684.29,
+   "text": " komputer, contohnya itu ada",
+   "temperature": 0.0,
+   "avg_logprob": -0.1691,
+   "compression_ratio": 1.523,
+   "no_speech_prob": 0.005
+  },
+  {
+   "id": 147,
+   "start": 684.29,
+   "end": 686.65,
+   "text": " antivirus, winrar",
+   "temperature": 0.0,
+   "avg_logprob": -0.1691,
+   "compression_ratio": 1.523,
+   "no_speech_prob": 0.005
+  },
+  {
+   "id": 148,
+   "start": 686.65,
+   "end": 688.65,
+   "text": " disk cleaner",
+   "temperature": 0.0,
+   "avg_logprob": -0.1691,
+   "compression_ratio": 1.523,
+   "no_speech_prob": 0.005
+  },
+  {
+   "id": 149,
+   "start": 688.65,
+   "end": 694.06,
+   "text": " oke lanjut",
+   "temperature": 0.0,
+   "avg_logprob": -0.1691,
+   "compression_ratio": 1.523,
+   "no_speech_prob": 0.005
+  },
+  {
+   "id": 150,
+   "start": 694.06,
+   "end": 696.18,
+   "text": " disini ada dasar-dasar",
+   "temperature": 0.0,
+   "avg_logprob": -0.1691,
+   "compression_ratio": 1.523,
+   "no_speech_prob": 0.005
+  },
+  {
+   "id": 151,
+   "start": 696.18,
+   "end": 697.08,
+   "text": " internet",
+   "temperature": 0.0,
+   "avg_logprob": -0.1691,
+   "compression_ratio": 1.523,
+   "no_speech_prob": 0.005
+  },
+  {
+   "id": 152,
+   "start": 697.08,
+   "end": 699.52,
+   "text": " Yang pertama itu ada browser",
+   "temperature": 0.0,
+   "avg_logprob": -0.1166,
+   "compression_ratio": 1.573,
+   "no_speech_prob": 0.0066
+  },
+  {
+   "id": 153,
+   "start": 699.52,
+   "end": 704.32,
+   "text": " Browser adalah aplikasi untuk menjelajahi internet",
+   "temperature": 0.0,
+   "avg_logprob": -0.1166,
+   "compression_ratio": 1.573,
+   "no_speech_prob": 0.0066
+  },
+  {
+   "id": 154,
+   "start": 704.32,
+   "end": 710.46,
+   "text": " Contohnya disini ada Chrome, Firefox, AdGate, dan Safari",
+   "temperature": 0.0,
+   "avg_logprob": -0.1166,
+   "compression_ratio": 1.573,
+   "no_speech_prob": 0.0066
+  },
+  {
+   "id": 155,
+   "start": 710.46,
+   "end": 714.16,
+   "text": " Yang kedua ada search engine",
+   "temperature": 0.0,
+   "avg_logprob": -0.1166,
+   "compression_ratio": 1.573,
+   "no_speech_prob": 0.0066
+  },
+  {
+   "id": 156,
+   "start": 714.16,
+   "end": 719.18,
+   "text": " Search engine adalah mesin pencari informasi di internet",
+   "temperature": 0.0,
+   "avg_logprob": -0.1166,
+   "compression_ratio": 1.573,
+   "no_speech_prob": 0.0066
+  },
+  {
+   "id": 157,
+   "start": 719.18,
+   "end": 722.58,
+   "text": " Contohnya Google, Bing, dan Yahoo",
+   "temperature": 0.0,
+   "avg_logprob": -0.1166,
+   "compression_ratio": 1.573,
+   "no_speech_prob": 0.0066
+  },
+  {
+   "id": 158,
+   "start": 722.58,
+   "end": 726.04,
+   "text": " Yang ketiga ada website",
+   "temperature": 0.0,
+   "avg_logprob": -0.1166,
+   "compression_ratio": 1.573,
+   "no_speech_prob": 0.0066
+  },
+  {
+   "id": 159,
+   "start": 726.04,
+   "end": 732.02,
+   "text": " Website adalah kumpulan halaman di internet yang bisa diakses",
+   "temperature": 0.0,
+   "avg_logprob": -0.0693,
+   "compression_ratio": 1.554,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 160,
+   "start": 732.02,
+   "end": 736.56,
+   "text": " Menggunakan browser dan alamat URL",
+   "temperature": 0.0,
+   "avg_logprob": -0.0693,
+   "compression_ratio": 1.554,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 161,
+   "start": 736.56,
+   "end": 741.28,
+   "text": " Yang keempat ada email",
+   "temperature": 0.0,
+   "avg_logprob": -0.0693,
+   "compression_ratio": 1.554,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 162,
+   "start": 741.28,
+   "end": 749.68,
+   "text": " Email adalah surat elektronik untuk mengirim dan menerima pesan secara digital melalui internet",
+   "temperature": 0.0,
+   "avg_logprob": -0.0693,
+   "compression_ratio": 1.554,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 163,
+   "start": 749.68,
+   "end": 755.68,
+   "text": " Di sini ada keamanan internet",
+   "temperature": 0.0,
+   "avg_logprob": -0.0693,
+   "compression_ratio": 1.554,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 164,
+   "start": 755.68,
+   "end": 759.24,
+   "text": " Yang pertama itu ada password harus kuat",
+   "temperature": 0.0,
+   "avg_logprob": -0.0693,
+   "compression_ratio": 1.554,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 165,
+   "start": 759.24,
+   "end": 768.03,
+   "text": " Jangan membuat pasport kalian terlalu lemah atau mudah di jebol",
+   "temperature": 0.0,
+   "avg_logprob": -0.1608,
+   "compression_ratio": 1.398,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 166,
+   "start": 768.03,
+   "end": 771.85,
+   "text": " Yang kedua ada jaga privasi data",
+   "temperature": 0.0,
+   "avg_logprob": -0.1608,
+   "compression_ratio": 1.398,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 167,
+   "start": 771.85,
+   "end": 779.03,
+   "text": " Yang ketiga hindari finishing dan etika digital",
+   "temperature": 0.0,
+   "avg_logprob": -0.1608,
+   "compression_ratio": 1.398,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 168,
+   "start": 779.03,
+   "end": 781.57,
+   "text": " Lanjut",
+   "temperature": 0.0,
+   "avg_logprob": -0.1608,
+   "compression_ratio": 1.398,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 169,
+   "start": 781.57,
+   "end": 786.33,
+   "text": " Pengenalan algoritma",
+   "temperature": 0.0,
+   "avg_logprob": -0.1608,
+   "compression_ratio": 1.398,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 170,
+   "start": 786.33,
+   "end": 792.19,
+   "text": " Yang pertama itu ada tentukan masalah.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1394,
+   "compression_ratio": 1.526,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 171,
+   "start": 792.87,
+   "end": 805.61,
+   "text": " Nah, di sini tentukan masalah adalah identifikasi masalah yang ingin diselesaikan dengan jelas dan spesifik sebelum membuat algoritma.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1394,
+   "compression_ratio": 1.526,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 172,
+   "start": 807.81,
+   "end": 811.83,
+   "text": " Yang kedua, ada buat langkah.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1394,
+   "compression_ratio": 1.526,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 173,
+   "start": 811.83,
+   "end": 822.37,
+   "text": " Buat langkah dulu, susun langkah-langkah penyelesaian secara urut, logis, dan mudah dipahami oleh siapapun",
+   "temperature": 0.0,
+   "avg_logprob": -0.0727,
+   "compression_ratio": 1.568,
+   "no_speech_prob": 0.0006
+  },
+  {
+   "id": 174,
+   "start": 822.37,
+   "end": 829.35,
+   "text": " Yang ketiga, ada uji solusi",
+   "temperature": 0.0,
+   "avg_logprob": -0.0727,
+   "compression_ratio": 1.568,
+   "no_speech_prob": 0.0006
+  },
+  {
+   "id": 175,
+   "start": 829.35,
+   "end": 837.05,
+   "text": " Yaitu coba jalankan algoritma untuk memastikan setiap langkah-langkah berjalan benar",
+   "temperature": 0.0,
+   "avg_logprob": -0.0727,
+   "compression_ratio": 1.568,
+   "no_speech_prob": 0.0006
+  },
+  {
+   "id": 176,
+   "start": 837.05,
+   "end": 841.15,
+   "text": " Dan menghasilkan solusi yang tepat",
+   "temperature": 0.0,
+   "avg_logprob": -0.0727,
+   "compression_ratio": 1.568,
+   "no_speech_prob": 0.0006
+  },
+  {
+   "id": 177,
+   "start": 841.15,
+   "end": 845.81,
+   "text": " Nah itu adalah pengenalan algoritma",
+   "temperature": 0.0,
+   "avg_logprob": -0.1454,
+   "compression_ratio": 1.577,
+   "no_speech_prob": 0.0011
+  },
+  {
+   "id": 178,
+   "start": 845.81,
+   "end": 852.1,
+   "text": " Selanjutnya ada dasar pemprograman",
+   "temperature": 0.0,
+   "avg_logprob": -0.1454,
+   "compression_ratio": 1.577,
+   "no_speech_prob": 0.0011
+  },
+  {
+   "id": 179,
+   "start": 852.1,
+   "end": 854.92,
+   "text": " Yang pertama itu ada variable",
+   "temperature": 0.0,
+   "avg_logprob": -0.1454,
+   "compression_ratio": 1.577,
+   "no_speech_prob": 0.0011
+  },
+  {
+   "id": 180,
+   "start": 854.92,
+   "end": 859.2,
+   "text": " Variable adalah tempat menyimpan data dalam program",
+   "temperature": 0.0,
+   "avg_logprob": -0.1454,
+   "compression_ratio": 1.577,
+   "no_speech_prob": 0.0011
+  },
+  {
+   "id": 181,
+   "start": 859.2,
+   "end": 868.38,
+   "text": " Contohnya nama sama dengan tanda petik 2, budi tanda petik 2, nilai sama dengan 90",
+   "temperature": 0.0,
+   "avg_logprob": -0.1454,
+   "compression_ratio": 1.577,
+   "no_speech_prob": 0.0011
+  },
+  {
+   "id": 182,
+   "start": 868.38,
+   "end": 875.26,
+   "text": " Yang kedua ada kondisi if garis strip else",
+   "temperature": 0.0,
+   "avg_logprob": -0.1905,
+   "compression_ratio": 1.362,
+   "no_speech_prob": 0.0054
+  },
+  {
+   "id": 183,
+   "start": 875.26,
+   "end": 879.56,
+   "text": " Kondisi digunakan untuk membuat keputusan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1905,
+   "compression_ratio": 1.362,
+   "no_speech_prob": 0.0054
+  },
+  {
+   "id": 184,
+   "start": 879.56,
+   "end": 887.86,
+   "text": " Contoh, jika nilai lebih besar sama dengan 75, maka",
+   "temperature": 0.0,
+   "avg_logprob": -0.1905,
+   "compression_ratio": 1.362,
+   "no_speech_prob": 0.0054
+  },
+  {
+   "id": 185,
+   "start": 887.86,
+   "end": 893.4,
+   "text": " Tanda petik 2 lulus, tanda petik 2 selan itu remedy",
+   "temperature": 0.0,
+   "avg_logprob": -0.1905,
+   "compression_ratio": 1.362,
+   "no_speech_prob": 0.0054
+  },
+  {
+   "id": 186,
+   "start": 893.4,
+   "end": 898.48,
+   "text": " Yang ketiga ada perulangan loop",
+   "temperature": 0.0,
+   "avg_logprob": -0.1348,
+   "compression_ratio": 1.509,
+   "no_speech_prob": 0.0171
+  },
+  {
+   "id": 187,
+   "start": 898.48,
+   "end": 902.56,
+   "text": " Loop digunakan untuk mengulang perintah berkali-kali",
+   "temperature": 0.0,
+   "avg_logprob": -0.1348,
+   "compression_ratio": 1.509,
+   "no_speech_prob": 0.0171
+  },
+  {
+   "id": 188,
+   "start": 902.56,
+   "end": 906.52,
+   "text": " Contohnya for i sama dengan 1 sampai 10",
+   "temperature": 0.0,
+   "avg_logprob": -0.1348,
+   "compression_ratio": 1.509,
+   "no_speech_prob": 0.0171
+  },
+  {
+   "id": 189,
+   "start": 906.52,
+   "end": 909.74,
+   "text": " Cetak angka i",
+   "temperature": 0.0,
+   "avg_logprob": -0.1348,
+   "compression_ratio": 1.509,
+   "no_speech_prob": 0.0171
+  },
+  {
+   "id": 190,
+   "start": 909.74,
+   "end": 915.05,
+   "text": " Etika digital",
+   "temperature": 0.0,
+   "avg_logprob": -0.1348,
+   "compression_ratio": 1.509,
+   "no_speech_prob": 0.0171
+  },
+  {
+   "id": 191,
+   "start": 915.05,
+   "end": 923.35,
+   "text": " Etika digital adalah tanggung jawab kita dalam berpelilaku baik dan sopan di dunia maya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1348,
+   "compression_ratio": 1.509,
+   "no_speech_prob": 0.0171
+  },
+  {
+   "id": 192,
+   "start": 923.35,
+   "end": 930.67,
+   "text": " Setiap tindakan online memiliki dampak nyata bagi diri sendiri dan orang lain",
+   "temperature": 0.0,
+   "avg_logprob": -0.1049,
+   "compression_ratio": 1.535,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 193,
+   "start": 930.67,
+   "end": 936.55,
+   "text": " Nah disini ada hak cipta digital",
+   "temperature": 0.0,
+   "avg_logprob": -0.1049,
+   "compression_ratio": 1.535,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 194,
+   "start": 936.55,
+   "end": 941.19,
+   "text": " Yaitu menghargai karya orang lain di internet",
+   "temperature": 0.0,
+   "avg_logprob": -0.1049,
+   "compression_ratio": 1.535,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 195,
+   "start": 941.19,
+   "end": 947.03,
+   "text": " Jangan menyalin atau menyebar konten tanpa izin pemiliknya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1049,
+   "compression_ratio": 1.535,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 196,
+   "start": 947.03,
+   "end": 950.83,
+   "text": " Yang kedua ada cyberbullying",
+   "temperature": 0.0,
+   "avg_logprob": -0.1049,
+   "compression_ratio": 1.535,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 197,
+   "start": 950.83,
+   "end": 958.81,
+   "text": " Yaitu perundungan siber adalah tindakan menyakiti orang lain secara online",
+   "temperature": 0.0,
+   "avg_logprob": -0.1234,
+   "compression_ratio": 1.471,
+   "no_speech_prob": 0.0087
+  },
+  {
+   "id": 198,
+   "start": 958.81,
+   "end": 964.59,
+   "text": " Jadilah pengguna internet yang ramah dan bertanggung jawab",
+   "temperature": 0.0,
+   "avg_logprob": -0.1234,
+   "compression_ratio": 1.471,
+   "no_speech_prob": 0.0087
+  },
+  {
+   "id": 199,
+   "start": 964.59,
+   "end": 968.17,
+   "text": " Yang ketiga ada jejak digital",
+   "temperature": 0.0,
+   "avg_logprob": -0.1234,
+   "compression_ratio": 1.471,
+   "no_speech_prob": 0.0087
+  },
+  {
+   "id": 200,
+   "start": 968.17,
+   "end": 972.93,
+   "text": " Setiap aktivitas online meninggalkan jejak",
+   "temperature": 0.0,
+   "avg_logprob": -0.1234,
+   "compression_ratio": 1.471,
+   "no_speech_prob": 0.0087
+  },
+  {
+   "id": 201,
+   "start": 972.93,
+   "end": 981.97,
+   "text": " Jaga privasi dan reputasimu dengan bijak dalam berbagi informasi",
+   "temperature": 0.0,
+   "avg_logprob": -0.1213,
+   "compression_ratio": 1.456,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 202,
+   "start": 981.97,
+   "end": 989.94,
+   "text": " Oke cukup terima kasih",
+   "temperature": 0.0,
+   "avg_logprob": -0.1213,
+   "compression_ratio": 1.456,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 203,
+   "start": 989.94,
+   "end": 994.74,
+   "text": " Jadilah generasi digital yang cerdas dan bertanggung jawab",
+   "temperature": 0.0,
+   "avg_logprob": -0.1213,
+   "compression_ratio": 1.456,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 204,
+   "start": 995.76,
+   "end": 1002.64,
+   "text": " Teruslah belajar berkreasi dan gunakan teknologi untuk hal-hal positif",
+   "temperature": 0.0,
+   "avg_logprob": -0.1213,
+   "compression_ratio": 1.456,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 205,
+   "start": 1002.64,
+   "end": 1005.76,
+   "text": " Cukup sekian pertemuan kali ini",
+   "temperature": 0.0,
+   "avg_logprob": -0.1213,
+   "compression_ratio": 1.456,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 206,
+   "start": 1005.76,
+   "end": 1006.94,
+   "text": " Bapak akhiri",
+   "temperature": 0.0,
+   "avg_logprob": -0.1771,
+   "compression_ratio": 0.966,
+   "no_speech_prob": 0.049
+  },
+  {
+   "id": 207,
+   "start": 1006.94,
+   "end": 1012.0,
+   "text": " Wassalamualaikum warahmatullahi wabarakatuh",
+   "temperature": 0.0,
+   "avg_logprob": -0.1771,
+   "compression_ratio": 0.966,
+   "no_speech_prob": 0.049
+  }
+ ]
+}

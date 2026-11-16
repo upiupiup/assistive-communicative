@@ -1,0 +1,3809 @@
+{
+ "file_id": "AOK-01",
+ "konfigurasi": "dasar",
+ "model": "large-v3",
+ "compute_type": "float16",
+ "parameter": {
+  "language": "id",
+  "task": "transcribe",
+  "beam_size": 5,
+  "temperature": [
+   0.0,
+   0.2,
+   0.4,
+   0.6,
+   0.8,
+   1.0
+  ],
+  "vad_filter": true,
+  "condition_on_previous_text": false,
+  "word_timestamps": false
+ },
+ "info": {
+  "duration": 832.2343125,
+  "duration_after_vad": 816.2343125,
+  "language": "id"
+ },
+ "segmen": [
+  {
+   "id": 1,
+   "start": 0.0,
+   "end": 1.74,
+   "text": " Assalamualaikum warahmatullahi wabarakatuh",
+   "temperature": 0.0,
+   "avg_logprob": -0.1423,
+   "compression_ratio": 1.612,
+   "no_speech_prob": 0.342
+  },
+  {
+   "id": 2,
+   "start": 1.74,
+   "end": 4.12,
+   "text": " Dengan saya Rahmat Dhani Prima Nanda",
+   "temperature": 0.0,
+   "avg_logprob": -0.1423,
+   "compression_ratio": 1.612,
+   "no_speech_prob": 0.342
+  },
+  {
+   "id": 3,
+   "start": 4.12,
+   "end": 6.56,
+   "text": " Pada pertemuan kali ini",
+   "temperature": 0.0,
+   "avg_logprob": -0.1423,
+   "compression_ratio": 1.612,
+   "no_speech_prob": 0.342
+  },
+  {
+   "id": 4,
+   "start": 6.56,
+   "end": 8.42,
+   "text": " Saya akan membahas tentang",
+   "temperature": 0.0,
+   "avg_logprob": -0.1423,
+   "compression_ratio": 1.612,
+   "no_speech_prob": 0.342
+  },
+  {
+   "id": 5,
+   "start": 8.42,
+   "end": 10.32,
+   "text": " Matakli Aksitektur",
+   "temperature": 0.0,
+   "avg_logprob": -0.1423,
+   "compression_ratio": 1.612,
+   "no_speech_prob": 0.342
+  },
+  {
+   "id": 6,
+   "start": 10.32,
+   "end": 12.3,
+   "text": " Dan Organisasi Komputer atau AUK",
+   "temperature": 0.0,
+   "avg_logprob": -0.1423,
+   "compression_ratio": 1.612,
+   "no_speech_prob": 0.342
+  },
+  {
+   "id": 7,
+   "start": 12.3,
+   "end": 13.7,
+   "text": " Dengan topik",
+   "temperature": 0.0,
+   "avg_logprob": -0.1423,
+   "compression_ratio": 1.612,
+   "no_speech_prob": 0.342
+  },
+  {
+   "id": 8,
+   "start": 13.7,
+   "end": 15.84,
+   "text": " Konsep Dasar dan Evalusi Komputer",
+   "temperature": 0.0,
+   "avg_logprob": -0.1423,
+   "compression_ratio": 1.612,
+   "no_speech_prob": 0.342
+  },
+  {
+   "id": 9,
+   "start": 15.84,
+   "end": 17.22,
+   "text": " Oke",
+   "temperature": 0.0,
+   "avg_logprob": -0.1423,
+   "compression_ratio": 1.612,
+   "no_speech_prob": 0.342
+  },
+  {
+   "id": 10,
+   "start": 17.22,
+   "end": 19.58,
+   "text": " Untuk yang pertama",
+   "temperature": 0.0,
+   "avg_logprob": -0.1423,
+   "compression_ratio": 1.612,
+   "no_speech_prob": 0.342
+  },
+  {
+   "id": 11,
+   "start": 19.58,
+   "end": 21.94,
+   "text": " Pendahuluannya adalah bagaimana nanti",
+   "temperature": 0.0,
+   "avg_logprob": -0.1423,
+   "compression_ratio": 1.612,
+   "no_speech_prob": 0.342
+  },
+  {
+   "id": 12,
+   "start": 21.94,
+   "end": 23.46,
+   "text": " Kita bisa memahami",
+   "temperature": 0.0,
+   "avg_logprob": -0.1423,
+   "compression_ratio": 1.612,
+   "no_speech_prob": 0.342
+  },
+  {
+   "id": 13,
+   "start": 23.46,
+   "end": 26.2,
+   "text": " Struktur dan fungsi umum pada komputer",
+   "temperature": 0.0,
+   "avg_logprob": -0.1423,
+   "compression_ratio": 1.612,
+   "no_speech_prob": 0.342
+  },
+  {
+   "id": 14,
+   "start": 26.2,
+   "end": 27.94,
+   "text": " Kemudian menjabarkan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1423,
+   "compression_ratio": 1.612,
+   "no_speech_prob": 0.342
+  },
+  {
+   "id": 15,
+   "start": 27.94,
+   "end": 29.74,
+   "text": " Perkembangan dan evolusi komputer",
+   "temperature": 0.0,
+   "avg_logprob": -0.1423,
+   "compression_ratio": 1.612,
+   "no_speech_prob": 0.342
+  },
+  {
+   "id": 16,
+   "start": 29.74,
+   "end": 31.68,
+   "text": " dari generasi ke generasi",
+   "temperature": 0.0,
+   "avg_logprob": -0.1026,
+   "compression_ratio": 1.743,
+   "no_speech_prob": 0.0103
+  },
+  {
+   "id": 17,
+   "start": 31.68,
+   "end": 33.8,
+   "text": " mampu menjelaskan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1026,
+   "compression_ratio": 1.743,
+   "no_speech_prob": 0.0103
+  },
+  {
+   "id": 18,
+   "start": 33.8,
+   "end": 35.78,
+   "text": " gambaran umum evolusi arsitektur",
+   "temperature": 0.0,
+   "avg_logprob": -0.1026,
+   "compression_ratio": 1.743,
+   "no_speech_prob": 0.0103
+  },
+  {
+   "id": 19,
+   "start": 35.78,
+   "end": 37.78,
+   "text": " x86 dan mampu",
+   "temperature": 0.0,
+   "avg_logprob": -0.1026,
+   "compression_ratio": 1.743,
+   "no_speech_prob": 0.0103
+  },
+  {
+   "id": 20,
+   "start": 37.78,
+   "end": 39.18,
+   "text": " menjelaskan embedded system",
+   "temperature": 0.0,
+   "avg_logprob": -0.1026,
+   "compression_ratio": 1.743,
+   "no_speech_prob": 0.0103
+  },
+  {
+   "id": 21,
+   "start": 39.18,
+   "end": 41.74,
+   "text": " nah nanti kita akan membahas",
+   "temperature": 0.0,
+   "avg_logprob": -0.1026,
+   "compression_ratio": 1.743,
+   "no_speech_prob": 0.0103
+  },
+  {
+   "id": 22,
+   "start": 41.74,
+   "end": 42.78,
+   "text": " beberapa materi yang",
+   "temperature": 0.0,
+   "avg_logprob": -0.1026,
+   "compression_ratio": 1.743,
+   "no_speech_prob": 0.0103
+  },
+  {
+   "id": 23,
+   "start": 42.78,
+   "end": 45.52,
+   "text": " akan kita gunakan nantinya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1026,
+   "compression_ratio": 1.743,
+   "no_speech_prob": 0.0103
+  },
+  {
+   "id": 24,
+   "start": 45.52,
+   "end": 47.66,
+   "text": " yaitu arsitektur",
+   "temperature": 0.0,
+   "avg_logprob": -0.1026,
+   "compression_ratio": 1.743,
+   "no_speech_prob": 0.0103
+  },
+  {
+   "id": 25,
+   "start": 47.66,
+   "end": 48.96,
+   "text": " dan organisasi itu sendiri",
+   "temperature": 0.0,
+   "avg_logprob": -0.1026,
+   "compression_ratio": 1.743,
+   "no_speech_prob": 0.0103
+  },
+  {
+   "id": 26,
+   "start": 48.96,
+   "end": 51.46,
+   "text": " struktur dan fungsi secara komputer",
+   "temperature": 0.0,
+   "avg_logprob": -0.1026,
+   "compression_ratio": 1.743,
+   "no_speech_prob": 0.0103
+  },
+  {
+   "id": 27,
+   "start": 51.46,
+   "end": 53.82,
+   "text": " evolusi intel x86",
+   "temperature": 0.0,
+   "avg_logprob": -0.1026,
+   "compression_ratio": 1.743,
+   "no_speech_prob": 0.0103
+  },
+  {
+   "id": 28,
+   "start": 53.82,
+   "end": 54.72,
+   "text": " embedded dan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1026,
+   "compression_ratio": 1.743,
+   "no_speech_prob": 0.0103
+  },
+  {
+   "id": 29,
+   "start": 54.72,
+   "end": 56.84,
+   "text": " ALM serta cloud computing",
+   "temperature": 0.0,
+   "avg_logprob": -0.1026,
+   "compression_ratio": 1.743,
+   "no_speech_prob": 0.0103
+  },
+  {
+   "id": 30,
+   "start": 56.84,
+   "end": 59.44,
+   "text": " oke, nah pertama yang kita",
+   "temperature": 0.0,
+   "avg_logprob": -0.1026,
+   "compression_ratio": 1.743,
+   "no_speech_prob": 0.0103
+  },
+  {
+   "id": 31,
+   "start": 59.44,
+   "end": 61.4,
+   "text": " bahas disini adalah arsitektur",
+   "temperature": 0.0,
+   "avg_logprob": -0.1175,
+   "compression_ratio": 1.792,
+   "no_speech_prob": 0.0505
+  },
+  {
+   "id": 32,
+   "start": 61.4,
+   "end": 62.5,
+   "text": " dan organisasi",
+   "temperature": 0.0,
+   "avg_logprob": -0.1175,
+   "compression_ratio": 1.792,
+   "no_speech_prob": 0.0505
+  },
+  {
+   "id": 33,
+   "start": 62.5,
+   "end": 65.5,
+   "text": " perlu kita ketahui terlebih dahulu",
+   "temperature": 0.0,
+   "avg_logprob": -0.1175,
+   "compression_ratio": 1.792,
+   "no_speech_prob": 0.0505
+  },
+  {
+   "id": 34,
+   "start": 65.5,
+   "end": 67.1,
+   "text": " apa sih yang namanya arsitektur",
+   "temperature": 0.0,
+   "avg_logprob": -0.1175,
+   "compression_ratio": 1.792,
+   "no_speech_prob": 0.0505
+  },
+  {
+   "id": 35,
+   "start": 67.1,
+   "end": 68.92,
+   "text": " jadi arsitektur itu",
+   "temperature": 0.0,
+   "avg_logprob": -0.1175,
+   "compression_ratio": 1.792,
+   "no_speech_prob": 0.0505
+  },
+  {
+   "id": 36,
+   "start": 68.92,
+   "end": 70.66,
+   "text": " bagaimana kita",
+   "temperature": 0.0,
+   "avg_logprob": -0.1175,
+   "compression_ratio": 1.792,
+   "no_speech_prob": 0.0505
+  },
+  {
+   "id": 37,
+   "start": 70.66,
+   "end": 73.2,
+   "text": " mendesain komputer kita",
+   "temperature": 0.0,
+   "avg_logprob": -0.1175,
+   "compression_ratio": 1.792,
+   "no_speech_prob": 0.0505
+  },
+  {
+   "id": 38,
+   "start": 73.2,
+   "end": 75.48,
+   "text": " yang mana kita akan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1175,
+   "compression_ratio": 1.792,
+   "no_speech_prob": 0.0505
+  },
+  {
+   "id": 39,
+   "start": 75.48,
+   "end": 78.12,
+   "text": " melihat dari atribut-atribut",
+   "temperature": 0.0,
+   "avg_logprob": -0.1175,
+   "compression_ratio": 1.792,
+   "no_speech_prob": 0.0505
+  },
+  {
+   "id": 40,
+   "start": 78.12,
+   "end": 79.5,
+   "text": " untuk",
+   "temperature": 0.0,
+   "avg_logprob": -0.1175,
+   "compression_ratio": 1.792,
+   "no_speech_prob": 0.0505
+  },
+  {
+   "id": 41,
+   "start": 79.5,
+   "end": 81.58,
+   "text": " visible terhadap programmer",
+   "temperature": 0.0,
+   "avg_logprob": -0.1175,
+   "compression_ratio": 1.792,
+   "no_speech_prob": 0.0505
+  },
+  {
+   "id": 42,
+   "start": 81.58,
+   "end": 83.76,
+   "text": " atau yang bisa dikelola oleh",
+   "temperature": 0.0,
+   "avg_logprob": -0.1175,
+   "compression_ratio": 1.792,
+   "no_speech_prob": 0.0505
+  },
+  {
+   "id": 43,
+   "start": 83.76,
+   "end": 84.7,
+   "text": " programmer",
+   "temperature": 0.0,
+   "avg_logprob": -0.1175,
+   "compression_ratio": 1.792,
+   "no_speech_prob": 0.0505
+  },
+  {
+   "id": 44,
+   "start": 84.7,
+   "end": 87.76,
+   "text": " yang nantinya dia akan memberikan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1175,
+   "compression_ratio": 1.792,
+   "no_speech_prob": 0.0505
+  },
+  {
+   "id": 45,
+   "start": 87.76,
+   "end": 89.16,
+   "text": " dampak langsung",
+   "temperature": 0.0,
+   "avg_logprob": -0.1175,
+   "compression_ratio": 1.792,
+   "no_speech_prob": 0.0505
+  },
+  {
+   "id": 46,
+   "start": 89.16,
+   "end": 91.1,
+   "text": " pada sebuah eksekusi",
+   "temperature": 0.0,
+   "avg_logprob": -0.1251,
+   "compression_ratio": 1.718,
+   "no_speech_prob": 0.0073
+  },
+  {
+   "id": 47,
+   "start": 91.1,
+   "end": 93.38,
+   "text": " jadi kita punya program",
+   "temperature": 0.0,
+   "avg_logprob": -0.1251,
+   "compression_ratio": 1.718,
+   "no_speech_prob": 0.0073
+  },
+  {
+   "id": 48,
+   "start": 93.38,
+   "end": 94.86,
+   "text": " kemudian kita bisa eksekusi",
+   "temperature": 0.0,
+   "avg_logprob": -0.1251,
+   "compression_ratio": 1.718,
+   "no_speech_prob": 0.0073
+  },
+  {
+   "id": 49,
+   "start": 94.86,
+   "end": 97.18,
+   "text": " baik itu secara logik, logis",
+   "temperature": 0.0,
+   "avg_logprob": -0.1251,
+   "compression_ratio": 1.718,
+   "no_speech_prob": 0.0073
+  },
+  {
+   "id": 50,
+   "start": 97.18,
+   "end": 98.42,
+   "text": " ataupun nanti",
+   "temperature": 0.0,
+   "avg_logprob": -0.1251,
+   "compression_ratio": 1.718,
+   "no_speech_prob": 0.0073
+  },
+  {
+   "id": 51,
+   "start": 98.42,
+   "end": 101.42,
+   "text": " berdasarkan instruksi",
+   "temperature": 0.0,
+   "avg_logprob": -0.1251,
+   "compression_ratio": 1.718,
+   "no_speech_prob": 0.0073
+  },
+  {
+   "id": 52,
+   "start": 101.42,
+   "end": 103.0,
+   "text": " nah contohnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1251,
+   "compression_ratio": 1.718,
+   "no_speech_prob": 0.0073
+  },
+  {
+   "id": 53,
+   "start": 103.0,
+   "end": 105.26,
+   "text": " disini ada set instruksi, kemudian jumlah",
+   "temperature": 0.0,
+   "avg_logprob": -0.1251,
+   "compression_ratio": 1.718,
+   "no_speech_prob": 0.0073
+  },
+  {
+   "id": 54,
+   "start": 105.26,
+   "end": 107.06,
+   "text": " bit yang digunakan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1251,
+   "compression_ratio": 1.718,
+   "no_speech_prob": 0.0073
+  },
+  {
+   "id": 55,
+   "start": 107.06,
+   "end": 108.62,
+   "text": " untuk berbagi tipe data",
+   "temperature": 0.0,
+   "avg_logprob": -0.1251,
+   "compression_ratio": 1.718,
+   "no_speech_prob": 0.0073
+  },
+  {
+   "id": 56,
+   "start": 108.62,
+   "end": 110.62,
+   "text": " entah itu angka ataupun karakter",
+   "temperature": 0.0,
+   "avg_logprob": -0.1251,
+   "compression_ratio": 1.718,
+   "no_speech_prob": 0.0073
+  },
+  {
+   "id": 57,
+   "start": 110.62,
+   "end": 113.32,
+   "text": " I.O. dan contohnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1251,
+   "compression_ratio": 1.718,
+   "no_speech_prob": 0.0073
+  },
+  {
+   "id": 58,
+   "start": 113.32,
+   "end": 114.78,
+   "text": " lagi adalah teknik pengelamatan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1251,
+   "compression_ratio": 1.718,
+   "no_speech_prob": 0.0073
+  },
+  {
+   "id": 59,
+   "start": 114.78,
+   "end": 117.26,
+   "text": " memori, contoh yang lain lagi",
+   "temperature": 0.0,
+   "avg_logprob": -0.1251,
+   "compression_ratio": 1.718,
+   "no_speech_prob": 0.0073
+  },
+  {
+   "id": 60,
+   "start": 117.26,
+   "end": 117.8,
+   "text": " misalkan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1251,
+   "compression_ratio": 1.718,
+   "no_speech_prob": 0.0073
+  },
+  {
+   "id": 61,
+   "start": 117.8,
+   "end": 120.56,
+   "text": " Pada sebuah",
+   "temperature": 0.0,
+   "avg_logprob": -0.1348,
+   "compression_ratio": 1.791,
+   "no_speech_prob": 0.0048
+  },
+  {
+   "id": 62,
+   "start": 120.56,
+   "end": 122.56,
+   "text": " Instruksi",
+   "temperature": 0.0,
+   "avg_logprob": -0.1348,
+   "compression_ratio": 1.791,
+   "no_speech_prob": 0.0048
+  },
+  {
+   "id": 63,
+   "start": 122.56,
+   "end": 123.86,
+   "text": " Ada tidak",
+   "temperature": 0.0,
+   "avg_logprob": -0.1348,
+   "compression_ratio": 1.791,
+   "no_speech_prob": 0.0048
+  },
+  {
+   "id": 64,
+   "start": 123.86,
+   "end": 127.02,
+   "text": " Di dalam program kita itu",
+   "temperature": 0.0,
+   "avg_logprob": -0.1348,
+   "compression_ratio": 1.791,
+   "no_speech_prob": 0.0048
+  },
+  {
+   "id": 65,
+   "start": 127.02,
+   "end": 128.36,
+   "text": " Untuk perkalian",
+   "temperature": 0.0,
+   "avg_logprob": -0.1348,
+   "compression_ratio": 1.791,
+   "no_speech_prob": 0.0048
+  },
+  {
+   "id": 66,
+   "start": 128.36,
+   "end": 129.82,
+   "text": " Nah itu arsitekturnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1348,
+   "compression_ratio": 1.791,
+   "no_speech_prob": 0.0048
+  },
+  {
+   "id": 67,
+   "start": 129.82,
+   "end": 132.1,
+   "text": " Apakah di komputer kita itu",
+   "temperature": 0.0,
+   "avg_logprob": -0.1348,
+   "compression_ratio": 1.791,
+   "no_speech_prob": 0.0048
+  },
+  {
+   "id": 68,
+   "start": 132.1,
+   "end": 133.44,
+   "text": " Ada instruksi perkalian",
+   "temperature": 0.0,
+   "avg_logprob": -0.1348,
+   "compression_ratio": 1.791,
+   "no_speech_prob": 0.0048
+  },
+  {
+   "id": 69,
+   "start": 133.44,
+   "end": 136.4,
+   "text": " Nah kemudian dibahas lagi",
+   "temperature": 0.0,
+   "avg_logprob": -0.1348,
+   "compression_ratio": 1.791,
+   "no_speech_prob": 0.0048
+  },
+  {
+   "id": 70,
+   "start": 136.4,
+   "end": 137.5,
+   "text": " Di organisasi",
+   "temperature": 0.0,
+   "avg_logprob": -0.1348,
+   "compression_ratio": 1.791,
+   "no_speech_prob": 0.0048
+  },
+  {
+   "id": 71,
+   "start": 137.5,
+   "end": 140.1,
+   "text": " Bagaimana komputer itu bekerja",
+   "temperature": 0.0,
+   "avg_logprob": -0.1348,
+   "compression_ratio": 1.791,
+   "no_speech_prob": 0.0048
+  },
+  {
+   "id": 72,
+   "start": 140.1,
+   "end": 142.54,
+   "text": " Atau misalkan kalau tadi perkalian",
+   "temperature": 0.0,
+   "avg_logprob": -0.1348,
+   "compression_ratio": 1.791,
+   "no_speech_prob": 0.0048
+  },
+  {
+   "id": 73,
+   "start": 142.54,
+   "end": 144.66,
+   "text": " Bagaimana perkalian itu",
+   "temperature": 0.0,
+   "avg_logprob": -0.1348,
+   "compression_ratio": 1.791,
+   "no_speech_prob": 0.0048
+  },
+  {
+   "id": 74,
+   "start": 144.66,
+   "end": 146.32,
+   "text": " Di instruksikan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1348,
+   "compression_ratio": 1.791,
+   "no_speech_prob": 0.0048
+  },
+  {
+   "id": 75,
+   "start": 146.32,
+   "end": 147.74,
+   "text": " Atau di implementasikan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1348,
+   "compression_ratio": 1.791,
+   "no_speech_prob": 0.0048
+  },
+  {
+   "id": 76,
+   "start": 147.74,
+   "end": 149.6,
+   "text": " Apakah secara hardware",
+   "temperature": 0.0,
+   "avg_logprob": -0.2067,
+   "compression_ratio": 1.491,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 77,
+   "start": 149.6,
+   "end": 151.62,
+   "text": " Ataukah",
+   "temperature": 0.0,
+   "avg_logprob": -0.2067,
+   "compression_ratio": 1.491,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 78,
+   "start": 151.62,
+   "end": 153.28,
+   "text": " Secara",
+   "temperature": 0.0,
+   "avg_logprob": -0.2067,
+   "compression_ratio": 1.491,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 79,
+   "start": 153.28,
+   "end": 155.7,
+   "text": " Penambahan berulang-ulang",
+   "temperature": 0.0,
+   "avg_logprob": -0.2067,
+   "compression_ratio": 1.491,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 80,
+   "start": 155.7,
+   "end": 157.12,
+   "text": " Misalkan",
+   "temperature": 0.0,
+   "avg_logprob": -0.2067,
+   "compression_ratio": 1.491,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 81,
+   "start": 157.12,
+   "end": 159.62,
+   "text": " 5 x 2",
+   "temperature": 0.0,
+   "avg_logprob": -0.2067,
+   "compression_ratio": 1.491,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 82,
+   "start": 159.62,
+   "end": 164.2,
+   "text": " Itu kan sama dengan 5 tambah 5",
+   "temperature": 0.0,
+   "avg_logprob": -0.2067,
+   "compression_ratio": 1.491,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 83,
+   "start": 164.2,
+   "end": 166.84,
+   "text": " Nah kita mau langsung seperti ini",
+   "temperature": 0.0,
+   "avg_logprob": -0.2067,
+   "compression_ratio": 1.491,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 84,
+   "start": 166.84,
+   "end": 168.32,
+   "text": " Atau seperti ini",
+   "temperature": 0.0,
+   "avg_logprob": -0.2067,
+   "compression_ratio": 1.491,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 85,
+   "start": 168.32,
+   "end": 171.38,
+   "text": " Nah itu adalah bagaimana komputer itu bekerja",
+   "temperature": 0.0,
+   "avg_logprob": -0.2067,
+   "compression_ratio": 1.491,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 86,
+   "start": 171.38,
+   "end": 175.22,
+   "text": " Jadi unit-unit operasional dan interkoneksinya yang",
+   "temperature": 0.0,
+   "avg_logprob": -0.2067,
+   "compression_ratio": 1.491,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 87,
+   "start": 175.22,
+   "end": 177.18,
+   "text": " mewujudkan spesifikasi",
+   "temperature": 0.0,
+   "avg_logprob": -0.1734,
+   "compression_ratio": 1.784,
+   "no_speech_prob": 0.0055
+  },
+  {
+   "id": 88,
+   "start": 177.18,
+   "end": 178.34,
+   "text": " arsitektur",
+   "temperature": 0.0,
+   "avg_logprob": -0.1734,
+   "compression_ratio": 1.784,
+   "no_speech_prob": 0.0055
+  },
+  {
+   "id": 89,
+   "start": 178.34,
+   "end": 181.14,
+   "text": " seperti tadi, rincian hardware pendukungnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1734,
+   "compression_ratio": 1.784,
+   "no_speech_prob": 0.0055
+  },
+  {
+   "id": 90,
+   "start": 181.14,
+   "end": 183.1,
+   "text": " jadi misalkan kita mau",
+   "temperature": 0.0,
+   "avg_logprob": -0.1734,
+   "compression_ratio": 1.784,
+   "no_speech_prob": 0.0055
+  },
+  {
+   "id": 91,
+   "start": 183.1,
+   "end": 184.28,
+   "text": " nambah hardware itu",
+   "temperature": 0.0,
+   "avg_logprob": -0.1734,
+   "compression_ratio": 1.784,
+   "no_speech_prob": 0.0055
+  },
+  {
+   "id": 92,
+   "start": 184.28,
+   "end": 186.88,
+   "text": " apakah baru atau",
+   "temperature": 0.0,
+   "avg_logprob": -0.1734,
+   "compression_ratio": 1.784,
+   "no_speech_prob": 0.0055
+  },
+  {
+   "id": 93,
+   "start": 186.88,
+   "end": 188.14,
+   "text": " secara berulang",
+   "temperature": 0.0,
+   "avg_logprob": -0.1734,
+   "compression_ratio": 1.784,
+   "no_speech_prob": 0.0055
+  },
+  {
+   "id": 94,
+   "start": 188.14,
+   "end": 191.06,
+   "text": " seperti tadi perkalian, apakah kita",
+   "temperature": 0.0,
+   "avg_logprob": -0.1734,
+   "compression_ratio": 1.784,
+   "no_speech_prob": 0.0055
+  },
+  {
+   "id": 95,
+   "start": 191.06,
+   "end": 192.82,
+   "text": " menggunakan perkalian secara langsung",
+   "temperature": 0.0,
+   "avg_logprob": -0.1734,
+   "compression_ratio": 1.784,
+   "no_speech_prob": 0.0055
+  },
+  {
+   "id": 96,
+   "start": 192.82,
+   "end": 195.36,
+   "text": " ataukah dengan cara penambahan berulang",
+   "temperature": 0.0,
+   "avg_logprob": -0.1734,
+   "compression_ratio": 1.784,
+   "no_speech_prob": 0.0055
+  },
+  {
+   "id": 97,
+   "start": 195.36,
+   "end": 196.32,
+   "text": " yaitu",
+   "temperature": 0.0,
+   "avg_logprob": -0.1734,
+   "compression_ratio": 1.784,
+   "no_speech_prob": 0.0055
+  },
+  {
+   "id": 98,
+   "start": 196.32,
+   "end": 199.06,
+   "text": " organisasinya, bagaimana komputer itu",
+   "temperature": 0.0,
+   "avg_logprob": -0.1734,
+   "compression_ratio": 1.784,
+   "no_speech_prob": 0.0055
+  },
+  {
+   "id": 99,
+   "start": 199.06,
+   "end": 200.16,
+   "text": " bekerja",
+   "temperature": 0.0,
+   "avg_logprob": -0.1734,
+   "compression_ratio": 1.784,
+   "no_speech_prob": 0.0055
+  },
+  {
+   "id": 100,
+   "start": 200.16,
+   "end": 202.96,
+   "text": " kemudian dari sisi",
+   "temperature": 0.0,
+   "avg_logprob": -0.1734,
+   "compression_ratio": 1.784,
+   "no_speech_prob": 0.0055
+  },
+  {
+   "id": 101,
+   "start": 202.96,
+   "end": 205.06,
+   "text": " yang lain, arsitektur dan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1734,
+   "compression_ratio": 1.784,
+   "no_speech_prob": 0.0055
+  },
+  {
+   "id": 102,
+   "start": 205.06,
+   "end": 207.36,
+   "text": " organisasi, misalkan kita punya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1767,
+   "compression_ratio": 1.58,
+   "no_speech_prob": 0.0164
+  },
+  {
+   "id": 103,
+   "start": 207.36,
+   "end": 209.14,
+   "text": " sebuah",
+   "temperature": 0.0,
+   "avg_logprob": -0.1767,
+   "compression_ratio": 1.58,
+   "no_speech_prob": 0.0164
+  },
+  {
+   "id": 104,
+   "start": 209.14,
+   "end": 211.18,
+   "text": " keluarga Intel",
+   "temperature": 0.0,
+   "avg_logprob": -0.1767,
+   "compression_ratio": 1.58,
+   "no_speech_prob": 0.0164
+  },
+  {
+   "id": 105,
+   "start": 211.18,
+   "end": 212.88,
+   "text": " ya, disini",
+   "temperature": 0.0,
+   "avg_logprob": -0.1767,
+   "compression_ratio": 1.58,
+   "no_speech_prob": 0.0164
+  },
+  {
+   "id": 106,
+   "start": 212.88,
+   "end": 214.56,
+   "text": " misalkan ada Core i5",
+   "temperature": 0.0,
+   "avg_logprob": -0.1767,
+   "compression_ratio": 1.58,
+   "no_speech_prob": 0.0164
+  },
+  {
+   "id": 107,
+   "start": 214.56,
+   "end": 216.7,
+   "text": " disini ada Core i7",
+   "temperature": 0.0,
+   "avg_logprob": -0.1767,
+   "compression_ratio": 1.58,
+   "no_speech_prob": 0.0164
+  },
+  {
+   "id": 108,
+   "start": 216.7,
+   "end": 218.56,
+   "text": " nah, yang mana",
+   "temperature": 0.0,
+   "avg_logprob": -0.1767,
+   "compression_ratio": 1.58,
+   "no_speech_prob": 0.0164
+  },
+  {
+   "id": 109,
+   "start": 218.56,
+   "end": 221.18,
+   "text": " misalkan disini kita menggunakan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1767,
+   "compression_ratio": 1.58,
+   "no_speech_prob": 0.0164
+  },
+  {
+   "id": 110,
+   "start": 221.18,
+   "end": 222.28,
+   "text": " Intel x86",
+   "temperature": 0.0,
+   "avg_logprob": -0.1767,
+   "compression_ratio": 1.58,
+   "no_speech_prob": 0.0164
+  },
+  {
+   "id": 111,
+   "start": 222.28,
+   "end": 225.16,
+   "text": " berarti dia memiliki arsitektur yang",
+   "temperature": 0.0,
+   "avg_logprob": -0.1767,
+   "compression_ratio": 1.58,
+   "no_speech_prob": 0.0164
+  },
+  {
+   "id": 112,
+   "start": 225.16,
+   "end": 227.1,
+   "text": " sama, seperti juga pada",
+   "temperature": 0.0,
+   "avg_logprob": -0.1767,
+   "compression_ratio": 1.58,
+   "no_speech_prob": 0.0164
+  },
+  {
+   "id": 113,
+   "start": 227.1,
+   "end": 229.26,
+   "text": " arsitektur yang dahulu",
+   "temperature": 0.0,
+   "avg_logprob": -0.1767,
+   "compression_ratio": 1.58,
+   "no_speech_prob": 0.0164
+  },
+  {
+   "id": 114,
+   "start": 229.26,
+   "end": 230.86,
+   "text": " kala, yaitu IBM System",
+   "temperature": 0.0,
+   "avg_logprob": -0.1767,
+   "compression_ratio": 1.58,
+   "no_speech_prob": 0.0164
+  },
+  {
+   "id": 115,
+   "start": 230.86,
+   "end": 232.76,
+   "text": " Slice 370 ini",
+   "temperature": 0.0,
+   "avg_logprob": -0.1767,
+   "compression_ratio": 1.58,
+   "no_speech_prob": 0.0164
+  },
+  {
+   "id": 116,
+   "start": 232.76,
+   "end": 233.86,
+   "text": " ya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1767,
+   "compression_ratio": 1.58,
+   "no_speech_prob": 0.0164
+  },
+  {
+   "id": 117,
+   "start": 233.86,
+   "end": 235.58,
+   "text": " ini sama",
+   "temperature": 0.0,
+   "avg_logprob": -0.1473,
+   "compression_ratio": 1.679,
+   "no_speech_prob": 0.0051
+  },
+  {
+   "id": 118,
+   "start": 235.58,
+   "end": 237.3,
+   "text": " artinya arsitekturnya itu sama",
+   "temperature": 0.0,
+   "avg_logprob": -0.1473,
+   "compression_ratio": 1.679,
+   "no_speech_prob": 0.0051
+  },
+  {
+   "id": 119,
+   "start": 237.3,
+   "end": 239.64,
+   "text": " dan kecenderungan bertahan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1473,
+   "compression_ratio": 1.679,
+   "no_speech_prob": 0.0051
+  },
+  {
+   "id": 120,
+   "start": 239.64,
+   "end": 241.46,
+   "text": " lama, namun untuk",
+   "temperature": 0.0,
+   "avg_logprob": -0.1473,
+   "compression_ratio": 1.679,
+   "no_speech_prob": 0.0051
+  },
+  {
+   "id": 121,
+   "start": 241.46,
+   "end": 243.54,
+   "text": " organisasinya bisa saja",
+   "temperature": 0.0,
+   "avg_logprob": -0.1473,
+   "compression_ratio": 1.679,
+   "no_speech_prob": 0.0051
+  },
+  {
+   "id": 122,
+   "start": 243.54,
+   "end": 245.5,
+   "text": " berbeda sesuai",
+   "temperature": 0.0,
+   "avg_logprob": -0.1473,
+   "compression_ratio": 1.679,
+   "no_speech_prob": 0.0051
+  },
+  {
+   "id": 123,
+   "start": 245.5,
+   "end": 246.74,
+   "text": " perkembangan teknologi",
+   "temperature": 0.0,
+   "avg_logprob": -0.1473,
+   "compression_ratio": 1.679,
+   "no_speech_prob": 0.0051
+  },
+  {
+   "id": 124,
+   "start": 246.74,
+   "end": 248.82,
+   "text": " jadi nanti yang akan di update",
+   "temperature": 0.0,
+   "avg_logprob": -0.1473,
+   "compression_ratio": 1.679,
+   "no_speech_prob": 0.0051
+  },
+  {
+   "id": 125,
+   "start": 248.82,
+   "end": 250.98,
+   "text": " apakah nanti",
+   "temperature": 0.0,
+   "avg_logprob": -0.1473,
+   "compression_ratio": 1.679,
+   "no_speech_prob": 0.0051
+  },
+  {
+   "id": 126,
+   "start": 250.98,
+   "end": 252.8,
+   "text": " perkaliannya itu pakai",
+   "temperature": 0.0,
+   "avg_logprob": -0.1473,
+   "compression_ratio": 1.679,
+   "no_speech_prob": 0.0051
+  },
+  {
+   "id": 127,
+   "start": 252.8,
+   "end": 254.94,
+   "text": " model penambahan berulang atau",
+   "temperature": 0.0,
+   "avg_logprob": -0.1473,
+   "compression_ratio": 1.679,
+   "no_speech_prob": 0.0051
+  },
+  {
+   "id": 128,
+   "start": 254.94,
+   "end": 256.66,
+   "text": " direct, apa",
+   "temperature": 0.0,
+   "avg_logprob": -0.1473,
+   "compression_ratio": 1.679,
+   "no_speech_prob": 0.0051
+  },
+  {
+   "id": 129,
+   "start": 256.66,
+   "end": 258.48,
+   "text": " efeknya terhadap",
+   "temperature": 0.0,
+   "avg_logprob": -0.1473,
+   "compression_ratio": 1.679,
+   "no_speech_prob": 0.0051
+  },
+  {
+   "id": 130,
+   "start": 258.48,
+   "end": 261.04,
+   "text": " kecepatan prosesor kita",
+   "temperature": 0.0,
+   "avg_logprob": -0.1473,
+   "compression_ratio": 1.679,
+   "no_speech_prob": 0.0051
+  },
+  {
+   "id": 131,
+   "start": 261.04,
+   "end": 263.08,
+   "text": " nah itu tentunya akan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1473,
+   "compression_ratio": 1.679,
+   "no_speech_prob": 0.0051
+  },
+  {
+   "id": 132,
+   "start": 263.08,
+   "end": 264.92,
+   "text": " menyesuaikan perkembangan teknologi, makanya",
+   "temperature": 0.0,
+   "avg_logprob": -0.144,
+   "compression_ratio": 1.749,
+   "no_speech_prob": 0.009
+  },
+  {
+   "id": 133,
+   "start": 264.92,
+   "end": 267.26,
+   "text": " disini yang berbeda bisa saja",
+   "temperature": 0.0,
+   "avg_logprob": -0.144,
+   "compression_ratio": 1.749,
+   "no_speech_prob": 0.009
+  },
+  {
+   "id": 134,
+   "start": 267.26,
+   "end": 269.02,
+   "text": " organisasi, namun",
+   "temperature": 0.0,
+   "avg_logprob": -0.144,
+   "compression_ratio": 1.749,
+   "no_speech_prob": 0.009
+  },
+  {
+   "id": 135,
+   "start": 269.02,
+   "end": 270.78,
+   "text": " arsitekturnya yang sama",
+   "temperature": 0.0,
+   "avg_logprob": -0.144,
+   "compression_ratio": 1.749,
+   "no_speech_prob": 0.009
+  },
+  {
+   "id": 136,
+   "start": 270.78,
+   "end": 273.26,
+   "text": " karena sama-sama ada",
+   "temperature": 0.0,
+   "avg_logprob": -0.144,
+   "compression_ratio": 1.749,
+   "no_speech_prob": 0.009
+  },
+  {
+   "id": 137,
+   "start": 273.26,
+   "end": 274.22,
+   "text": " perkalian misalkan",
+   "temperature": 0.0,
+   "avg_logprob": -0.144,
+   "compression_ratio": 1.749,
+   "no_speech_prob": 0.009
+  },
+  {
+   "id": 138,
+   "start": 274.22,
+   "end": 276.7,
+   "text": " namun caranya yang berbeda",
+   "temperature": 0.0,
+   "avg_logprob": -0.144,
+   "compression_ratio": 1.749,
+   "no_speech_prob": 0.009
+  },
+  {
+   "id": 139,
+   "start": 276.7,
+   "end": 279.14,
+   "text": " dia pakai, misalkan",
+   "temperature": 0.0,
+   "avg_logprob": -0.144,
+   "compression_ratio": 1.749,
+   "no_speech_prob": 0.009
+  },
+  {
+   "id": 140,
+   "start": 279.14,
+   "end": 281.4,
+   "text": " dibatasi dari sisi perkaliannya",
+   "temperature": 0.0,
+   "avg_logprob": -0.144,
+   "compression_ratio": 1.749,
+   "no_speech_prob": 0.009
+  },
+  {
+   "id": 141,
+   "start": 281.4,
+   "end": 283.3,
+   "text": " tidak boleh sampai berapa",
+   "temperature": 0.0,
+   "avg_logprob": -0.144,
+   "compression_ratio": 1.749,
+   "no_speech_prob": 0.009
+  },
+  {
+   "id": 142,
+   "start": 283.3,
+   "end": 285.02,
+   "text": " kali, itu",
+   "temperature": 0.0,
+   "avg_logprob": -0.144,
+   "compression_ratio": 1.749,
+   "no_speech_prob": 0.009
+  },
+  {
+   "id": 143,
+   "start": 285.02,
+   "end": 286.64,
+   "text": " salah satu contohnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.144,
+   "compression_ratio": 1.749,
+   "no_speech_prob": 0.009
+  },
+  {
+   "id": 144,
+   "start": 286.64,
+   "end": 290.42,
+   "text": " kemudian ada lagi istilah",
+   "temperature": 0.0,
+   "avg_logprob": -0.144,
+   "compression_ratio": 1.749,
+   "no_speech_prob": 0.009
+  },
+  {
+   "id": 145,
+   "start": 290.42,
+   "end": 291.5,
+   "text": " struktur dan fungsi",
+   "temperature": 0.0,
+   "avg_logprob": -0.144,
+   "compression_ratio": 1.749,
+   "no_speech_prob": 0.009
+  },
+  {
+   "id": 146,
+   "start": 291.5,
+   "end": 294.36,
+   "text": " bagaimana masing-masing",
+   "temperature": 0.0,
+   "avg_logprob": -0.144,
+   "compression_ratio": 1.749,
+   "no_speech_prob": 0.009
+  },
+  {
+   "id": 147,
+   "start": 294.36,
+   "end": 296.9,
+   "text": " komponen itu bisa saling berhubungan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1631,
+   "compression_ratio": 1.727,
+   "no_speech_prob": 0.0279
+  },
+  {
+   "id": 148,
+   "start": 296.9,
+   "end": 298.66,
+   "text": " satu dengan yang lainnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1631,
+   "compression_ratio": 1.727,
+   "no_speech_prob": 0.0279
+  },
+  {
+   "id": 149,
+   "start": 298.66,
+   "end": 300.48,
+   "text": " misalkan disini ada CPU",
+   "temperature": 0.0,
+   "avg_logprob": -0.1631,
+   "compression_ratio": 1.727,
+   "no_speech_prob": 0.0279
+  },
+  {
+   "id": 150,
+   "start": 300.48,
+   "end": 302.56,
+   "text": " disini ada memori",
+   "temperature": 0.0,
+   "avg_logprob": -0.1631,
+   "compression_ratio": 1.727,
+   "no_speech_prob": 0.0279
+  },
+  {
+   "id": 151,
+   "start": 302.56,
+   "end": 304.98,
+   "text": " disini ada IO",
+   "temperature": 0.0,
+   "avg_logprob": -0.1631,
+   "compression_ratio": 1.727,
+   "no_speech_prob": 0.0279
+  },
+  {
+   "id": 152,
+   "start": 304.98,
+   "end": 306.6,
+   "text": " nah bagaimana",
+   "temperature": 0.0,
+   "avg_logprob": -0.1631,
+   "compression_ratio": 1.727,
+   "no_speech_prob": 0.0279
+  },
+  {
+   "id": 153,
+   "start": 306.6,
+   "end": 307.92,
+   "text": " hubungannya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1631,
+   "compression_ratio": 1.727,
+   "no_speech_prob": 0.0279
+  },
+  {
+   "id": 154,
+   "start": 307.92,
+   "end": 310.46,
+   "text": " kemudian bagaimana",
+   "temperature": 0.0,
+   "avg_logprob": -0.1631,
+   "compression_ratio": 1.727,
+   "no_speech_prob": 0.0279
+  },
+  {
+   "id": 155,
+   "start": 310.46,
+   "end": 311.94,
+   "text": " operasi dari",
+   "temperature": 0.0,
+   "avg_logprob": -0.1631,
+   "compression_ratio": 1.727,
+   "no_speech_prob": 0.0279
+  },
+  {
+   "id": 156,
+   "start": 311.94,
+   "end": 314.18,
+   "text": " masing-masing komponen yang merupakan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1631,
+   "compression_ratio": 1.727,
+   "no_speech_prob": 0.0279
+  },
+  {
+   "id": 157,
+   "start": 314.18,
+   "end": 316.22,
+   "text": " bagian dari struktur",
+   "temperature": 0.0,
+   "avg_logprob": -0.1631,
+   "compression_ratio": 1.727,
+   "no_speech_prob": 0.0279
+  },
+  {
+   "id": 158,
+   "start": 316.22,
+   "end": 318.38,
+   "text": " misalkan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1631,
+   "compression_ratio": 1.727,
+   "no_speech_prob": 0.0279
+  },
+  {
+   "id": 159,
+   "start": 318.38,
+   "end": 320.34,
+   "text": " si memori ini akan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1631,
+   "compression_ratio": 1.727,
+   "no_speech_prob": 0.0279
+  },
+  {
+   "id": 160,
+   "start": 320.34,
+   "end": 321.94,
+   "text": " memberikan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1631,
+   "compression_ratio": 1.727,
+   "no_speech_prob": 0.0279
+  },
+  {
+   "id": 161,
+   "start": 321.94,
+   "end": 323.82,
+   "text": " apa namanya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1631,
+   "compression_ratio": 1.727,
+   "no_speech_prob": 0.0279
+  },
+  {
+   "id": 162,
+   "start": 323.82,
+   "end": 326.0,
+   "text": " instruksinya kepada CPU untuk nantinya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1499,
+   "compression_ratio": 1.622,
+   "no_speech_prob": 0.0111
+  },
+  {
+   "id": 163,
+   "start": 326.0,
+   "end": 328.06,
+   "text": " diolah di dalam ALU",
+   "temperature": 0.0,
+   "avg_logprob": -0.1499,
+   "compression_ratio": 1.622,
+   "no_speech_prob": 0.0111
+  },
+  {
+   "id": 164,
+   "start": 328.06,
+   "end": 330.02,
+   "text": " karena yang pertama",
+   "temperature": 0.0,
+   "avg_logprob": -0.1499,
+   "compression_ratio": 1.622,
+   "no_speech_prob": 0.0111
+  },
+  {
+   "id": 165,
+   "start": 330.02,
+   "end": 333.56,
+   "text": " proses ataupun data",
+   "temperature": 0.0,
+   "avg_logprob": -0.1499,
+   "compression_ratio": 1.622,
+   "no_speech_prob": 0.0111
+  },
+  {
+   "id": 166,
+   "start": 333.56,
+   "end": 336.12,
+   "text": " itu pertama tadi memori",
+   "temperature": 0.0,
+   "avg_logprob": -0.1499,
+   "compression_ratio": 1.622,
+   "no_speech_prob": 0.0111
+  },
+  {
+   "id": 167,
+   "start": 336.12,
+   "end": 337.92,
+   "text": " kemudian di ALU, diproses",
+   "temperature": 0.0,
+   "avg_logprob": -0.1499,
+   "compression_ratio": 1.622,
+   "no_speech_prob": 0.0111
+  },
+  {
+   "id": 168,
+   "start": 337.92,
+   "end": 340.28,
+   "text": " kemudian nanti baru fungsi",
+   "temperature": 0.0,
+   "avg_logprob": -0.1499,
+   "compression_ratio": 1.622,
+   "no_speech_prob": 0.0111
+  },
+  {
+   "id": 169,
+   "start": 340.28,
+   "end": 342.24,
+   "text": " yang lainnya adalah, oh menampilkannya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1499,
+   "compression_ratio": 1.622,
+   "no_speech_prob": 0.0111
+  },
+  {
+   "id": 170,
+   "start": 342.24,
+   "end": 344.16,
+   "text": " ke I.O. misalkan setelah",
+   "temperature": 0.0,
+   "avg_logprob": -0.1499,
+   "compression_ratio": 1.622,
+   "no_speech_prob": 0.0111
+  },
+  {
+   "id": 171,
+   "start": 344.16,
+   "end": 345.14,
+   "text": " saya menghitung ini",
+   "temperature": 0.0,
+   "avg_logprob": -0.1499,
+   "compression_ratio": 1.622,
+   "no_speech_prob": 0.0111
+  },
+  {
+   "id": 172,
+   "start": 345.14,
+   "end": 347.86,
+   "text": " apakah ada masukan dari I.O.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1499,
+   "compression_ratio": 1.622,
+   "no_speech_prob": 0.0111
+  },
+  {
+   "id": 173,
+   "start": 347.94,
+   "end": 349.44,
+   "text": " ada keyboard misalkan masuk",
+   "temperature": 0.0,
+   "avg_logprob": -0.1499,
+   "compression_ratio": 1.622,
+   "no_speech_prob": 0.0111
+  },
+  {
+   "id": 174,
+   "start": 349.44,
+   "end": 351.36,
+   "text": " untuk memberikan akses",
+   "temperature": 0.0,
+   "avg_logprob": -0.1499,
+   "compression_ratio": 1.622,
+   "no_speech_prob": 0.0111
+  },
+  {
+   "id": 175,
+   "start": 351.36,
+   "end": 355.14,
+   "text": " atau nanti ketika ditampilkan kembali",
+   "temperature": 0.0,
+   "avg_logprob": -0.1698,
+   "compression_ratio": 1.676,
+   "no_speech_prob": 0.002
+  },
+  {
+   "id": 176,
+   "start": 355.14,
+   "end": 356.62,
+   "text": " melalui IO pula",
+   "temperature": 0.0,
+   "avg_logprob": -0.1698,
+   "compression_ratio": 1.676,
+   "no_speech_prob": 0.002
+  },
+  {
+   "id": 177,
+   "start": 356.62,
+   "end": 358.16,
+   "text": " misalkan ditampilkan ke monitor",
+   "temperature": 0.0,
+   "avg_logprob": -0.1698,
+   "compression_ratio": 1.676,
+   "no_speech_prob": 0.002
+  },
+  {
+   "id": 178,
+   "start": 358.16,
+   "end": 360.34,
+   "text": " nah itu salah satu",
+   "temperature": 0.0,
+   "avg_logprob": -0.1698,
+   "compression_ratio": 1.676,
+   "no_speech_prob": 0.002
+  },
+  {
+   "id": 179,
+   "start": 360.34,
+   "end": 361.76,
+   "text": " contoh fungsinya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1698,
+   "compression_ratio": 1.676,
+   "no_speech_prob": 0.002
+  },
+  {
+   "id": 180,
+   "start": 361.76,
+   "end": 365.06,
+   "text": " secara umum",
+   "temperature": 0.0,
+   "avg_logprob": -0.1698,
+   "compression_ratio": 1.676,
+   "no_speech_prob": 0.002
+  },
+  {
+   "id": 181,
+   "start": 365.06,
+   "end": 366.02,
+   "text": " ada 4 fungsi",
+   "temperature": 0.0,
+   "avg_logprob": -0.1698,
+   "compression_ratio": 1.676,
+   "no_speech_prob": 0.002
+  },
+  {
+   "id": 182,
+   "start": 366.02,
+   "end": 368.48,
+   "text": " jadi ada processing atau pengolahan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1698,
+   "compression_ratio": 1.676,
+   "no_speech_prob": 0.002
+  },
+  {
+   "id": 183,
+   "start": 368.48,
+   "end": 371.08,
+   "text": " ada data storage atau penyimpanan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1698,
+   "compression_ratio": 1.676,
+   "no_speech_prob": 0.002
+  },
+  {
+   "id": 184,
+   "start": 371.08,
+   "end": 373.2,
+   "text": " ada data mugun atau pemindahan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1698,
+   "compression_ratio": 1.676,
+   "no_speech_prob": 0.002
+  },
+  {
+   "id": 185,
+   "start": 373.2,
+   "end": 374.78,
+   "text": " dan kontrol yang mana",
+   "temperature": 0.0,
+   "avg_logprob": -0.1698,
+   "compression_ratio": 1.676,
+   "no_speech_prob": 0.002
+  },
+  {
+   "id": 186,
+   "start": 374.78,
+   "end": 375.84,
+   "text": " akan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1698,
+   "compression_ratio": 1.676,
+   "no_speech_prob": 0.002
+  },
+  {
+   "id": 187,
+   "start": 375.84,
+   "end": 378.18,
+   "text": " mengendalikan untuk",
+   "temperature": 0.0,
+   "avg_logprob": -0.1698,
+   "compression_ratio": 1.676,
+   "no_speech_prob": 0.002
+  },
+  {
+   "id": 188,
+   "start": 378.18,
+   "end": 379.18,
+   "text": " semua",
+   "temperature": 0.0,
+   "avg_logprob": -0.1698,
+   "compression_ratio": 1.676,
+   "no_speech_prob": 0.002
+  },
+  {
+   "id": 189,
+   "start": 379.18,
+   "end": 381.78,
+   "text": " Alur-alur tadi",
+   "temperature": 0.0,
+   "avg_logprob": -0.1659,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0087
+  },
+  {
+   "id": 190,
+   "start": 381.78,
+   "end": 383.12,
+   "text": " Ya, tiga alur tadi",
+   "temperature": 0.0,
+   "avg_logprob": -0.1659,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0087
+  },
+  {
+   "id": 191,
+   "start": 383.12,
+   "end": 385.4,
+   "text": " Pengolahan, penyimpanan, dan pemindahan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1659,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0087
+  },
+  {
+   "id": 192,
+   "start": 385.4,
+   "end": 388.6,
+   "text": " Yang pertama disini",
+   "temperature": 0.0,
+   "avg_logprob": -0.1659,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0087
+  },
+  {
+   "id": 193,
+   "start": 388.6,
+   "end": 390.66,
+   "text": " Pemindahan data dari",
+   "temperature": 0.0,
+   "avg_logprob": -0.1659,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0087
+  },
+  {
+   "id": 194,
+   "start": 390.66,
+   "end": 393.36,
+   "text": " Peripheral ataupun saluran komunikasi",
+   "temperature": 0.0,
+   "avg_logprob": -0.1659,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0087
+  },
+  {
+   "id": 195,
+   "start": 393.36,
+   "end": 394.7,
+   "text": " Ke perangkat yang lainnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1659,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0087
+  },
+  {
+   "id": 196,
+   "start": 394.7,
+   "end": 397.22,
+   "text": " Jadi, kontrol ini yang bertugas",
+   "temperature": 0.0,
+   "avg_logprob": -0.1659,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0087
+  },
+  {
+   "id": 197,
+   "start": 397.22,
+   "end": 399.12,
+   "text": " Untuk menarikan bagaimana",
+   "temperature": 0.0,
+   "avg_logprob": -0.1659,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0087
+  },
+  {
+   "id": 198,
+   "start": 399.12,
+   "end": 400.46,
+   "text": " Pemindahan data ini",
+   "temperature": 0.0,
+   "avg_logprob": -0.1659,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0087
+  },
+  {
+   "id": 199,
+   "start": 400.46,
+   "end": 402.5,
+   "text": " Ya, dari",
+   "temperature": 0.0,
+   "avg_logprob": -0.1659,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0087
+  },
+  {
+   "id": 200,
+   "start": 402.5,
+   "end": 404.48,
+   "text": " Saluran komunikasi atau",
+   "temperature": 0.0,
+   "avg_logprob": -0.1659,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0087
+  },
+  {
+   "id": 201,
+   "start": 404.48,
+   "end": 407.38,
+   "text": " Peripheral ke perangkat lainnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1659,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0087
+  },
+  {
+   "id": 202,
+   "start": 407.38,
+   "end": 408.8,
+   "text": " Nah, disini ada",
+   "temperature": 0.0,
+   "avg_logprob": -0.1659,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0087
+  },
+  {
+   "id": 203,
+   "start": 408.8,
+   "end": 412.72,
+   "text": " I.O. jadi modelnya I.O. ini adalah ketika",
+   "temperature": 0.0,
+   "avg_logprob": -0.1209,
+   "compression_ratio": 2.006,
+   "no_speech_prob": 0.0346
+  },
+  {
+   "id": 204,
+   "start": 412.72,
+   "end": 416.68,
+   "text": " misalkan data diterima atau dikirim ke perangkat atau",
+   "temperature": 0.0,
+   "avg_logprob": -0.1209,
+   "compression_ratio": 2.006,
+   "no_speech_prob": 0.0346
+  },
+  {
+   "id": 205,
+   "start": 416.68,
+   "end": 420.66,
+   "text": " peripheral tadi yang terhubung dengan komputer atau langsung dengan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1209,
+   "compression_ratio": 2.006,
+   "no_speech_prob": 0.0346
+  },
+  {
+   "id": 206,
+   "start": 420.66,
+   "end": 424.62,
+   "text": " komputer jadi ini adalah proses I.O. misalkan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1209,
+   "compression_ratio": 2.006,
+   "no_speech_prob": 0.0346
+  },
+  {
+   "id": 207,
+   "start": 424.62,
+   "end": 428.82,
+   "text": " data ya disini data kemudian disini",
+   "temperature": 0.0,
+   "avg_logprob": -0.1209,
+   "compression_ratio": 2.006,
+   "no_speech_prob": 0.0346
+  },
+  {
+   "id": 208,
+   "start": 428.82,
+   "end": 431.68,
+   "text": " I.O. ya data ini diterima",
+   "temperature": 0.0,
+   "avg_logprob": -0.1209,
+   "compression_ratio": 2.006,
+   "no_speech_prob": 0.0346
+  },
+  {
+   "id": 209,
+   "start": 431.68,
+   "end": 435.02,
+   "text": " atau dikirim ke perangkat peripheral yang lainnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1209,
+   "compression_ratio": 2.006,
+   "no_speech_prob": 0.0346
+  },
+  {
+   "id": 210,
+   "start": 435.02,
+   "end": 438.24,
+   "text": " kemudian ada juga komunikasi data",
+   "temperature": 0.0,
+   "avg_logprob": -0.2269,
+   "compression_ratio": 1.699,
+   "no_speech_prob": 0.0049
+  },
+  {
+   "id": 211,
+   "start": 438.24,
+   "end": 440.3,
+   "text": " jadi misalkan ada",
+   "temperature": 0.0,
+   "avg_logprob": -0.2269,
+   "compression_ratio": 1.699,
+   "no_speech_prob": 0.0049
+  },
+  {
+   "id": 212,
+   "start": 440.3,
+   "end": 441.14,
+   "text": " data",
+   "temperature": 0.0,
+   "avg_logprob": -0.2269,
+   "compression_ratio": 1.699,
+   "no_speech_prob": 0.0049
+  },
+  {
+   "id": 213,
+   "start": 441.14,
+   "end": 444.28,
+   "text": " kita pindahkan ke",
+   "temperature": 0.0,
+   "avg_logprob": -0.2269,
+   "compression_ratio": 1.699,
+   "no_speech_prob": 0.0049
+  },
+  {
+   "id": 214,
+   "start": 444.28,
+   "end": 447.1,
+   "text": " ke",
+   "temperature": 0.0,
+   "avg_logprob": -0.2269,
+   "compression_ratio": 1.699,
+   "no_speech_prob": 0.0049
+  },
+  {
+   "id": 215,
+   "start": 447.1,
+   "end": 449.92,
+   "text": " dalam sebuah perangkat dengan",
+   "temperature": 0.0,
+   "avg_logprob": -0.2269,
+   "compression_ratio": 1.699,
+   "no_speech_prob": 0.0049
+  },
+  {
+   "id": 216,
+   "start": 449.92,
+   "end": 451.9,
+   "text": " jarak jauh atau kita remote",
+   "temperature": 0.0,
+   "avg_logprob": -0.2269,
+   "compression_ratio": 1.699,
+   "no_speech_prob": 0.0049
+  },
+  {
+   "id": 217,
+   "start": 451.9,
+   "end": 453.28,
+   "text": " misalkan",
+   "temperature": 0.0,
+   "avg_logprob": -0.2269,
+   "compression_ratio": 1.699,
+   "no_speech_prob": 0.0049
+  },
+  {
+   "id": 218,
+   "start": 453.28,
+   "end": 454.8,
+   "text": " melalui jaringan",
+   "temperature": 0.0,
+   "avg_logprob": -0.2269,
+   "compression_ratio": 1.699,
+   "no_speech_prob": 0.0049
+  },
+  {
+   "id": 219,
+   "start": 454.8,
+   "end": 456.06,
+   "text": " atau",
+   "temperature": 0.0,
+   "avg_logprob": -0.2269,
+   "compression_ratio": 1.699,
+   "no_speech_prob": 0.0049
+  },
+  {
+   "id": 220,
+   "start": 456.06,
+   "end": 457.74,
+   "text": " apa namanya",
+   "temperature": 0.0,
+   "avg_logprob": -0.2269,
+   "compression_ratio": 1.699,
+   "no_speech_prob": 0.0049
+  },
+  {
+   "id": 221,
+   "start": 457.74,
+   "end": 461.4,
+   "text": " di lokal area kita",
+   "temperature": 0.0,
+   "avg_logprob": -0.2269,
+   "compression_ratio": 1.699,
+   "no_speech_prob": 0.0049
+  },
+  {
+   "id": 222,
+   "start": 461.4,
+   "end": 463.84,
+   "text": " nah itu adalah komunikasi datanya",
+   "temperature": 0.0,
+   "avg_logprob": -0.2269,
+   "compression_ratio": 1.699,
+   "no_speech_prob": 0.0049
+  },
+  {
+   "id": 223,
+   "start": 463.84,
+   "end": 466.64,
+   "text": " itu istilah di pemindahan data",
+   "temperature": 0.0,
+   "avg_logprob": -0.1524,
+   "compression_ratio": 1.76,
+   "no_speech_prob": 0.0049
+  },
+  {
+   "id": 224,
+   "start": 466.64,
+   "end": 468.12,
+   "text": " contohnya misalkan kita",
+   "temperature": 0.0,
+   "avg_logprob": -0.1524,
+   "compression_ratio": 1.76,
+   "no_speech_prob": 0.0049
+  },
+  {
+   "id": 225,
+   "start": 468.12,
+   "end": 470.64,
+   "text": " pindahkan karakter dari keyboard ke monitor",
+   "temperature": 0.0,
+   "avg_logprob": -0.1524,
+   "compression_ratio": 1.76,
+   "no_speech_prob": 0.0049
+  },
+  {
+   "id": 226,
+   "start": 470.64,
+   "end": 471.6,
+   "text": " jadi",
+   "temperature": 0.0,
+   "avg_logprob": -0.1524,
+   "compression_ratio": 1.76,
+   "no_speech_prob": 0.0049
+  },
+  {
+   "id": 227,
+   "start": 471.6,
+   "end": 473.44,
+   "text": " itu yang direct ya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1524,
+   "compression_ratio": 1.76,
+   "no_speech_prob": 0.0049
+  },
+  {
+   "id": 228,
+   "start": 473.44,
+   "end": 476.58,
+   "text": " keyboard ke monitor",
+   "temperature": 0.0,
+   "avg_logprob": -0.1524,
+   "compression_ratio": 1.76,
+   "no_speech_prob": 0.0049
+  },
+  {
+   "id": 229,
+   "start": 476.58,
+   "end": 478.42,
+   "text": " kita memberikan perintah",
+   "temperature": 0.0,
+   "avg_logprob": -0.1524,
+   "compression_ratio": 1.76,
+   "no_speech_prob": 0.0049
+  },
+  {
+   "id": 230,
+   "start": 478.42,
+   "end": 479.84,
+   "text": " ataupun instruksi ke dalam",
+   "temperature": 0.0,
+   "avg_logprob": -0.1524,
+   "compression_ratio": 1.76,
+   "no_speech_prob": 0.0049
+  },
+  {
+   "id": 231,
+   "start": 479.84,
+   "end": 484.02,
+   "text": " keyboard tersebut",
+   "temperature": 0.0,
+   "avg_logprob": -0.1524,
+   "compression_ratio": 1.76,
+   "no_speech_prob": 0.0049
+  },
+  {
+   "id": 232,
+   "start": 484.02,
+   "end": 488.11,
+   "text": " nah kemudian yang selanjutnya adalah",
+   "temperature": 0.0,
+   "avg_logprob": -0.1524,
+   "compression_ratio": 1.76,
+   "no_speech_prob": 0.0049
+  },
+  {
+   "id": 233,
+   "start": 488.11,
+   "end": 488.97,
+   "text": " penyimpanan data",
+   "temperature": 0.0,
+   "avg_logprob": -0.1524,
+   "compression_ratio": 1.76,
+   "no_speech_prob": 0.0049
+  },
+  {
+   "id": 234,
+   "start": 488.97,
+   "end": 492.31,
+   "text": " komputer yang sedang memproses",
+   "temperature": 0.0,
+   "avg_logprob": -0.1524,
+   "compression_ratio": 1.76,
+   "no_speech_prob": 0.0049
+  },
+  {
+   "id": 235,
+   "start": 492.31,
+   "end": 493.47,
+   "text": " data dengan cepat",
+   "temperature": 0.0,
+   "avg_logprob": -0.1524,
+   "compression_ratio": 1.76,
+   "no_speech_prob": 0.0049
+  },
+  {
+   "id": 236,
+   "start": 493.47,
+   "end": 496.53,
+   "text": " yaitu ketika data masuk dan diproses",
+   "temperature": 0.0,
+   "avg_logprob": -0.0977,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0097
+  },
+  {
+   "id": 237,
+   "start": 496.53,
+   "end": 498.25,
+   "text": " kemudian hasil datanya",
+   "temperature": 0.0,
+   "avg_logprob": -0.0977,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0097
+  },
+  {
+   "id": 238,
+   "start": 498.25,
+   "end": 499.05,
+   "text": " keluar",
+   "temperature": 0.0,
+   "avg_logprob": -0.0977,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0097
+  },
+  {
+   "id": 239,
+   "start": 499.05,
+   "end": 502.45,
+   "text": " jadi disini ada hubungan",
+   "temperature": 0.0,
+   "avg_logprob": -0.0977,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0097
+  },
+  {
+   "id": 240,
+   "start": 502.45,
+   "end": 504.41,
+   "text": " bahwa data itu akan disimpan",
+   "temperature": 0.0,
+   "avg_logprob": -0.0977,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0097
+  },
+  {
+   "id": 241,
+   "start": 504.41,
+   "end": 506.11,
+   "text": " apakah dia",
+   "temperature": 0.0,
+   "avg_logprob": -0.0977,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0097
+  },
+  {
+   "id": 242,
+   "start": 506.11,
+   "end": 507.97,
+   "text": " segera diproses atau",
+   "temperature": 0.0,
+   "avg_logprob": -0.0977,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0097
+  },
+  {
+   "id": 243,
+   "start": 507.97,
+   "end": 509.45,
+   "text": " hasilnya nanti",
+   "temperature": 0.0,
+   "avg_logprob": -0.0977,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0097
+  },
+  {
+   "id": 244,
+   "start": 509.45,
+   "end": 511.73,
+   "text": " dikerjakan pada saat tertentu",
+   "temperature": 0.0,
+   "avg_logprob": -0.0977,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0097
+  },
+  {
+   "id": 245,
+   "start": 511.73,
+   "end": 513.13,
+   "text": " jadi misalkan short term",
+   "temperature": 0.0,
+   "avg_logprob": -0.0977,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0097
+  },
+  {
+   "id": 246,
+   "start": 513.13,
+   "end": 516.03,
+   "text": " menyimpan sementara setidaknya potongan data",
+   "temperature": 0.0,
+   "avg_logprob": -0.0977,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0097
+  },
+  {
+   "id": 247,
+   "start": 516.03,
+   "end": 517.19,
+   "text": " yang sedang dikerjakan",
+   "temperature": 0.0,
+   "avg_logprob": -0.0977,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0097
+  },
+  {
+   "id": 248,
+   "start": 517.19,
+   "end": 518.77,
+   "text": " tapi kalau long term",
+   "temperature": 0.0,
+   "avg_logprob": -0.0977,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0097
+  },
+  {
+   "id": 249,
+   "start": 518.77,
+   "end": 521.57,
+   "text": " untuk pengambilan dan pembaruan selanjutnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.0977,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0097
+  },
+  {
+   "id": 250,
+   "start": 521.57,
+   "end": 524.85,
+   "text": " Jadi ini file data akan disimpan di komputer",
+   "temperature": 0.0,
+   "avg_logprob": -0.118,
+   "compression_ratio": 1.697,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 251,
+   "start": 524.85,
+   "end": 531.47,
+   "text": " Seperti misalkan kita mau nyimpan data foto",
+   "temperature": 0.0,
+   "avg_logprob": -0.118,
+   "compression_ratio": 1.697,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 252,
+   "start": 531.47,
+   "end": 536.35,
+   "text": " Ataupun data berkas-berkas kita",
+   "temperature": 0.0,
+   "avg_logprob": -0.118,
+   "compression_ratio": 1.697,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 253,
+   "start": 536.35,
+   "end": 539.43,
+   "text": " Itu bisa saja masuk ke dalam long term",
+   "temperature": 0.0,
+   "avg_logprob": -0.118,
+   "compression_ratio": 1.697,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 254,
+   "start": 539.43,
+   "end": 544.25,
+   "text": " Karena dia disimpan di dalam komputer dalam waktu yang cukup lama",
+   "temperature": 0.0,
+   "avg_logprob": -0.118,
+   "compression_ratio": 1.697,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 255,
+   "start": 544.25,
+   "end": 548.25,
+   "text": " Namun ada juga menyimpan sementara",
+   "temperature": 0.0,
+   "avg_logprob": -0.118,
+   "compression_ratio": 1.697,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 256,
+   "start": 548.25,
+   "end": 551.17,
+   "text": " Misalkan berada di dalam memori sementara",
+   "temperature": 0.0,
+   "avg_logprob": -0.118,
+   "compression_ratio": 1.697,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 257,
+   "start": 551.17,
+   "end": 553.01,
+   "text": " yang nantinya digunakan untuk",
+   "temperature": 0.0,
+   "avg_logprob": -0.1777,
+   "compression_ratio": 1.738,
+   "no_speech_prob": 0.002
+  },
+  {
+   "id": 258,
+   "start": 553.01,
+   "end": 555.27,
+   "text": " ke instruksi yang selanjutnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1777,
+   "compression_ratio": 1.738,
+   "no_speech_prob": 0.002
+  },
+  {
+   "id": 259,
+   "start": 555.27,
+   "end": 557.65,
+   "text": " misalkan disini contohnya adalah",
+   "temperature": 0.0,
+   "avg_logprob": -0.1777,
+   "compression_ratio": 1.738,
+   "no_speech_prob": 0.002
+  },
+  {
+   "id": 260,
+   "start": 557.65,
+   "end": 558.71,
+   "text": " kita simpan dari",
+   "temperature": 0.0,
+   "avg_logprob": -0.1777,
+   "compression_ratio": 1.738,
+   "no_speech_prob": 0.002
+  },
+  {
+   "id": 261,
+   "start": 558.71,
+   "end": 561.63,
+   "text": " internet file-file tertentu",
+   "temperature": 0.0,
+   "avg_logprob": -0.1777,
+   "compression_ratio": 1.738,
+   "no_speech_prob": 0.002
+  },
+  {
+   "id": 262,
+   "start": 561.63,
+   "end": 562.99,
+   "text": " atau kita melakukan download",
+   "temperature": 0.0,
+   "avg_logprob": -0.1777,
+   "compression_ratio": 1.738,
+   "no_speech_prob": 0.002
+  },
+  {
+   "id": 263,
+   "start": 562.99,
+   "end": 565.65,
+   "text": " atau kita melakukan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1777,
+   "compression_ratio": 1.738,
+   "no_speech_prob": 0.002
+  },
+  {
+   "id": 264,
+   "start": 565.65,
+   "end": 568.13,
+   "text": " proses",
+   "temperature": 0.0,
+   "avg_logprob": -0.1777,
+   "compression_ratio": 1.738,
+   "no_speech_prob": 0.002
+  },
+  {
+   "id": 265,
+   "start": 568.13,
+   "end": 571.33,
+   "text": " penyalinan data",
+   "temperature": 0.0,
+   "avg_logprob": -0.1777,
+   "compression_ratio": 1.738,
+   "no_speech_prob": 0.002
+  },
+  {
+   "id": 266,
+   "start": 571.33,
+   "end": 572.57,
+   "text": " dari",
+   "temperature": 0.0,
+   "avg_logprob": -0.1777,
+   "compression_ratio": 1.738,
+   "no_speech_prob": 0.002
+  },
+  {
+   "id": 267,
+   "start": 572.57,
+   "end": 575.39,
+   "text": " sumber entah itu internet ataupun",
+   "temperature": 0.0,
+   "avg_logprob": -0.1777,
+   "compression_ratio": 1.738,
+   "no_speech_prob": 0.002
+  },
+  {
+   "id": 268,
+   "start": 575.39,
+   "end": 577.37,
+   "text": " ke storage kita",
+   "temperature": 0.0,
+   "avg_logprob": -0.1777,
+   "compression_ratio": 1.738,
+   "no_speech_prob": 0.002
+  },
+  {
+   "id": 269,
+   "start": 577.37,
+   "end": 581.26,
+   "text": " kemudian selanjutnya adalah",
+   "temperature": 0.0,
+   "avg_logprob": -0.1777,
+   "compression_ratio": 1.738,
+   "no_speech_prob": 0.002
+  },
+  {
+   "id": 270,
+   "start": 581.26,
+   "end": 584.18,
+   "text": " pengolahan data dari atau ke penyimpanan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1152,
+   "compression_ratio": 1.745,
+   "no_speech_prob": 0.0112
+  },
+  {
+   "id": 271,
+   "start": 584.18,
+   "end": 585.74,
+   "text": " jadi data ini dapat",
+   "temperature": 0.0,
+   "avg_logprob": -0.1152,
+   "compression_ratio": 1.745,
+   "no_speech_prob": 0.0112
+  },
+  {
+   "id": 272,
+   "start": 585.74,
+   "end": 588.04,
+   "text": " mengambil dalam berbagai bentuk",
+   "temperature": 0.0,
+   "avg_logprob": -0.1152,
+   "compression_ratio": 1.745,
+   "no_speech_prob": 0.0112
+  },
+  {
+   "id": 273,
+   "start": 588.04,
+   "end": 589.86,
+   "text": " dan persyaratan pengolahan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1152,
+   "compression_ratio": 1.745,
+   "no_speech_prob": 0.0112
+  },
+  {
+   "id": 274,
+   "start": 589.86,
+   "end": 591.38,
+   "text": " yang cukup luas, artinya disini",
+   "temperature": 0.0,
+   "avg_logprob": -0.1152,
+   "compression_ratio": 1.745,
+   "no_speech_prob": 0.0112
+  },
+  {
+   "id": 275,
+   "start": 591.38,
+   "end": 593.8,
+   "text": " data itu diubah menjadi",
+   "temperature": 0.0,
+   "avg_logprob": -0.1152,
+   "compression_ratio": 1.745,
+   "no_speech_prob": 0.0112
+  },
+  {
+   "id": 276,
+   "start": 593.8,
+   "end": 595.6,
+   "text": " bentuk informasi yang lebih berguna",
+   "temperature": 0.0,
+   "avg_logprob": -0.1152,
+   "compression_ratio": 1.745,
+   "no_speech_prob": 0.0112
+  },
+  {
+   "id": 277,
+   "start": 595.6,
+   "end": 597.74,
+   "text": " jadi ada proses input",
+   "temperature": 0.0,
+   "avg_logprob": -0.1152,
+   "compression_ratio": 1.745,
+   "no_speech_prob": 0.0112
+  },
+  {
+   "id": 278,
+   "start": 597.74,
+   "end": 599.0,
+   "text": " kemudian",
+   "temperature": 0.0,
+   "avg_logprob": -0.1152,
+   "compression_ratio": 1.745,
+   "no_speech_prob": 0.0112
+  },
+  {
+   "id": 279,
+   "start": 599.0,
+   "end": 601.18,
+   "text": " ada proses itu sendiri",
+   "temperature": 0.0,
+   "avg_logprob": -0.1152,
+   "compression_ratio": 1.745,
+   "no_speech_prob": 0.0112
+  },
+  {
+   "id": 280,
+   "start": 601.18,
+   "end": 602.26,
+   "text": " ada",
+   "temperature": 0.0,
+   "avg_logprob": -0.1152,
+   "compression_ratio": 1.745,
+   "no_speech_prob": 0.0112
+  },
+  {
+   "id": 281,
+   "start": 602.26,
+   "end": 605.36,
+   "text": " storage-nya atau simpan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1152,
+   "compression_ratio": 1.745,
+   "no_speech_prob": 0.0112
+  },
+  {
+   "id": 282,
+   "start": 605.36,
+   "end": 607.44,
+   "text": " baru saya itu output",
+   "temperature": 0.0,
+   "avg_logprob": -0.1152,
+   "compression_ratio": 1.745,
+   "no_speech_prob": 0.0112
+  },
+  {
+   "id": 283,
+   "start": 607.44,
+   "end": 609.92,
+   "text": " nah disini contohnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1152,
+   "compression_ratio": 1.745,
+   "no_speech_prob": 0.0112
+  },
+  {
+   "id": 284,
+   "start": 609.92,
+   "end": 612.3,
+   "text": " adalah menjalankan proses aritematika",
+   "temperature": 0.0,
+   "avg_logprob": -0.1415,
+   "compression_ratio": 1.754,
+   "no_speech_prob": 0.0055
+  },
+  {
+   "id": 285,
+   "start": 612.3,
+   "end": 613.98,
+   "text": " dan logika pada data",
+   "temperature": 0.0,
+   "avg_logprob": -0.1415,
+   "compression_ratio": 1.754,
+   "no_speech_prob": 0.0055
+  },
+  {
+   "id": 286,
+   "start": 613.98,
+   "end": 615.76,
+   "text": " yang disimpan, jadi",
+   "temperature": 0.0,
+   "avg_logprob": -0.1415,
+   "compression_ratio": 1.754,
+   "no_speech_prob": 0.0055
+  },
+  {
+   "id": 287,
+   "start": 615.76,
+   "end": 617.62,
+   "text": " kita misalkan punya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1415,
+   "compression_ratio": 1.754,
+   "no_speech_prob": 0.0055
+  },
+  {
+   "id": 288,
+   "start": 617.62,
+   "end": 619.74,
+   "text": " apa namanya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1415,
+   "compression_ratio": 1.754,
+   "no_speech_prob": 0.0055
+  },
+  {
+   "id": 289,
+   "start": 619.74,
+   "end": 622.14,
+   "text": " sebuah nilai atau angka",
+   "temperature": 0.0,
+   "avg_logprob": -0.1415,
+   "compression_ratio": 1.754,
+   "no_speech_prob": 0.0055
+  },
+  {
+   "id": 290,
+   "start": 622.14,
+   "end": 624.06,
+   "text": " ya, bilangan tertentu",
+   "temperature": 0.0,
+   "avg_logprob": -0.1415,
+   "compression_ratio": 1.754,
+   "no_speech_prob": 0.0055
+  },
+  {
+   "id": 291,
+   "start": 624.06,
+   "end": 625.46,
+   "text": " kemudian kita",
+   "temperature": 0.0,
+   "avg_logprob": -0.1415,
+   "compression_ratio": 1.754,
+   "no_speech_prob": 0.0055
+  },
+  {
+   "id": 292,
+   "start": 625.46,
+   "end": 627.3,
+   "text": " lakukan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1415,
+   "compression_ratio": 1.754,
+   "no_speech_prob": 0.0055
+  },
+  {
+   "id": 293,
+   "start": 627.3,
+   "end": 628.98,
+   "text": " misalkan perkalian",
+   "temperature": 0.0,
+   "avg_logprob": -0.1415,
+   "compression_ratio": 1.754,
+   "no_speech_prob": 0.0055
+  },
+  {
+   "id": 294,
+   "start": 628.98,
+   "end": 631.84,
+   "text": " ataupun penjumlahan, ataupun",
+   "temperature": 0.0,
+   "avg_logprob": -0.1415,
+   "compression_ratio": 1.754,
+   "no_speech_prob": 0.0055
+  },
+  {
+   "id": 295,
+   "start": 631.84,
+   "end": 633.92,
+   "text": " yang lainnya, nah nanti",
+   "temperature": 0.0,
+   "avg_logprob": -0.1415,
+   "compression_ratio": 1.754,
+   "no_speech_prob": 0.0055
+  },
+  {
+   "id": 296,
+   "start": 633.92,
+   "end": 636.02,
+   "text": " data ini akan disimpan sementara",
+   "temperature": 0.0,
+   "avg_logprob": -0.1415,
+   "compression_ratio": 1.754,
+   "no_speech_prob": 0.0055
+  },
+  {
+   "id": 297,
+   "start": 636.02,
+   "end": 637.64,
+   "text": " di dalam memori",
+   "temperature": 0.0,
+   "avg_logprob": -0.1415,
+   "compression_ratio": 1.754,
+   "no_speech_prob": 0.0055
+  },
+  {
+   "id": 298,
+   "start": 637.64,
+   "end": 642.01,
+   "text": " data sementara",
+   "temperature": 0.0,
+   "avg_logprob": -0.1415,
+   "compression_ratio": 1.754,
+   "no_speech_prob": 0.0055
+  },
+  {
+   "id": 299,
+   "start": 642.01,
+   "end": 645.13,
+   "text": " Kemudian baru ditampilkan ke dalam output",
+   "temperature": 0.0,
+   "avg_logprob": -0.105,
+   "compression_ratio": 1.937,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 300,
+   "start": 645.13,
+   "end": 649.61,
+   "text": " Nah itu jadi ada input, ada proses perkaliannya",
+   "temperature": 0.0,
+   "avg_logprob": -0.105,
+   "compression_ratio": 1.937,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 301,
+   "start": 649.61,
+   "end": 653.45,
+   "text": " Kemudian data itu disimpan sementara untuk nantinya diolah",
+   "temperature": 0.0,
+   "avg_logprob": -0.105,
+   "compression_ratio": 1.937,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 302,
+   "start": 653.45,
+   "end": 656.11,
+   "text": " Dan disimpan ke dalam memori sementara",
+   "temperature": 0.0,
+   "avg_logprob": -0.105,
+   "compression_ratio": 1.937,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 303,
+   "start": 656.11,
+   "end": 658.61,
+   "text": " Baru ditampilkan ke dalam sebuah output",
+   "temperature": 0.0,
+   "avg_logprob": -0.105,
+   "compression_ratio": 1.937,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 304,
+   "start": 658.61,
+   "end": 665.05,
+   "text": " Nah itu salah satu cara untuk proses aritematika dan logika",
+   "temperature": 0.0,
+   "avg_logprob": -0.105,
+   "compression_ratio": 1.937,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 305,
+   "start": 665.05,
+   "end": 671.41,
+   "text": " Yang mana aritematika dan logika ini nanti akan kita bahas di aritematika komputer",
+   "temperature": 0.0,
+   "avg_logprob": -0.105,
+   "compression_ratio": 1.937,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 306,
+   "start": 671.41,
+   "end": 673.23,
+   "text": " yang membahas juga",
+   "temperature": 0.0,
+   "avg_logprob": -0.1404,
+   "compression_ratio": 1.818,
+   "no_speech_prob": 0.0052
+  },
+  {
+   "id": 307,
+   "start": 673.23,
+   "end": 674.15,
+   "text": " terkait dengan alu",
+   "temperature": 0.0,
+   "avg_logprob": -0.1404,
+   "compression_ratio": 1.818,
+   "no_speech_prob": 0.0052
+  },
+  {
+   "id": 308,
+   "start": 674.15,
+   "end": 678.06,
+   "text": " serta untuk keseluruhan tadi",
+   "temperature": 0.0,
+   "avg_logprob": -0.1404,
+   "compression_ratio": 1.818,
+   "no_speech_prob": 0.0052
+  },
+  {
+   "id": 309,
+   "start": 678.06,
+   "end": 680.58,
+   "text": " keseluruhan tadi itu melibatkan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1404,
+   "compression_ratio": 1.818,
+   "no_speech_prob": 0.0052
+  },
+  {
+   "id": 310,
+   "start": 680.58,
+   "end": 682.22,
+   "text": " kontrol",
+   "temperature": 0.0,
+   "avg_logprob": -0.1404,
+   "compression_ratio": 1.818,
+   "no_speech_prob": 0.0052
+  },
+  {
+   "id": 311,
+   "start": 682.22,
+   "end": 687.04,
+   "text": " melibatkan kontrol di pengolahan data",
+   "temperature": 0.0,
+   "avg_logprob": -0.1404,
+   "compression_ratio": 1.818,
+   "no_speech_prob": 0.0052
+  },
+  {
+   "id": 312,
+   "start": 687.04,
+   "end": 689.16,
+   "text": " dari penyimpanan ke I.O",
+   "temperature": 0.0,
+   "avg_logprob": -0.1404,
+   "compression_ratio": 1.818,
+   "no_speech_prob": 0.0052
+  },
+  {
+   "id": 313,
+   "start": 689.16,
+   "end": 690.7,
+   "text": " jadi pengolahan data atau",
+   "temperature": 0.0,
+   "avg_logprob": -0.1404,
+   "compression_ratio": 1.818,
+   "no_speech_prob": 0.0052
+  },
+  {
+   "id": 314,
+   "start": 690.7,
+   "end": 693.02,
+   "text": " perpindahan antara tempat penyimpanan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1404,
+   "compression_ratio": 1.818,
+   "no_speech_prob": 0.0052
+  },
+  {
+   "id": 315,
+   "start": 693.02,
+   "end": 695.04,
+   "text": " dan lingkungan luar atas eksternal",
+   "temperature": 0.0,
+   "avg_logprob": -0.1404,
+   "compression_ratio": 1.818,
+   "no_speech_prob": 0.0052
+  },
+  {
+   "id": 316,
+   "start": 695.04,
+   "end": 695.9,
+   "text": " contohnya misalkan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1404,
+   "compression_ratio": 1.818,
+   "no_speech_prob": 0.0052
+  },
+  {
+   "id": 317,
+   "start": 695.9,
+   "end": 697.7,
+   "text": " kita mau nge-print",
+   "temperature": 0.0,
+   "avg_logprob": -0.1404,
+   "compression_ratio": 1.818,
+   "no_speech_prob": 0.0052
+  },
+  {
+   "id": 318,
+   "start": 697.7,
+   "end": 700.36,
+   "text": " berarti kan kita nyetak dokumen",
+   "temperature": 0.0,
+   "avg_logprob": -0.1404,
+   "compression_ratio": 1.818,
+   "no_speech_prob": 0.0052
+  },
+  {
+   "id": 319,
+   "start": 700.36,
+   "end": 702.4,
+   "text": " dari berkas yang ada di storage",
+   "temperature": 0.0,
+   "avg_logprob": -0.1404,
+   "compression_ratio": 1.818,
+   "no_speech_prob": 0.0052
+  },
+  {
+   "id": 320,
+   "start": 702.4,
+   "end": 704.96,
+   "text": " jadi kita ada berkas",
+   "temperature": 0.0,
+   "avg_logprob": -0.261,
+   "compression_ratio": 1.66,
+   "no_speech_prob": 0.0062
+  },
+  {
+   "id": 321,
+   "start": 704.96,
+   "end": 706.34,
+   "text": " di storage",
+   "temperature": 0.0,
+   "avg_logprob": -0.261,
+   "compression_ratio": 1.66,
+   "no_speech_prob": 0.0062
+  },
+  {
+   "id": 322,
+   "start": 706.34,
+   "end": 709.22,
+   "text": " kemudian",
+   "temperature": 0.0,
+   "avg_logprob": -0.261,
+   "compression_ratio": 1.66,
+   "no_speech_prob": 0.0062
+  },
+  {
+   "id": 323,
+   "start": 709.22,
+   "end": 710.78,
+   "text": " kita",
+   "temperature": 0.0,
+   "avg_logprob": -0.261,
+   "compression_ratio": 1.66,
+   "no_speech_prob": 0.0062
+  },
+  {
+   "id": 324,
+   "start": 710.78,
+   "end": 713.46,
+   "text": " olah ke dalam I.O.",
+   "temperature": 0.0,
+   "avg_logprob": -0.261,
+   "compression_ratio": 1.66,
+   "no_speech_prob": 0.0062
+  },
+  {
+   "id": 325,
+   "start": 713.84,
+   "end": 714.96,
+   "text": " untuk dicetak",
+   "temperature": 0.0,
+   "avg_logprob": -0.261,
+   "compression_ratio": 1.66,
+   "no_speech_prob": 0.0062
+  },
+  {
+   "id": 326,
+   "start": 714.96,
+   "end": 716.54,
+   "text": " dicetak",
+   "temperature": 0.0,
+   "avg_logprob": -0.261,
+   "compression_ratio": 1.66,
+   "no_speech_prob": 0.0062
+  },
+  {
+   "id": 327,
+   "start": 716.54,
+   "end": 720.1,
+   "text": " dan keluar hasilnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.261,
+   "compression_ratio": 1.66,
+   "no_speech_prob": 0.0062
+  },
+  {
+   "id": 328,
+   "start": 720.1,
+   "end": 723.6,
+   "text": " untuk keseluruhan tiga fungsi tadi",
+   "temperature": 0.0,
+   "avg_logprob": -0.261,
+   "compression_ratio": 1.66,
+   "no_speech_prob": 0.0062
+  },
+  {
+   "id": 329,
+   "start": 723.6,
+   "end": 724.74,
+   "text": " semuanya akan di",
+   "temperature": 0.0,
+   "avg_logprob": -0.261,
+   "compression_ratio": 1.66,
+   "no_speech_prob": 0.0062
+  },
+  {
+   "id": 330,
+   "start": 724.74,
+   "end": 727.98,
+   "text": " kendalikan oleh yang namanya kontrol",
+   "temperature": 0.0,
+   "avg_logprob": -0.261,
+   "compression_ratio": 1.66,
+   "no_speech_prob": 0.0062
+  },
+  {
+   "id": 331,
+   "start": 727.98,
+   "end": 729.3,
+   "text": " dalam I.O. ini yaitu",
+   "temperature": 0.0,
+   "avg_logprob": -0.261,
+   "compression_ratio": 1.66,
+   "no_speech_prob": 0.0062
+  },
+  {
+   "id": 332,
+   "start": 729.3,
+   "end": 730.4,
+   "text": " kontrol unit",
+   "temperature": 0.0,
+   "avg_logprob": -0.261,
+   "compression_ratio": 1.66,
+   "no_speech_prob": 0.0062
+  },
+  {
+   "id": 333,
+   "start": 730.4,
+   "end": 732.7,
+   "text": " jadi yang semuanya nanti",
+   "temperature": 0.0,
+   "avg_logprob": -0.261,
+   "compression_ratio": 1.66,
+   "no_speech_prob": 0.0062
+  },
+  {
+   "id": 334,
+   "start": 732.7,
+   "end": 735.04,
+   "text": " akan mengelola sumber daya komputer",
+   "temperature": 0.0,
+   "avg_logprob": -0.1323,
+   "compression_ratio": 1.775,
+   "no_speech_prob": 0.0039
+  },
+  {
+   "id": 335,
+   "start": 735.04,
+   "end": 737.2,
+   "text": " dan mengatur kinerja bagian",
+   "temperature": 0.0,
+   "avg_logprob": -0.1323,
+   "compression_ratio": 1.775,
+   "no_speech_prob": 0.0039
+  },
+  {
+   "id": 336,
+   "start": 737.2,
+   "end": 738.86,
+   "text": " tiga fungsi-fungsi tadi",
+   "temperature": 0.0,
+   "avg_logprob": -0.1323,
+   "compression_ratio": 1.775,
+   "no_speech_prob": 0.0039
+  },
+  {
+   "id": 337,
+   "start": 738.86,
+   "end": 743.6,
+   "text": " kemudian untuk struktur komputer",
+   "temperature": 0.0,
+   "avg_logprob": -0.1323,
+   "compression_ratio": 1.775,
+   "no_speech_prob": 0.0039
+  },
+  {
+   "id": 338,
+   "start": 743.6,
+   "end": 745.68,
+   "text": " disini, kalau di single processor",
+   "temperature": 0.0,
+   "avg_logprob": -0.1323,
+   "compression_ratio": 1.775,
+   "no_speech_prob": 0.0039
+  },
+  {
+   "id": 339,
+   "start": 745.68,
+   "end": 747.62,
+   "text": " atau prosesor yang masih",
+   "temperature": 0.0,
+   "avg_logprob": -0.1323,
+   "compression_ratio": 1.775,
+   "no_speech_prob": 0.0039
+  },
+  {
+   "id": 340,
+   "start": 747.62,
+   "end": 751.34,
+   "text": " satu saja, satu prosesor",
+   "temperature": 0.0,
+   "avg_logprob": -0.1323,
+   "compression_ratio": 1.775,
+   "no_speech_prob": 0.0039
+  },
+  {
+   "id": 341,
+   "start": 751.34,
+   "end": 753.62,
+   "text": " ada empat komponen struktur utama",
+   "temperature": 0.0,
+   "avg_logprob": -0.1323,
+   "compression_ratio": 1.775,
+   "no_speech_prob": 0.0039
+  },
+  {
+   "id": 342,
+   "start": 753.62,
+   "end": 754.88,
+   "text": " yaitu CPU",
+   "temperature": 0.0,
+   "avg_logprob": -0.1323,
+   "compression_ratio": 1.775,
+   "no_speech_prob": 0.0039
+  },
+  {
+   "id": 343,
+   "start": 754.88,
+   "end": 757.38,
+   "text": " CPU ini yang",
+   "temperature": 0.0,
+   "avg_logprob": -0.1323,
+   "compression_ratio": 1.775,
+   "no_speech_prob": 0.0039
+  },
+  {
+   "id": 344,
+   "start": 757.38,
+   "end": 759.12,
+   "text": " mengatur operasi komputer dan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1323,
+   "compression_ratio": 1.775,
+   "no_speech_prob": 0.0039
+  },
+  {
+   "id": 345,
+   "start": 759.12,
+   "end": 761.12,
+   "text": " menjalankan fungsi pengelolaan data",
+   "temperature": 0.0,
+   "avg_logprob": -0.1323,
+   "compression_ratio": 1.775,
+   "no_speech_prob": 0.0039
+  },
+  {
+   "id": 346,
+   "start": 761.12,
+   "end": 763.38,
+   "text": " jadi, brainnya komputer itu",
+   "temperature": 0.0,
+   "avg_logprob": -0.1323,
+   "compression_ratio": 1.775,
+   "no_speech_prob": 0.0039
+  },
+  {
+   "id": 347,
+   "start": 763.38,
+   "end": 764.2,
+   "text": " di CPU",
+   "temperature": 0.0,
+   "avg_logprob": -0.1323,
+   "compression_ratio": 1.775,
+   "no_speech_prob": 0.0039
+  },
+  {
+   "id": 348,
+   "start": 764.2,
+   "end": 766.82,
+   "text": " jadi semuanya disini",
+   "temperature": 0.0,
+   "avg_logprob": -0.1599,
+   "compression_ratio": 1.68,
+   "no_speech_prob": 0.0051
+  },
+  {
+   "id": 349,
+   "start": 766.82,
+   "end": 769.1,
+   "text": " kemudian main memory",
+   "temperature": 0.0,
+   "avg_logprob": -0.1599,
+   "compression_ratio": 1.68,
+   "no_speech_prob": 0.0051
+  },
+  {
+   "id": 350,
+   "start": 769.1,
+   "end": 771.64,
+   "text": " disini digunakan untuk menyimpan data",
+   "temperature": 0.0,
+   "avg_logprob": -0.1599,
+   "compression_ratio": 1.68,
+   "no_speech_prob": 0.0051
+  },
+  {
+   "id": 351,
+   "start": 771.64,
+   "end": 773.58,
+   "text": " baik itu yang tadi",
+   "temperature": 0.0,
+   "avg_logprob": -0.1599,
+   "compression_ratio": 1.68,
+   "no_speech_prob": 0.0051
+  },
+  {
+   "id": 352,
+   "start": 773.58,
+   "end": 775.3,
+   "text": " sifatnya short term ataupun long term",
+   "temperature": 0.0,
+   "avg_logprob": -0.1599,
+   "compression_ratio": 1.68,
+   "no_speech_prob": 0.0051
+  },
+  {
+   "id": 353,
+   "start": 775.3,
+   "end": 777.24,
+   "text": " kemudian I.O",
+   "temperature": 0.0,
+   "avg_logprob": -0.1599,
+   "compression_ratio": 1.68,
+   "no_speech_prob": 0.0051
+  },
+  {
+   "id": 354,
+   "start": 777.24,
+   "end": 778.98,
+   "text": " ini yang nantinya akan memindahkan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1599,
+   "compression_ratio": 1.68,
+   "no_speech_prob": 0.0051
+  },
+  {
+   "id": 355,
+   "start": 778.98,
+   "end": 781.54,
+   "text": " data antara komputer",
+   "temperature": 0.0,
+   "avg_logprob": -0.1599,
+   "compression_ratio": 1.68,
+   "no_speech_prob": 0.0051
+  },
+  {
+   "id": 356,
+   "start": 781.54,
+   "end": 784.08,
+   "text": " dengan lingkungan eksternal",
+   "temperature": 0.0,
+   "avg_logprob": -0.1599,
+   "compression_ratio": 1.68,
+   "no_speech_prob": 0.0051
+  },
+  {
+   "id": 357,
+   "start": 784.08,
+   "end": 785.02,
+   "text": " seperti tadi",
+   "temperature": 0.0,
+   "avg_logprob": -0.1599,
+   "compression_ratio": 1.68,
+   "no_speech_prob": 0.0051
+  },
+  {
+   "id": 358,
+   "start": 785.02,
+   "end": 786.5,
+   "text": " keyboard, monitor",
+   "temperature": 0.0,
+   "avg_logprob": -0.1599,
+   "compression_ratio": 1.68,
+   "no_speech_prob": 0.0051
+  },
+  {
+   "id": 359,
+   "start": 786.5,
+   "end": 789.88,
+   "text": " kemudian sistem interconnection",
+   "temperature": 0.0,
+   "avg_logprob": -0.1599,
+   "compression_ratio": 1.68,
+   "no_speech_prob": 0.0051
+  },
+  {
+   "id": 360,
+   "start": 789.88,
+   "end": 791.92,
+   "text": " yang mana dia menggunakan bus",
+   "temperature": 0.0,
+   "avg_logprob": -0.1599,
+   "compression_ratio": 1.68,
+   "no_speech_prob": 0.0051
+  },
+  {
+   "id": 361,
+   "start": 791.92,
+   "end": 793.84,
+   "text": " jadi mekanisme",
+   "temperature": 0.0,
+   "avg_logprob": -0.1599,
+   "compression_ratio": 1.68,
+   "no_speech_prob": 0.0051
+  },
+  {
+   "id": 362,
+   "start": 793.84,
+   "end": 796.44,
+   "text": " untuk komunikasi antara CPU",
+   "temperature": 0.0,
+   "avg_logprob": -0.2028,
+   "compression_ratio": 1.578,
+   "no_speech_prob": 0.007
+  },
+  {
+   "id": 363,
+   "start": 796.44,
+   "end": 798.3,
+   "text": " antara main memory",
+   "temperature": 0.0,
+   "avg_logprob": -0.2028,
+   "compression_ratio": 1.578,
+   "no_speech_prob": 0.007
+  },
+  {
+   "id": 364,
+   "start": 798.3,
+   "end": 800.28,
+   "text": " dan juga",
+   "temperature": 0.0,
+   "avg_logprob": -0.2028,
+   "compression_ratio": 1.578,
+   "no_speech_prob": 0.007
+  },
+  {
+   "id": 365,
+   "start": 800.28,
+   "end": 801.22,
+   "text": " I.O",
+   "temperature": 0.0,
+   "avg_logprob": -0.2028,
+   "compression_ratio": 1.578,
+   "no_speech_prob": 0.007
+  },
+  {
+   "id": 366,
+   "start": 801.22,
+   "end": 804.04,
+   "text": " kemudian contohnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.2028,
+   "compression_ratio": 1.578,
+   "no_speech_prob": 0.007
+  },
+  {
+   "id": 367,
+   "start": 804.04,
+   "end": 805.72,
+   "text": " disini tadi adalah sistem bus",
+   "temperature": 0.0,
+   "avg_logprob": -0.2028,
+   "compression_ratio": 1.578,
+   "no_speech_prob": 0.007
+  },
+  {
+   "id": 368,
+   "start": 805.72,
+   "end": 808.22,
+   "text": " nah nanti CPU ini dibagi lagi",
+   "temperature": 0.0,
+   "avg_logprob": -0.2028,
+   "compression_ratio": 1.578,
+   "no_speech_prob": 0.007
+  },
+  {
+   "id": 369,
+   "start": 808.22,
+   "end": 809.98,
+   "text": " ada register",
+   "temperature": 0.0,
+   "avg_logprob": -0.2028,
+   "compression_ratio": 1.578,
+   "no_speech_prob": 0.007
+  },
+  {
+   "id": 370,
+   "start": 809.98,
+   "end": 812.24,
+   "text": " ada ALU, ada internal bus",
+   "temperature": 0.0,
+   "avg_logprob": -0.2028,
+   "compression_ratio": 1.578,
+   "no_speech_prob": 0.007
+  },
+  {
+   "id": 371,
+   "start": 812.24,
+   "end": 814.18,
+   "text": " dan CU",
+   "temperature": 0.0,
+   "avg_logprob": -0.2028,
+   "compression_ratio": 1.578,
+   "no_speech_prob": 0.007
+  },
+  {
+   "id": 372,
+   "start": 814.18,
+   "end": 815.58,
+   "text": " atau control unitnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.2028,
+   "compression_ratio": 1.578,
+   "no_speech_prob": 0.007
+  },
+  {
+   "id": 373,
+   "start": 815.58,
+   "end": 817.74,
+   "text": " control unitnya juga seperti itu",
+   "temperature": 0.0,
+   "avg_logprob": -0.2028,
+   "compression_ratio": 1.578,
+   "no_speech_prob": 0.007
+  },
+  {
+   "id": 374,
+   "start": 817.74,
+   "end": 818.64,
+   "text": " dipecah lagi",
+   "temperature": 0.0,
+   "avg_logprob": -0.2028,
+   "compression_ratio": 1.578,
+   "no_speech_prob": 0.007
+  },
+  {
+   "id": 375,
+   "start": 818.64,
+   "end": 825.82,
+   "text": " untuk yang selanjutnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.2028,
+   "compression_ratio": 1.578,
+   "no_speech_prob": 0.007
+  },
+  {
+   "id": 376,
+   "start": 825.82,
+   "end": 827.44,
+   "text": " akan saya berikan di",
+   "temperature": 0.0,
+   "avg_logprob": -0.2028,
+   "compression_ratio": 1.578,
+   "no_speech_prob": 0.007
+  },
+  {
+   "id": 377,
+   "start": 827.44,
+   "end": 829.96,
+   "text": " Part yang kedua",
+   "temperature": 0.0,
+   "avg_logprob": -0.242,
+   "compression_ratio": 0.778,
+   "no_speech_prob": 0.0037
+  },
+  {
+   "id": 378,
+   "start": 829.96,
+   "end": 830.94,
+   "text": " Terima kasih",
+   "temperature": 0.0,
+   "avg_logprob": -0.242,
+   "compression_ratio": 0.778,
+   "no_speech_prob": 0.0037
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "nama": "T3",
+ "model_id": "openai/whisper-large-v3",
+ "adapter": "data/output/tahap3/latih/adapter_terbaik",
+ "hf_keluaran": "data/output/tahap3/model/hf_gabung",
+ "ct2_keluaran": "data/output/tahap3/model/ct2_t3",
+ "quantization": "float16"
+}
