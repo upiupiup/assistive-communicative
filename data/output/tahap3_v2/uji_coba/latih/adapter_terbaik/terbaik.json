@@ -1,0 +1,12 @@
+{
+ "langkah": 251,
+ "epoch": 1.0,
+ "N": 7144,
+ "S": 263,
+ "D": 99,
+ "I": 53,
+ "WER": 0.05809070548712206,
+ "loss_validasi": 0.30726,
+ "detik_eval": 132.4,
+ "sidik": "b8b15cd6bf97cafa"
+}

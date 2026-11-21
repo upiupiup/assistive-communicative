@@ -1,5 +1,5 @@
 {
-  "tanggal": "2026-11-16T20:18:08",
+  "tanggal": "2026-11-19T20:14:00",
   "tahap": "Tahap 3a1: analisis overfitting pelatihan pertama",
   "sumber": {
     "latih": "data/output/tahap3/latih",
@@ -20,12 +20,23 @@
   },
   "berkas": [
     "banding_uji_coba.csv",
+    "gaya_keluaran.csv",
+    "gaya_keluaran.png",
     "jadwal_learning_rate.png",
+    "jarnir05_pasangan_kata.csv",
+    "jarnir05_per_epoch.png",
+    "jarnir05_per_evaluasi.csv",
     "jenis_kesalahan.csv",
     "jenis_kesalahan.png",
+    "jenis_kesalahan_rinci.csv",
     "kurva_loss.png",
     "loss_per_evaluasi.csv",
+    "perubahan_per_rekaman.csv",
     "run_meta_analisis.json",
-    "segmen_perulangan.csv"
+    "segmen_memburuk.csv",
+    "segmen_memburuk.png",
+    "segmen_perulangan.csv",
+    "wer_per_rekaman.csv",
+    "wer_per_rekaman.png"
   ]
 }
