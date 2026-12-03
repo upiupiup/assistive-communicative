@@ -8,9 +8,14 @@ Isinya:
 - ``deskriptif``: agregat, rerata, simpangan baku, minimum, dan maksimum atas blok.
 - ``bandingkan_istilah``: status tiap kemunculan istilah terhadap baseline
   (diperbaiki, dirusak, tetap benar, tetap salah).
-- ``kesalahan_istilah`` dan ``kandidat_halusinasi``: tabel untuk dilabeli manual
+- ``kesalahan_istilah`` dan ``kandidat_halusinasi``: kemunculan istilah yang salah
+  beserta jumlah S, D, I, dan kandidat halusinasi berupa penyisipan beruntun
   (subbab 3.4 butir 5), diturunkan dari log src/log_data.py dengan aturan yang
-  sama dengan sel 5.4 notebook 09.
+  sama dengan sel 5.4 notebook 09. Kolom ``golongan``, ``halusinasi``, dan
+  ``catatan`` disediakan untuk penelaahan lanjutan dan tidak dibaca analisis mana pun.
+- ``sifat_kesalahan``: kesalahan kata dan istilah dikelompokkan menurut sifatnya
+  (pemisahan kata, ejaan mirip, kata hilang, kata tambahan, beda kata) dengan
+  aturan yang sama seperti 11a1 Bagian 4c, dibaca dari log penyelarasan.
 """
 
 from __future__ import annotations
@@ -22,7 +27,7 @@ import pandas as pd
 from scipy.stats import rankdata, wilcoxon
 
 __all__ = ["JUMLAH", "METRIK", "metrik_dari_jumlah", "gabung", "uji_wilcoxon", "deskriptif", "bandingkan_istilah",
-           "kesalahan_istilah", "kandidat_halusinasi"]
+           "kesalahan_istilah", "kandidat_halusinasi", "SIFAT", "sifat_kesalahan"]
 
 def _bool(s: pd.Series) -> pd.Series:
     """Kolom benar/salah yang terbaca sebagai bool maupun teks 'True'/'False'."""
@@ -109,7 +114,7 @@ def bandingkan_istilah(dasar: pd.DataFrame, perlakuan: pd.DataFrame) -> pd.DataF
 
 
 def kesalahan_istilah(kemunculan: pd.DataFrame) -> pd.DataFrame:
-    """Kemunculan istilah yang salah, siap dilabeli (format sel 5.4 notebook 09).
+    """Kemunculan istilah yang salah beserta jumlah S, D, I (format sel 5.4 notebook 09).
 
     Baris yang seluruh operasinya penghapusan langsung diisi 'penghapusan'.
     """
@@ -157,3 +162,53 @@ def kandidat_halusinasi(folder_log: Path, konfigurasi: str, min_sisip: int = 5,
                       "konteks_acuan": f"{float(s.mulai):.2f}-{float(s.selesai):.2f} detik", "halusinasi": "", "catatan": ""})
     return pd.DataFrame(baris, columns=["konfigurasi", "file_id", "sumber", "blok", "n_kata", "teks",
                                         "konteks_acuan", "halusinasi", "catatan"])
+
+
+SIFAT = ["pemisahan kata", "ejaan mirip", "kata hilang", "kata tambahan", "beda kata"]
+
+
+def sifat_kesalahan(folder_log: Path, konfigurasi: str, ambang_mirip: float = 0.8) -> pd.DataFrame:
+    """Kesalahan per rekaman menurut sifatnya, dari log penyelarasan ``log/penyelarasan/<konfigurasi>/``.
+
+    Operasi selain cocok yang berurutan membentuk satu kelompok, lalu kelompok digolongkan
+    dengan aturan 11a1 Bagian 4c: tanpa kata hipotesis = kata hilang, tanpa kata acuan =
+    kata tambahan, huruf sama tetapi spasi beda = pemisahan kata, kemiripan karakter
+    >= ambang_mirip = ejaan mirip, selain itu beda kata. Setiap operasi dalam kelompok ikut
+    golongan kelompoknya, sehingga jumlah seluruh golongan sama dengan S + D + I.
+    Kolom ``salah_<sifat>`` menghitung semua kesalahan kata, ``EG_<sifat>`` hanya operasi
+    yang masuk E_G (Persamaan 2.17).
+    """
+    import difflib
+
+    def golong(r: list[str], h: list[str]) -> str:
+        if not h:
+            return "kata hilang"
+        if not r:
+            return "kata tambahan"
+        if "".join(r) == "".join(h):
+            return "pemisahan kata"
+        if difflib.SequenceMatcher(None, "".join(r), "".join(h)).ratio() >= ambang_mirip:
+            return "ejaan mirip"
+        return "beda kata"
+
+    baris = []
+    for f in sorted((Path(folder_log) / "penyelarasan" / konfigurasi).glob("*.tsv")):
+        p = pd.read_csv(f, sep="	", encoding="utf-8-sig", keep_default_na=False, dtype=str)
+        n = {"file_id": f.stem, "N": int((p.operasi != "I").sum()),
+             "G": int(((p.operasi != "I") & p.istilah.ne("")).sum())}
+        n |= {f"salah_{k}": 0 for k in SIFAT} | {f"EG_{k}": 0 for k in SIFAT}
+        kelompok = []
+        for o in list(p.itertuples()) + [None]:
+            if o is not None and o.operasi != "C":
+                kelompok.append(o)
+                continue
+            if kelompok:
+                k = golong([x.kata_acuan for x in kelompok if x.operasi in ("S", "D")],
+                           [x.kata_hipotesis for x in kelompok if x.operasi in ("S", "I")])
+                n[f"salah_{k}"] += len(kelompok)
+                n[f"EG_{k}"] += sum(x.masuk_E_G == "True" for x in kelompok)
+                kelompok = []
+        baris.append(n)
+    out = pd.DataFrame(baris)
+    out.insert(0, "konfigurasi", konfigurasi)
+    return out

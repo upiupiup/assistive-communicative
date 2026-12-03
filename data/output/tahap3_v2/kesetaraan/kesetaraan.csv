@@ -1,0 +1,5 @@
+﻿model_A,model_B,peran,WER_A,WER_B,selisih_poin,identik_ternormalisasi_%,identik_mentah_%,setara
+peft_terbaik,ct2_t3,kriteria,5.669,5.725,0.056,75.839,62.416,True
+peft_terbaik,hf_gabung,rincian: penggabungan,5.669,5.669,0.0,100.0,100.0,
+hf_gabung,ct2_t3,rincian: konversi,5.669,5.725,0.056,75.839,62.416,
+ct2_dasar_systran,ct2_dasar_sendiri,kontrol,6.369,6.369,0.0,100.0,100.0,True

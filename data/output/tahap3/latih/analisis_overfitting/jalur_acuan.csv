@@ -1,0 +1,7 @@
+﻿jalur,langkah,kata_acuan,salah,ejaan_dan_pemisahan,WER,WER_tanpa_ejaan
+wav2vec2,0,4372,370,229,8.46,3.23
+wav2vec2,400,4372,346,216,7.91,2.97
+wav2vec2,8785,4372,392,252,8.97,3.2
+whisper,0,2772,79,35,2.85,1.59
+whisper,400,2772,77,34,2.78,1.55
+whisper,8785,2772,117,54,4.22,2.27

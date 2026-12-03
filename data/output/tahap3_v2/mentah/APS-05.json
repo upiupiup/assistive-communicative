@@ -1,0 +1,1909 @@
+{
+ "file_id": "APS-05",
+ "konfigurasi": "T3",
+ "model": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\output\\tahap3_v2\\model\\ct2_t3",
+ "compute_type": "float16",
+ "parameter": {
+  "language": "id",
+  "task": "transcribe",
+  "beam_size": 5,
+  "temperature": [
+   0.0,
+   0.2,
+   0.4,
+   0.6,
+   0.8,
+   1.0
+  ],
+  "vad_filter": true,
+  "condition_on_previous_text": false,
+  "word_timestamps": false
+ },
+ "info": {
+  "duration": 581.5205625,
+  "duration_after_vad": 547.008,
+  "language": "id"
+ },
+ "segmen": [
+  {
+   "id": 1,
+   "start": 1.29,
+   "end": 3.69,
+   "text": " Halo semuanya, saya Fida Mastrika.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1258,
+   "compression_ratio": 1.816,
+   "no_speech_prob": 0.0043
+  },
+  {
+   "id": 2,
+   "start": 3.93,
+   "end": 6.99,
+   "text": " Dalam video sharing tentang analisis dan design system,",
+   "temperature": 0.0,
+   "avg_logprob": -0.1258,
+   "compression_ratio": 1.816,
+   "no_speech_prob": 0.0043
+  },
+  {
+   "id": 3,
+   "start": 7.09,
+   "end": 12.35,
+   "text": " kali ini saya akan membahas tentang Unified Modeling Language atau UML.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1258,
+   "compression_ratio": 1.816,
+   "no_speech_prob": 0.0043
+  },
+  {
+   "id": 4,
+   "start": 12.83,
+   "end": 16.81,
+   "text": " Dalam video-video selanjutnya, saya akan membahas lebih detail tentang UML,",
+   "temperature": 0.0,
+   "avg_logprob": -0.1258,
+   "compression_ratio": 1.816,
+   "no_speech_prob": 0.0043
+  },
+  {
+   "id": 5,
+   "start": 16.93,
+   "end": 18.53,
+   "text": " yaitu Use Case Diagram,",
+   "temperature": 0.0,
+   "avg_logprob": -0.1258,
+   "compression_ratio": 1.816,
+   "no_speech_prob": 0.0043
+  },
+  {
+   "id": 6,
+   "start": 18.99,
+   "end": 22.97,
+   "text": " ada Activity Diagram, Sequence Diagram, dan Class Diagram.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1258,
+   "compression_ratio": 1.816,
+   "no_speech_prob": 0.0043
+  },
+  {
+   "id": 7,
+   "start": 23.39,
+   "end": 27.21,
+   "text": " Pada video kali ini, saya akan membahas secara umum saja tentang UML.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1258,
+   "compression_ratio": 1.816,
+   "no_speech_prob": 0.0043
+  },
+  {
+   "id": 8,
+   "start": 27.49,
+   "end": 29.91,
+   "text": " Oke, ayo kita langsung ke materi kali ini.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1258,
+   "compression_ratio": 1.816,
+   "no_speech_prob": 0.0043
+  },
+  {
+   "id": 9,
+   "start": 31.17,
+   "end": 55.14,
+   "text": " oke nah sebelum kita ke unified modeling language ada baiknya kita tahu apa yang dimaksud dengan object oriented analysis dan design",
+   "temperature": 0.0,
+   "avg_logprob": -0.1221,
+   "compression_ratio": 1.803,
+   "no_speech_prob": 0.0025
+  },
+  {
+   "id": 10,
+   "start": 55.14,
+   "end": 63.32,
+   "text": " pada video-video saya sebelumnya saya sudah menjelaskan analysis dan design system itu berdasarkan pemrograman terstruktur ya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1221,
+   "compression_ratio": 1.803,
+   "no_speech_prob": 0.0025
+  },
+  {
+   "id": 11,
+   "start": 63.32,
+   "end": 67.58,
+   "text": " jadi kita merancang sistemnya menggunakan data flow diagram",
+   "temperature": 0.0,
+   "avg_logprob": -0.1221,
+   "compression_ratio": 1.803,
+   "no_speech_prob": 0.0025
+  },
+  {
+   "id": 12,
+   "start": 67.58,
+   "end": 73.92,
+   "text": " nah kali ini dengan UML kita akan merancang sistem yang berdasarkan object oriented",
+   "temperature": 0.0,
+   "avg_logprob": -0.1221,
+   "compression_ratio": 1.803,
+   "no_speech_prob": 0.0025
+  },
+  {
+   "id": 13,
+   "start": 73.92,
+   "end": 82.64,
+   "text": " setelah itu kita harus menganalisis dan mendesain sistemnya itu berdasarkan objek oriented juga",
+   "temperature": 0.0,
+   "avg_logprob": -0.1006,
+   "compression_ratio": 1.769,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 14,
+   "start": 82.64,
+   "end": 89.36,
+   "text": " jadi objek oriented analisis dan desain ini adalah metode yang digunakan untuk merancang perangkat gunak",
+   "temperature": 0.0,
+   "avg_logprob": -0.1006,
+   "compression_ratio": 1.769,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 15,
+   "start": 89.36,
+   "end": 91.74,
+   "text": " dengan konsep berorientasi objek",
+   "temperature": 0.0,
+   "avg_logprob": -0.1006,
+   "compression_ratio": 1.769,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 16,
+   "start": 91.74,
+   "end": 99.08,
+   "text": " coba diingat-ingat lagi bagaimana saat kalian belajar tentang objek oriented programming",
+   "temperature": 0.0,
+   "avg_logprob": -0.1006,
+   "compression_ratio": 1.769,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 17,
+   "start": 99.08,
+   "end": 107.18,
+   "text": " ini meneliti requirement atau kebutuhan sistem dari perspektif, kelas, dan objek",
+   "temperature": 0.0,
+   "avg_logprob": -0.1005,
+   "compression_ratio": 1.619,
+   "no_speech_prob": 0.0111
+  },
+  {
+   "id": 18,
+   "start": 107.18,
+   "end": 111.16,
+   "text": " yang ditemukan dalam lingkungan permasalahan yang akan dipecahkan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1005,
+   "compression_ratio": 1.619,
+   "no_speech_prob": 0.0111
+  },
+  {
+   "id": 19,
+   "start": 111.16,
+   "end": 114.46,
+   "text": " ini berbeda dengan DFD kemarin",
+   "temperature": 0.0,
+   "avg_logprob": -0.1005,
+   "compression_ratio": 1.619,
+   "no_speech_prob": 0.0111
+  },
+  {
+   "id": 20,
+   "start": 114.46,
+   "end": 118.74,
+   "text": " kalau yang DFD itu kita pakai perspektif aliran data",
+   "temperature": 0.0,
+   "avg_logprob": -0.1005,
+   "compression_ratio": 1.619,
+   "no_speech_prob": 0.0111
+  },
+  {
+   "id": 21,
+   "start": 118.74,
+   "end": 124.08,
+   "text": " kalau sekarang di objek oriented analysis dan design yang nantinya akan memakai UML",
+   "temperature": 0.0,
+   "avg_logprob": -0.1005,
+   "compression_ratio": 1.619,
+   "no_speech_prob": 0.0111
+  },
+  {
+   "id": 22,
+   "start": 124.08,
+   "end": 126.92,
+   "text": " kita akan berangkat dari sudut pandang",
+   "temperature": 0.0,
+   "avg_logprob": -0.0778,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 23,
+   "start": 126.92,
+   "end": 130.1,
+   "text": " kelas dan objek yang terlibat dalam sistem",
+   "temperature": 0.0,
+   "avg_logprob": -0.0778,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 24,
+   "start": 130.1,
+   "end": 135.56,
+   "text": " dalam analisis dan desain sistem ini",
+   "temperature": 0.0,
+   "avg_logprob": -0.0778,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 25,
+   "start": 135.56,
+   "end": 138.54,
+   "text": " kita menggunakan notasi berorientasi objek",
+   "temperature": 0.0,
+   "avg_logprob": -0.0778,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 26,
+   "start": 138.54,
+   "end": 141.44,
+   "text": " untuk menggambarkan sistem baik secara fisik",
+   "temperature": 0.0,
+   "avg_logprob": -0.0778,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 27,
+   "start": 141.44,
+   "end": 144.44,
+   "text": " maupun logis dari sistem yang didesain",
+   "temperature": 0.0,
+   "avg_logprob": -0.0778,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 28,
+   "start": 144.44,
+   "end": 148.52,
+   "text": " nah UML ini adalah suatu metode",
+   "temperature": 0.0,
+   "avg_logprob": -0.0778,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 29,
+   "start": 148.52,
+   "end": 150.32,
+   "text": " dalam pemodelan secara visual",
+   "temperature": 0.0,
+   "avg_logprob": -0.0778,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 30,
+   "start": 150.32,
+   "end": 152.32,
+   "text": " yang digunakan sebagai sarana",
+   "temperature": 0.0,
+   "avg_logprob": -0.0778,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 31,
+   "start": 152.32,
+   "end": 155.24,
+   "text": " perancangan sistem berorientasi objek",
+   "temperature": 0.0,
+   "avg_logprob": -0.1436,
+   "compression_ratio": 1.855,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 32,
+   "start": 155.24,
+   "end": 156.74,
+   "text": " nanti kalau kalian",
+   "temperature": 0.0,
+   "avg_logprob": -0.1436,
+   "compression_ratio": 1.855,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 33,
+   "start": 156.74,
+   "end": 158.66,
+   "text": " mendesain sistem, tolong",
+   "temperature": 0.0,
+   "avg_logprob": -0.1436,
+   "compression_ratio": 1.855,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 34,
+   "start": 158.66,
+   "end": 160.98,
+   "text": " dicek lagi, kalian mendesainnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1436,
+   "compression_ratio": 1.855,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 35,
+   "start": 160.98,
+   "end": 162.82,
+   "text": " dengan pemrograman per struktur",
+   "temperature": 0.0,
+   "avg_logprob": -0.1436,
+   "compression_ratio": 1.855,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 36,
+   "start": 162.82,
+   "end": 164.8,
+   "text": " atau dengan objek oriented",
+   "temperature": 0.0,
+   "avg_logprob": -0.1436,
+   "compression_ratio": 1.855,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 37,
+   "start": 164.8,
+   "end": 166.58,
+   "text": " programming, kalau dengan objek",
+   "temperature": 0.0,
+   "avg_logprob": -0.1436,
+   "compression_ratio": 1.855,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 38,
+   "start": 166.58,
+   "end": 168.6,
+   "text": " oriented programming, silakan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1436,
+   "compression_ratio": 1.855,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 39,
+   "start": 168.6,
+   "end": 170.74,
+   "text": " kalian gunakan UML",
+   "temperature": 0.0,
+   "avg_logprob": -0.1436,
+   "compression_ratio": 1.855,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 40,
+   "start": 170.74,
+   "end": 172.76,
+   "text": " ini, UML",
+   "temperature": 0.0,
+   "avg_logprob": -0.1436,
+   "compression_ratio": 1.855,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 41,
+   "start": 172.76,
+   "end": 174.54,
+   "text": " ini juga dapat didefinisikan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1436,
+   "compression_ratio": 1.855,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 42,
+   "start": 174.54,
+   "end": 176.68,
+   "text": " sebagai suatu bahasa standar",
+   "temperature": 0.0,
+   "avg_logprob": -0.1436,
+   "compression_ratio": 1.855,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 43,
+   "start": 176.68,
+   "end": 178.38,
+   "text": " untuk visualisasi",
+   "temperature": 0.0,
+   "avg_logprob": -0.1436,
+   "compression_ratio": 1.855,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 44,
+   "start": 178.38,
+   "end": 181.14,
+   "text": " perancangan dan pendokumentasian",
+   "temperature": 0.0,
+   "avg_logprob": -0.1436,
+   "compression_ratio": 1.855,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 45,
+   "start": 181.14,
+   "end": 191.66,
+   "text": " atau dikenal juga sebagai bahasa standar penulisan blueprint dari sebuah software yang berlandaskan object oriented programming",
+   "temperature": 0.0,
+   "avg_logprob": -0.0999,
+   "compression_ratio": 1.672,
+   "no_speech_prob": 0.0074
+  },
+  {
+   "id": 46,
+   "start": 191.66,
+   "end": 200.18,
+   "text": " UML itu dibagi menjadi beberapa jenis diagram",
+   "temperature": 0.0,
+   "avg_logprob": -0.0999,
+   "compression_ratio": 1.672,
+   "no_speech_prob": 0.0074
+  },
+  {
+   "id": 47,
+   "start": 200.18,
+   "end": 206.0,
+   "text": " ada struktur diagram atau diagram yang menunjukkan struktur dari sebuah sistem",
+   "temperature": 0.0,
+   "avg_logprob": -0.0999,
+   "compression_ratio": 1.672,
+   "no_speech_prob": 0.0074
+  },
+  {
+   "id": 48,
+   "start": 206.0,
+   "end": 211.16,
+   "text": " itu bagian-bagiannya pada tingkat abstraksi dan implementasi yang berbeda",
+   "temperature": 0.0,
+   "avg_logprob": -0.0999,
+   "compression_ratio": 1.672,
+   "no_speech_prob": 0.0074
+  },
+  {
+   "id": 49,
+   "start": 211.16,
+   "end": 214.12,
+   "text": " dan bagaimana mereka terkait satu sama lain",
+   "temperature": 0.0,
+   "avg_logprob": -0.096,
+   "compression_ratio": 1.8,
+   "no_speech_prob": 0.0001
+  },
+  {
+   "id": 50,
+   "start": 214.12,
+   "end": 217.08,
+   "text": " jadi ini menggambarkan struktur dari sistemnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.096,
+   "compression_ratio": 1.8,
+   "no_speech_prob": 0.0001
+  },
+  {
+   "id": 51,
+   "start": 217.08,
+   "end": 222.84,
+   "text": " setelah itu elemen-elemen yang ada dalam diagram tersebut",
+   "temperature": 0.0,
+   "avg_logprob": -0.096,
+   "compression_ratio": 1.8,
+   "no_speech_prob": 0.0001
+  },
+  {
+   "id": 52,
+   "start": 222.84,
+   "end": 226.62,
+   "text": " mewakili konsep-konsep yang berarti dari suatu sistem",
+   "temperature": 0.0,
+   "avg_logprob": -0.096,
+   "compression_ratio": 1.8,
+   "no_speech_prob": 0.0001
+  },
+  {
+   "id": 53,
+   "start": 226.62,
+   "end": 230.08,
+   "text": " dan dapat mencakup konsep-konsep abstrak dunia nyata",
+   "temperature": 0.0,
+   "avg_logprob": -0.096,
+   "compression_ratio": 1.8,
+   "no_speech_prob": 0.0001
+  },
+  {
+   "id": 54,
+   "start": 230.08,
+   "end": 232.68,
+   "text": " dan bagaimana implementasinya",
+   "temperature": 0.0,
+   "avg_logprob": -0.096,
+   "compression_ratio": 1.8,
+   "no_speech_prob": 0.0001
+  },
+  {
+   "id": 55,
+   "start": 232.68,
+   "end": 235.14,
+   "text": " itu adalah structure diagram",
+   "temperature": 0.0,
+   "avg_logprob": -0.096,
+   "compression_ratio": 1.8,
+   "no_speech_prob": 0.0001
+  },
+  {
+   "id": 56,
+   "start": 235.14,
+   "end": 238.9,
+   "text": " nah yang selanjutnya ada yang namanya behavior diagram",
+   "temperature": 0.0,
+   "avg_logprob": -0.096,
+   "compression_ratio": 1.8,
+   "no_speech_prob": 0.0001
+  },
+  {
+   "id": 57,
+   "start": 238.9,
+   "end": 244.0,
+   "text": " Diagram perilaku menunjukkan perilaku dinamis dari objek dalam suatu sistem",
+   "temperature": 0.0,
+   "avg_logprob": -0.1422,
+   "compression_ratio": 1.918,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 58,
+   "start": 244.0,
+   "end": 248.88,
+   "text": " yang dapat digambarkan sebagai serangkaian perubahan sistem dari waktu ke waktu.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1422,
+   "compression_ratio": 1.918,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 59,
+   "start": 249.56,
+   "end": 253.78,
+   "text": " Structure diagram itu contohnya adalah kelas diagram,",
+   "temperature": 0.0,
+   "avg_logprob": -0.1422,
+   "compression_ratio": 1.918,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 60,
+   "start": 254.32,
+   "end": 258.84,
+   "text": " objek diagram, package diagram, komponen diagram, deployment diagram.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1422,
+   "compression_ratio": 1.918,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 61,
+   "start": 259.38,
+   "end": 263.84,
+   "text": " Behavior diagram itu contohnya adalah use case diagram, activity diagram,",
+   "temperature": 0.0,
+   "avg_logprob": -0.1422,
+   "compression_ratio": 1.918,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 62,
+   "start": 264.14,
+   "end": 266.42,
+   "text": " state machine diagram, dan sequence diagram.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1422,
+   "compression_ratio": 1.918,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 63,
+   "start": 266.42,
+   "end": 273.48,
+   "text": " yang akan saya bahas dalam rangkaian video selanjutnya itu hanya yang saya berikan tanda merah ini ya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1129,
+   "compression_ratio": 1.905,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 64,
+   "start": 273.48,
+   "end": 277.76,
+   "text": " structure diagram saya akan hanya membahas kelas diagram",
+   "temperature": 0.0,
+   "avg_logprob": -0.1129,
+   "compression_ratio": 1.905,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 65,
+   "start": 277.76,
+   "end": 283.4,
+   "text": " behavior diagram ada tiga yang saya bahas ada use case, activity, dan sequence",
+   "temperature": 0.0,
+   "avg_logprob": -0.1129,
+   "compression_ratio": 1.905,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 66,
+   "start": 283.4,
+   "end": 287.64,
+   "text": " behavior ini lebih ke bagaimana nanti perilaku sistem",
+   "temperature": 0.0,
+   "avg_logprob": -0.1129,
+   "compression_ratio": 1.905,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 67,
+   "start": 287.64,
+   "end": 295.12,
+   "text": " structure diagram ini lebih ke bagaimana struktur dari sistem tersebut",
+   "temperature": 0.0,
+   "avg_logprob": -0.1129,
+   "compression_ratio": 1.905,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 68,
+   "start": 295.12,
+   "end": 297.6,
+   "text": " contohnya ini ada use case diagram",
+   "temperature": 0.0,
+   "avg_logprob": -0.1158,
+   "compression_ratio": 2.296,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 69,
+   "start": 297.6,
+   "end": 298.92,
+   "text": " ini masuk ke",
+   "temperature": 0.0,
+   "avg_logprob": -0.1158,
+   "compression_ratio": 2.296,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 70,
+   "start": 298.92,
+   "end": 301.18,
+   "text": " behavior diagram yang tadi",
+   "temperature": 0.0,
+   "avg_logprob": -0.1158,
+   "compression_ratio": 2.296,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 71,
+   "start": 301.18,
+   "end": 303.66,
+   "text": " contohnya ini adalah use case diagram",
+   "temperature": 0.0,
+   "avg_logprob": -0.1158,
+   "compression_ratio": 2.296,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 72,
+   "start": 303.66,
+   "end": 305.5,
+   "text": " merangkaian",
+   "temperature": 0.0,
+   "avg_logprob": -0.1158,
+   "compression_ratio": 2.296,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 73,
+   "start": 305.5,
+   "end": 307.6,
+   "text": " use case diagram ini",
+   "temperature": 0.0,
+   "avg_logprob": -0.1158,
+   "compression_ratio": 2.296,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 74,
+   "start": 307.6,
+   "end": 309.76,
+   "text": " menggambarkan serangkaian tindakan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1158,
+   "compression_ratio": 2.296,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 75,
+   "start": 309.76,
+   "end": 311.46,
+   "text": " yang ditunjukkan dengan use case",
+   "temperature": 0.0,
+   "avg_logprob": -0.1158,
+   "compression_ratio": 2.296,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 76,
+   "start": 311.46,
+   "end": 313.22,
+   "text": " yang bulat-bulat ini adalah use case",
+   "temperature": 0.0,
+   "avg_logprob": -0.1158,
+   "compression_ratio": 2.296,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 77,
+   "start": 313.22,
+   "end": 315.08,
+   "text": " kalau ada",
+   "temperature": 0.0,
+   "avg_logprob": -0.1158,
+   "compression_ratio": 2.296,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 78,
+   "start": 315.08,
+   "end": 317.08,
+   "text": " yang lain-lainnya ini namanya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1158,
+   "compression_ratio": 2.296,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 79,
+   "start": 317.08,
+   "end": 319.44,
+   "text": " use case diagram, jadi jangan salah sebut",
+   "temperature": 0.0,
+   "avg_logprob": -0.1158,
+   "compression_ratio": 2.296,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 80,
+   "start": 319.44,
+   "end": 322.08,
+   "text": " use case adalah satuan yang bulat-bulat",
+   "temperature": 0.0,
+   "avg_logprob": -0.1158,
+   "compression_ratio": 2.296,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 81,
+   "start": 322.08,
+   "end": 324.02,
+   "text": " kalau dilengkapi dengan teman-temannya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1158,
+   "compression_ratio": 2.296,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 82,
+   "start": 324.02,
+   "end": 326.38,
+   "text": " ini namanya adalah use case diagram",
+   "temperature": 0.0,
+   "avg_logprob": -0.1448,
+   "compression_ratio": 1.857,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 83,
+   "start": 326.38,
+   "end": 328.46,
+   "text": " ini menggambarkan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1448,
+   "compression_ratio": 1.857,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 84,
+   "start": 328.46,
+   "end": 329.98,
+   "text": " tindakan yang harus",
+   "temperature": 0.0,
+   "avg_logprob": -0.1448,
+   "compression_ratio": 1.857,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 85,
+   "start": 329.98,
+   "end": 332.18,
+   "text": " atau dapat dilakukan oleh",
+   "temperature": 0.0,
+   "avg_logprob": -0.1448,
+   "compression_ratio": 1.857,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 86,
+   "start": 332.18,
+   "end": 333.7,
+   "text": " sistem dan aktor",
+   "temperature": 0.0,
+   "avg_logprob": -0.1448,
+   "compression_ratio": 1.857,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 87,
+   "start": 333.7,
+   "end": 335.86,
+   "text": " aktornya ini adalah siapa yang bisa",
+   "temperature": 0.0,
+   "avg_logprob": -0.1448,
+   "compression_ratio": 1.857,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 88,
+   "start": 335.86,
+   "end": 337.64,
+   "text": " menggunakan sistem",
+   "temperature": 0.0,
+   "avg_logprob": -0.1448,
+   "compression_ratio": 1.857,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 89,
+   "start": 337.64,
+   "end": 339.72,
+   "text": " nah kalau secara singkat kita bisa baca",
+   "temperature": 0.0,
+   "avg_logprob": -0.1448,
+   "compression_ratio": 1.857,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 90,
+   "start": 339.72,
+   "end": 342.28,
+   "text": " diagramnya customer ini dapat",
+   "temperature": 0.0,
+   "avg_logprob": -0.1448,
+   "compression_ratio": 1.857,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 91,
+   "start": 342.28,
+   "end": 344.28,
+   "text": " mengecek balansnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1448,
+   "compression_ratio": 1.857,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 92,
+   "start": 344.28,
+   "end": 345.82,
+   "text": " bisa menaruh",
+   "temperature": 0.0,
+   "avg_logprob": -0.1448,
+   "compression_ratio": 1.857,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 93,
+   "start": 345.82,
+   "end": 347.96,
+   "text": " uang, bisa menarik",
+   "temperature": 0.0,
+   "avg_logprob": -0.1448,
+   "compression_ratio": 1.857,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 94,
+   "start": 347.96,
+   "end": 349.18,
+   "text": " uang dan bisa",
+   "temperature": 0.0,
+   "avg_logprob": -0.1448,
+   "compression_ratio": 1.857,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 95,
+   "start": 349.18,
+   "end": 351.9,
+   "text": " mentransfer uang atau dana",
+   "temperature": 0.0,
+   "avg_logprob": -0.1448,
+   "compression_ratio": 1.857,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 96,
+   "start": 351.9,
+   "end": 353.74,
+   "text": " seperti itu ya dan begitu juga",
+   "temperature": 0.0,
+   "avg_logprob": -0.1448,
+   "compression_ratio": 1.857,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 97,
+   "start": 353.74,
+   "end": 357.6,
+   "text": " dari sisi aktor-aktor yang lainnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1511,
+   "compression_ratio": 1.705,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 98,
+   "start": 357.6,
+   "end": 359.28,
+   "text": " selanjutnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1511,
+   "compression_ratio": 1.705,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 99,
+   "start": 359.28,
+   "end": 361.06,
+   "text": " activity diagram",
+   "temperature": 0.0,
+   "avg_logprob": -0.1511,
+   "compression_ratio": 1.705,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 100,
+   "start": 361.06,
+   "end": 362.66,
+   "text": " contohnya seperti ini",
+   "temperature": 0.0,
+   "avg_logprob": -0.1511,
+   "compression_ratio": 1.705,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 101,
+   "start": 362.66,
+   "end": 366.52,
+   "text": " ini menunjukkan urutan aksi dari sebuah proses",
+   "temperature": 0.0,
+   "avg_logprob": -0.1511,
+   "compression_ratio": 1.705,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 102,
+   "start": 366.52,
+   "end": 368.48,
+   "text": " ini mirip seperti flowchart",
+   "temperature": 0.0,
+   "avg_logprob": -0.1511,
+   "compression_ratio": 1.705,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 103,
+   "start": 368.48,
+   "end": 370.24,
+   "text": " ada startnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1511,
+   "compression_ratio": 1.705,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 104,
+   "start": 370.24,
+   "end": 373.66,
+   "text": " terus nanti di bawah ini akan ada endnya juga",
+   "temperature": 0.0,
+   "avg_logprob": -0.1511,
+   "compression_ratio": 1.705,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 105,
+   "start": 373.66,
+   "end": 378.52,
+   "text": " tapi di sini dibagi menjadi beberapa swimlane",
+   "temperature": 0.0,
+   "avg_logprob": -0.1511,
+   "compression_ratio": 1.705,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 106,
+   "start": 378.52,
+   "end": 379.82,
+   "text": " ini namanya swimlane",
+   "temperature": 0.0,
+   "avg_logprob": -0.1511,
+   "compression_ratio": 1.705,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 107,
+   "start": 379.82,
+   "end": 382.52,
+   "text": " kolom-kolomnya ini ada kolom komputer",
+   "temperature": 0.0,
+   "avg_logprob": -0.1511,
+   "compression_ratio": 1.705,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 108,
+   "start": 382.52,
+   "end": 384.2,
+   "text": " ada ticket vending machine",
+   "temperature": 0.0,
+   "avg_logprob": -0.1432,
+   "compression_ratio": 2.242,
+   "no_speech_prob": 0.001
+  },
+  {
+   "id": 109,
+   "start": 384.2,
+   "end": 385.76,
+   "text": " ada bank",
+   "temperature": 0.0,
+   "avg_logprob": -0.1432,
+   "compression_ratio": 2.242,
+   "no_speech_prob": 0.001
+  },
+  {
+   "id": 110,
+   "start": 385.76,
+   "end": 386.2,
+   "text": " nah ini",
+   "temperature": 0.0,
+   "avg_logprob": -0.1432,
+   "compression_ratio": 2.242,
+   "no_speech_prob": 0.001
+  },
+  {
+   "id": 111,
+   "start": 386.2,
+   "end": 389.08,
+   "text": " tiap aktivitas ini",
+   "temperature": 0.0,
+   "avg_logprob": -0.1432,
+   "compression_ratio": 2.242,
+   "no_speech_prob": 0.001
+  },
+  {
+   "id": 112,
+   "start": 389.08,
+   "end": 391.84,
+   "text": " kalau dia berada di swim lane commuter",
+   "temperature": 0.0,
+   "avg_logprob": -0.1432,
+   "compression_ratio": 2.242,
+   "no_speech_prob": 0.001
+  },
+  {
+   "id": 113,
+   "start": 391.84,
+   "end": 394.02,
+   "text": " berarti dia dilakukan oleh commuter",
+   "temperature": 0.0,
+   "avg_logprob": -0.1432,
+   "compression_ratio": 2.242,
+   "no_speech_prob": 0.001
+  },
+  {
+   "id": 114,
+   "start": 394.02,
+   "end": 396.08,
+   "text": " kalau dia berada di swim lane",
+   "temperature": 0.0,
+   "avg_logprob": -0.1432,
+   "compression_ratio": 2.242,
+   "no_speech_prob": 0.001
+  },
+  {
+   "id": 115,
+   "start": 396.08,
+   "end": 397.86,
+   "text": " ticket vending machine",
+   "temperature": 0.0,
+   "avg_logprob": -0.1432,
+   "compression_ratio": 2.242,
+   "no_speech_prob": 0.001
+  },
+  {
+   "id": 116,
+   "start": 397.86,
+   "end": 400.78,
+   "text": " berarti dia dilakukan oleh ticket vending machine",
+   "temperature": 0.0,
+   "avg_logprob": -0.1432,
+   "compression_ratio": 2.242,
+   "no_speech_prob": 0.001
+  },
+  {
+   "id": 117,
+   "start": 400.78,
+   "end": 401.9,
+   "text": " dan seterusnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1432,
+   "compression_ratio": 2.242,
+   "no_speech_prob": 0.001
+  },
+  {
+   "id": 118,
+   "start": 401.9,
+   "end": 403.92,
+   "text": " nah ini semua",
+   "temperature": 0.0,
+   "avg_logprob": -0.1432,
+   "compression_ratio": 2.242,
+   "no_speech_prob": 0.001
+  },
+  {
+   "id": 119,
+   "start": 403.92,
+   "end": 406.88,
+   "text": " dikerjakan secara berurutan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1432,
+   "compression_ratio": 2.242,
+   "no_speech_prob": 0.001
+  },
+  {
+   "id": 120,
+   "start": 406.88,
+   "end": 408.78,
+   "text": " karena ada start",
+   "temperature": 0.0,
+   "avg_logprob": -0.1432,
+   "compression_ratio": 2.242,
+   "no_speech_prob": 0.001
+  },
+  {
+   "id": 121,
+   "start": 408.78,
+   "end": 410.24,
+   "text": " dan nanti ada endnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1432,
+   "compression_ratio": 2.242,
+   "no_speech_prob": 0.001
+  },
+  {
+   "id": 122,
+   "start": 410.24,
+   "end": 411.92,
+   "text": " berarti ini ada urutannya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1432,
+   "compression_ratio": 2.242,
+   "no_speech_prob": 0.001
+  },
+  {
+   "id": 123,
+   "start": 411.92,
+   "end": 416.42,
+   "text": " selanjutnya ada",
+   "temperature": 0.0,
+   "avg_logprob": -0.1255,
+   "compression_ratio": 1.788,
+   "no_speech_prob": 0.0016
+  },
+  {
+   "id": 124,
+   "start": 416.42,
+   "end": 418.62,
+   "text": " sequence diagram, sequence diagram ini",
+   "temperature": 0.0,
+   "avg_logprob": -0.1255,
+   "compression_ratio": 1.788,
+   "no_speech_prob": 0.0016
+  },
+  {
+   "id": 125,
+   "start": 418.62,
+   "end": 420.12,
+   "text": " menggambarkan interaksi",
+   "temperature": 0.0,
+   "avg_logprob": -0.1255,
+   "compression_ratio": 1.788,
+   "no_speech_prob": 0.0016
+  },
+  {
+   "id": 126,
+   "start": 420.12,
+   "end": 422.78,
+   "text": " yang berfokus pada urutan pesan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1255,
+   "compression_ratio": 1.788,
+   "no_speech_prob": 0.0016
+  },
+  {
+   "id": 127,
+   "start": 422.78,
+   "end": 424.82,
+   "text": " yang dipertukarkan atau dikirimnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1255,
+   "compression_ratio": 1.788,
+   "no_speech_prob": 0.0016
+  },
+  {
+   "id": 128,
+   "start": 424.82,
+   "end": 426.84,
+   "text": " ada yang mengirim pesan, ada yang menerima",
+   "temperature": 0.0,
+   "avg_logprob": -0.1255,
+   "compression_ratio": 1.788,
+   "no_speech_prob": 0.0016
+  },
+  {
+   "id": 129,
+   "start": 426.84,
+   "end": 427.72,
+   "text": " pesan gitu ya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1255,
+   "compression_ratio": 1.788,
+   "no_speech_prob": 0.0016
+  },
+  {
+   "id": 130,
+   "start": 427.72,
+   "end": 430.9,
+   "text": " bersama dengan kemunculannya yang sesuai",
+   "temperature": 0.0,
+   "avg_logprob": -0.1255,
+   "compression_ratio": 1.788,
+   "no_speech_prob": 0.0016
+  },
+  {
+   "id": 131,
+   "start": 430.9,
+   "end": 432.16,
+   "text": " pada lifeline",
+   "temperature": 0.0,
+   "avg_logprob": -0.1255,
+   "compression_ratio": 1.788,
+   "no_speech_prob": 0.0016
+  },
+  {
+   "id": 132,
+   "start": 432.16,
+   "end": 434.74,
+   "text": " contohnya adalah seperti ini",
+   "temperature": 0.0,
+   "avg_logprob": -0.1255,
+   "compression_ratio": 1.788,
+   "no_speech_prob": 0.0016
+  },
+  {
+   "id": 133,
+   "start": 434.74,
+   "end": 436.28,
+   "text": " jadi kalau di dalam",
+   "temperature": 0.0,
+   "avg_logprob": -0.1255,
+   "compression_ratio": 1.788,
+   "no_speech_prob": 0.0016
+  },
+  {
+   "id": 134,
+   "start": 436.28,
+   "end": 438.76,
+   "text": " object oriented",
+   "temperature": 0.0,
+   "avg_logprob": -0.1255,
+   "compression_ratio": 1.788,
+   "no_speech_prob": 0.0016
+  },
+  {
+   "id": 135,
+   "start": 438.76,
+   "end": 440.1,
+   "text": " programming itu",
+   "temperature": 0.0,
+   "avg_logprob": -0.1255,
+   "compression_ratio": 1.788,
+   "no_speech_prob": 0.0016
+  },
+  {
+   "id": 136,
+   "start": 440.1,
+   "end": 442.28,
+   "text": " interaksi antar",
+   "temperature": 0.0,
+   "avg_logprob": -0.1255,
+   "compression_ratio": 1.788,
+   "no_speech_prob": 0.0016
+  },
+  {
+   "id": 137,
+   "start": 442.28,
+   "end": 444.2,
+   "text": " objek atau antar",
+   "temperature": 0.0,
+   "avg_logprob": -0.1495,
+   "compression_ratio": 1.908,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 138,
+   "start": 444.2,
+   "end": 446.14,
+   "text": " objek dari kelas itu ya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1495,
+   "compression_ratio": 1.908,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 139,
+   "start": 446.14,
+   "end": 448.28,
+   "text": " dilakukan dengan cara",
+   "temperature": 0.0,
+   "avg_logprob": -0.1495,
+   "compression_ratio": 1.908,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 140,
+   "start": 448.28,
+   "end": 449.44,
+   "text": " bertukar pesan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1495,
+   "compression_ratio": 1.908,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 141,
+   "start": 449.44,
+   "end": 451.44,
+   "text": " jadi ini adalah",
+   "temperature": 0.0,
+   "avg_logprob": -0.1495,
+   "compression_ratio": 1.908,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 142,
+   "start": 451.44,
+   "end": 454.78,
+   "text": " objek dari web customer",
+   "temperature": 0.0,
+   "avg_logprob": -0.1495,
+   "compression_ratio": 1.908,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 143,
+   "start": 454.78,
+   "end": 456.64,
+   "text": " yang ini adalah objek dari online",
+   "temperature": 0.0,
+   "avg_logprob": -0.1495,
+   "compression_ratio": 1.908,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 144,
+   "start": 456.64,
+   "end": 458.52,
+   "text": " bookshop, apa yang mereka",
+   "temperature": 0.0,
+   "avg_logprob": -0.1495,
+   "compression_ratio": 1.908,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 145,
+   "start": 458.52,
+   "end": 460.24,
+   "text": " lakukan di dalam sistem itu adalah",
+   "temperature": 0.0,
+   "avg_logprob": -0.1495,
+   "compression_ratio": 1.908,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 146,
+   "start": 460.24,
+   "end": 462.0,
+   "text": " saling bertukar pesan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1495,
+   "compression_ratio": 1.908,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 147,
+   "start": 462.0,
+   "end": 464.36,
+   "text": " search inventory ini adalah nama",
+   "temperature": 0.0,
+   "avg_logprob": -0.1495,
+   "compression_ratio": 1.908,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 148,
+   "start": 464.36,
+   "end": 466.16,
+   "text": " pesannya, terus apa yang",
+   "temperature": 0.0,
+   "avg_logprob": -0.1495,
+   "compression_ratio": 1.908,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 149,
+   "start": 466.16,
+   "end": 468.36,
+   "text": " dikembalikan oleh",
+   "temperature": 0.0,
+   "avg_logprob": -0.1495,
+   "compression_ratio": 1.908,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 150,
+   "start": 468.36,
+   "end": 470.04,
+   "text": " sistem ke user itu adalah",
+   "temperature": 0.0,
+   "avg_logprob": -0.1495,
+   "compression_ratio": 1.908,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 151,
+   "start": 470.04,
+   "end": 471.46,
+   "text": " search resultnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1495,
+   "compression_ratio": 1.908,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 152,
+   "start": 471.46,
+   "end": 484.42,
+   "text": " Ini ada option, option ini adalah pilihan ya, kalau memilih ini seperti apa, kalau memilih yang lain seperti apa, seperti itu ya dari sekuens diagram.",
+   "temperature": 0.0,
+   "avg_logprob": -0.157,
+   "compression_ratio": 1.717,
+   "no_speech_prob": 0.0001
+  },
+  {
+   "id": 153,
+   "start": 485.0,
+   "end": 496.54,
+   "text": " Selanjutnya kelas diagram, ini menunjukkan struktur sistem yang dirancang, subsistem atau komponen sebagai kelas dan antarmuka terkait dengan fitur, batasan, hubungannya.",
+   "temperature": 0.0,
+   "avg_logprob": -0.157,
+   "compression_ratio": 1.717,
+   "no_speech_prob": 0.0001
+  },
+  {
+   "id": 154,
+   "start": 496.54,
+   "end": 499.14,
+   "text": " hubungannya ini bisa asosiasi",
+   "temperature": 0.0,
+   "avg_logprob": -0.101,
+   "compression_ratio": 1.93,
+   "no_speech_prob": 0.0017
+  },
+  {
+   "id": 155,
+   "start": 499.14,
+   "end": 501.56,
+   "text": " generalisasi, dependensi, dan lain-lain",
+   "temperature": 0.0,
+   "avg_logprob": -0.101,
+   "compression_ratio": 1.93,
+   "no_speech_prob": 0.0017
+  },
+  {
+   "id": 156,
+   "start": 501.56,
+   "end": 503.36,
+   "text": " nah kalian ingat-ingat dulu ya",
+   "temperature": 0.0,
+   "avg_logprob": -0.101,
+   "compression_ratio": 1.93,
+   "no_speech_prob": 0.0017
+  },
+  {
+   "id": 157,
+   "start": 503.36,
+   "end": 504.9,
+   "text": " yang asosiasi itu gimana",
+   "temperature": 0.0,
+   "avg_logprob": -0.101,
+   "compression_ratio": 1.93,
+   "no_speech_prob": 0.0017
+  },
+  {
+   "id": 158,
+   "start": 504.9,
+   "end": 507.68,
+   "text": " generalisasi gimana, dependensi gimana",
+   "temperature": 0.0,
+   "avg_logprob": -0.101,
+   "compression_ratio": 1.93,
+   "no_speech_prob": 0.0017
+  },
+  {
+   "id": 159,
+   "start": 507.68,
+   "end": 509.38,
+   "text": " semua ada di teori",
+   "temperature": 0.0,
+   "avg_logprob": -0.101,
+   "compression_ratio": 1.93,
+   "no_speech_prob": 0.0017
+  },
+  {
+   "id": 160,
+   "start": 509.38,
+   "end": 511.36,
+   "text": " objek oriented programming",
+   "temperature": 0.0,
+   "avg_logprob": -0.101,
+   "compression_ratio": 1.93,
+   "no_speech_prob": 0.0017
+  },
+  {
+   "id": 161,
+   "start": 511.36,
+   "end": 513.44,
+   "text": " contohnya adalah seperti ini",
+   "temperature": 0.0,
+   "avg_logprob": -0.101,
+   "compression_ratio": 1.93,
+   "no_speech_prob": 0.0017
+  },
+  {
+   "id": 162,
+   "start": 513.44,
+   "end": 514.86,
+   "text": " kelas diagram",
+   "temperature": 0.0,
+   "avg_logprob": -0.101,
+   "compression_ratio": 1.93,
+   "no_speech_prob": 0.0017
+  },
+  {
+   "id": 163,
+   "start": 514.86,
+   "end": 517.12,
+   "text": " itu terdiri dari beberapa",
+   "temperature": 0.0,
+   "avg_logprob": -0.101,
+   "compression_ratio": 1.93,
+   "no_speech_prob": 0.0017
+  },
+  {
+   "id": 164,
+   "start": 517.12,
+   "end": 519.28,
+   "text": " kelas yang kalian gunakan di dalam",
+   "temperature": 0.0,
+   "avg_logprob": -0.101,
+   "compression_ratio": 1.93,
+   "no_speech_prob": 0.0017
+  },
+  {
+   "id": 165,
+   "start": 519.28,
+   "end": 521.28,
+   "text": " objek oriented programming",
+   "temperature": 0.0,
+   "avg_logprob": -0.101,
+   "compression_ratio": 1.93,
+   "no_speech_prob": 0.0017
+  },
+  {
+   "id": 166,
+   "start": 521.28,
+   "end": 523.1,
+   "text": " dan disini isi dari",
+   "temperature": 0.0,
+   "avg_logprob": -0.101,
+   "compression_ratio": 1.93,
+   "no_speech_prob": 0.0017
+  },
+  {
+   "id": 167,
+   "start": 523.1,
+   "end": 525.38,
+   "text": " kelasnya akan dijelaskan",
+   "temperature": 0.0,
+   "avg_logprob": -0.101,
+   "compression_ratio": 1.93,
+   "no_speech_prob": 0.0017
+  },
+  {
+   "id": 168,
+   "start": 525.38,
+   "end": 527.94,
+   "text": " di dalamnya ini, contohnya seperti itu",
+   "temperature": 0.0,
+   "avg_logprob": -0.1285,
+   "compression_ratio": 1.833,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 169,
+   "start": 527.94,
+   "end": 529.72,
+   "text": " nah nanti akan ada",
+   "temperature": 0.0,
+   "avg_logprob": -0.1285,
+   "compression_ratio": 1.833,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 170,
+   "start": 529.72,
+   "end": 531.5,
+   "text": " video-video detail dari",
+   "temperature": 0.0,
+   "avg_logprob": -0.1285,
+   "compression_ratio": 1.833,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 171,
+   "start": 531.5,
+   "end": 533.54,
+   "text": " tiap diagram yang akan saya jelaskan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1285,
+   "compression_ratio": 1.833,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 172,
+   "start": 533.54,
+   "end": 535.66,
+   "text": " ada 4 ya, ada use case",
+   "temperature": 0.0,
+   "avg_logprob": -0.1285,
+   "compression_ratio": 1.833,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 173,
+   "start": 535.66,
+   "end": 537.56,
+   "text": " diagram, ada activity, dan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1285,
+   "compression_ratio": 1.833,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 174,
+   "start": 537.56,
+   "end": 539.6,
+   "text": " ada sequence diagram, dan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1285,
+   "compression_ratio": 1.833,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 175,
+   "start": 539.6,
+   "end": 540.86,
+   "text": " ada class diagram disini",
+   "temperature": 0.0,
+   "avg_logprob": -0.1285,
+   "compression_ratio": 1.833,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 176,
+   "start": 540.86,
+   "end": 543.62,
+   "text": " di video-video saya yang selanjutnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1285,
+   "compression_ratio": 1.833,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 177,
+   "start": 543.62,
+   "end": 547.92,
+   "text": " oke, terima kasih",
+   "temperature": 0.0,
+   "avg_logprob": -0.1285,
+   "compression_ratio": 1.833,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 178,
+   "start": 547.92,
+   "end": 549.88,
+   "text": " untuk kalian yang sudah menonton video",
+   "temperature": 0.0,
+   "avg_logprob": -0.1285,
+   "compression_ratio": 1.833,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 179,
+   "start": 549.88,
+   "end": 552.24,
+   "text": " ini sampai terakhir, di video selanjutnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1285,
+   "compression_ratio": 1.833,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 180,
+   "start": 552.24,
+   "end": 554.16,
+   "text": " saya akan membahas tentang",
+   "temperature": 0.0,
+   "avg_logprob": -0.1285,
+   "compression_ratio": 1.833,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 181,
+   "start": 554.16,
+   "end": 556.06,
+   "text": " review object oriented",
+   "temperature": 0.0,
+   "avg_logprob": -0.1285,
+   "compression_ratio": 1.833,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 182,
+   "start": 556.06,
+   "end": 558.16,
+   "text": " programming sebelum kita",
+   "temperature": 0.0,
+   "avg_logprob": -0.1134,
+   "compression_ratio": 1.559,
+   "no_speech_prob": 0.0047
+  },
+  {
+   "id": 183,
+   "start": 558.16,
+   "end": 560.06,
+   "text": " lebih mendetail ke tiap diagram",
+   "temperature": 0.0,
+   "avg_logprob": -0.1134,
+   "compression_ratio": 1.559,
+   "no_speech_prob": 0.0047
+  },
+  {
+   "id": 184,
+   "start": 560.06,
+   "end": 561.34,
+   "text": " yang saya jelaskan tadi",
+   "temperature": 0.0,
+   "avg_logprob": -0.1134,
+   "compression_ratio": 1.559,
+   "no_speech_prob": 0.0047
+  },
+  {
+   "id": 185,
+   "start": 561.34,
+   "end": 563.7,
+   "text": " saya rasa kalian perlu mengingat",
+   "temperature": 0.0,
+   "avg_logprob": -0.1134,
+   "compression_ratio": 1.559,
+   "no_speech_prob": 0.0047
+  },
+  {
+   "id": 186,
+   "start": 563.7,
+   "end": 565.94,
+   "text": " beberapa teori tentang objek oriented",
+   "temperature": 0.0,
+   "avg_logprob": -0.1134,
+   "compression_ratio": 1.559,
+   "no_speech_prob": 0.0047
+  },
+  {
+   "id": 187,
+   "start": 565.94,
+   "end": 568.02,
+   "text": " programming oke sampai ketemu",
+   "temperature": 0.0,
+   "avg_logprob": -0.1134,
+   "compression_ratio": 1.559,
+   "no_speech_prob": 0.0047
+  },
+  {
+   "id": 188,
+   "start": 568.02,
+   "end": 569.72,
+   "text": " di video saya yang selanjutnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1134,
+   "compression_ratio": 1.559,
+   "no_speech_prob": 0.0047
+  }
+ ]
+}

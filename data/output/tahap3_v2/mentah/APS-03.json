@@ -1,0 +1,1559 @@
+{
+ "file_id": "APS-03",
+ "konfigurasi": "T3",
+ "model": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\output\\tahap3_v2\\model\\ct2_t3",
+ "compute_type": "float16",
+ "parameter": {
+  "language": "id",
+  "task": "transcribe",
+  "beam_size": 5,
+  "temperature": [
+   0.0,
+   0.2,
+   0.4,
+   0.6,
+   0.8,
+   1.0
+  ],
+  "vad_filter": true,
+  "condition_on_previous_text": false,
+  "word_timestamps": false
+ },
+ "info": {
+  "duration": 642.4033125,
+  "duration_after_vad": 614.176,
+  "language": "id"
+ },
+ "segmen": [
+  {
+   "id": 1,
+   "start": 0.43,
+   "end": 2.69,
+   "text": " Halo semuanya, saya Fida Mastrika.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1288,
+   "compression_ratio": 2.0,
+   "no_speech_prob": 0.0056
+  },
+  {
+   "id": 2,
+   "start": 2.91,
+   "end": 6.33,
+   "text": " Dalam video tentang analisis dan desain sistem kali ini,",
+   "temperature": 0.0,
+   "avg_logprob": -0.1288,
+   "compression_ratio": 2.0,
+   "no_speech_prob": 0.0056
+  },
+  {
+   "id": 3,
+   "start": 6.51,
+   "end": 9.71,
+   "text": " saya akan menjelaskan apa perbedaan dari",
+   "temperature": 0.0,
+   "avg_logprob": -0.1288,
+   "compression_ratio": 2.0,
+   "no_speech_prob": 0.0056
+  },
+  {
+   "id": 4,
+   "start": 9.71,
+   "end": 14.21,
+   "text": " object-oriented analysis dan juga structured analysis.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1288,
+   "compression_ratio": 2.0,
+   "no_speech_prob": 0.0056
+  },
+  {
+   "id": 5,
+   "start": 14.57,
+   "end": 17.35,
+   "text": " Di dalam video sebelumnya, saya sudah menjelaskan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1288,
+   "compression_ratio": 2.0,
+   "no_speech_prob": 0.0056
+  },
+  {
+   "id": 6,
+   "start": 17.35,
+   "end": 21.33,
+   "text": " tentang pengertian dari analisis dan desain sistem.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1288,
+   "compression_ratio": 2.0,
+   "no_speech_prob": 0.0056
+  },
+  {
+   "id": 7,
+   "start": 21.87,
+   "end": 24.03,
+   "text": " Kalau yang belum menonton video sebelumnya,",
+   "temperature": 0.0,
+   "avg_logprob": -0.1288,
+   "compression_ratio": 2.0,
+   "no_speech_prob": 0.0056
+  },
+  {
+   "id": 8,
+   "start": 24.25,
+   "end": 27.67,
+   "text": " silakan ditonton dulu video sebelumnya sebelum menonton video ini.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1288,
+   "compression_ratio": 2.0,
+   "no_speech_prob": 0.0056
+  },
+  {
+   "id": 9,
+   "start": 27.67,
+   "end": 31.73,
+   "text": " Kalau yang sudah, ayo kita langsung lanjut ke materi kali ini.",
+   "temperature": 0.0,
+   "avg_logprob": -0.096,
+   "compression_ratio": 1.811,
+   "no_speech_prob": 0.0011
+  },
+  {
+   "id": 10,
+   "start": 48.57,
+   "end": 56.93,
+   "text": " Oke, dalam video sebelumnya saya sudah menjelaskan tentang sistem analisis itu terdiri dari dua, ya bisa kita bagi jadi dua.",
+   "temperature": 0.0,
+   "avg_logprob": -0.096,
+   "compression_ratio": 1.811,
+   "no_speech_prob": 0.0011
+  },
+  {
+   "id": 11,
+   "start": 57.57,
+   "end": 62.83,
+   "text": " Ada yang namanya structured analysis, ada yang namanya object-oriented atau OO-analysis.",
+   "temperature": 0.0,
+   "avg_logprob": -0.096,
+   "compression_ratio": 1.811,
+   "no_speech_prob": 0.0011
+  },
+  {
+   "id": 12,
+   "start": 63.69,
+   "end": 72.85,
+   "text": " Dalam video ini saya akan menjelaskan secara singkat apa sih perbedaan dari structured analysis dan object-oriented analysis.",
+   "temperature": 0.0,
+   "avg_logprob": -0.096,
+   "compression_ratio": 1.811,
+   "no_speech_prob": 0.0011
+  },
+  {
+   "id": 13,
+   "start": 73.99,
+   "end": 87.79,
+   "text": " Secara deskripsi, ini adalah perbedaannya atau perbandingannya ya, structured analysis ini merepresentasikan sistem berdasarkan data dan proses yang dikenakan pada data tersebut.",
+   "temperature": 0.0,
+   "avg_logprob": -0.112,
+   "compression_ratio": 1.688,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 14,
+   "start": 87.79,
+   "end": 98.53,
+   "text": " Nah, ini biasanya digunakan untuk mendesain dan menganalisis dan mendesain sistem yang nantinya dibangun dengan cara structured programming.",
+   "temperature": 0.0,
+   "avg_logprob": -0.112,
+   "compression_ratio": 1.688,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 15,
+   "start": 98.53,
+   "end": 106.05,
+   "text": " modeling tools yang digunakan untuk structured analysis adalah data flow diagram atau DFD",
+   "temperature": 0.0,
+   "avg_logprob": -0.0991,
+   "compression_ratio": 1.829,
+   "no_speech_prob": 0.001
+  },
+  {
+   "id": 16,
+   "start": 106.05,
+   "end": 113.77,
+   "text": " data flow diagram ini dan bagaimana cara pembuatannya akan saya jelaskan di video-video saya selanjutnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.0991,
+   "compression_ratio": 1.829,
+   "no_speech_prob": 0.001
+  },
+  {
+   "id": 17,
+   "start": 113.77,
+   "end": 122.63,
+   "text": " untuk yang object oriented analysis itu sistem dilihat sebagai kumpulan objek yang terdiri dari data dan proses",
+   "temperature": 0.0,
+   "avg_logprob": -0.0991,
+   "compression_ratio": 1.829,
+   "no_speech_prob": 0.001
+  },
+  {
+   "id": 18,
+   "start": 122.63,
+   "end": 128.17,
+   "text": " nah kalau di dalam structured analysis data dan proses ini dianggap sesuatu yang berbeda",
+   "temperature": 0.0,
+   "avg_logprob": -0.0991,
+   "compression_ratio": 1.829,
+   "no_speech_prob": 0.001
+  },
+  {
+   "id": 19,
+   "start": 128.17,
+   "end": 135.99,
+   "text": " Kalau di dalam objek oriented analysis, mungkin untuk kalian yang sudah belajar tentang objek oriented programming,",
+   "temperature": 0.0,
+   "avg_logprob": -0.0981,
+   "compression_ratio": 1.974,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 20,
+   "start": 136.47,
+   "end": 140.67,
+   "text": " kalian ingat-ingat dulu apa yang dimaksud dengan sebuah objek.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0981,
+   "compression_ratio": 1.974,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 21,
+   "start": 141.13,
+   "end": 147.87,
+   "text": " Nah, objek itu terdiri dari data dan proses, jadi satu di dalam satu kesatuan yang namanya objek.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0981,
+   "compression_ratio": 1.974,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 22,
+   "start": 148.65,
+   "end": 157.43,
+   "text": " Nah, jadi sistem yang dalam objek oriented analysis itu data dan proses dilihat sebagai satu kesatuan.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0981,
+   "compression_ratio": 1.974,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 23,
+   "start": 157.43,
+   "end": 164.31,
+   "text": " Dan kita mendesain dan menganalisisnya dengan Unified Modeling Language atau UML.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1462,
+   "compression_ratio": 1.479,
+   "no_speech_prob": 0.0001
+  },
+  {
+   "id": 24,
+   "start": 164.53,
+   "end": 173.35,
+   "text": " Nanti saya akan punya juga beberapa video untuk menjelaskan apa itu UML dan bagaimana cara membuat UML.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1462,
+   "compression_ratio": 1.479,
+   "no_speech_prob": 0.0001
+  },
+  {
+   "id": 25,
+   "start": 174.91,
+   "end": 176.19,
+   "text": " Oke, selanjutnya.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1462,
+   "compression_ratio": 1.479,
+   "no_speech_prob": 0.0001
+  },
+  {
+   "id": 26,
+   "start": 177.55,
+   "end": 185.13,
+   "text": " Nah, contohnya structured analysis ini bisa dibangun dengan metode waterfall.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1462,
+   "compression_ratio": 1.479,
+   "no_speech_prob": 0.0001
+  },
+  {
+   "id": 27,
+   "start": 185.13,
+   "end": 194.25,
+   "text": " Nah dalam SDLC atau System Life Cycle Development itu ada beberapa metode yang bisa kalian pilih",
+   "temperature": 0.0,
+   "avg_logprob": -0.0935,
+   "compression_ratio": 2.005,
+   "no_speech_prob": 0.0038
+  },
+  {
+   "id": 28,
+   "start": 194.25,
+   "end": 201.03,
+   "text": " Nah ini juga saya ada satu video yang menjelaskan beberapa metode yang bisa kalian pilih selain waterfall",
+   "temperature": 0.0,
+   "avg_logprob": -0.0935,
+   "compression_ratio": 2.005,
+   "no_speech_prob": 0.0038
+  },
+  {
+   "id": 29,
+   "start": 201.03,
+   "end": 206.93,
+   "text": " Nah disini saya akan menjelaskan sedikit saja ya tentang metode waterfall ini",
+   "temperature": 0.0,
+   "avg_logprob": -0.0935,
+   "compression_ratio": 2.005,
+   "no_speech_prob": 0.0038
+  },
+  {
+   "id": 30,
+   "start": 206.93,
+   "end": 214.73,
+   "text": " Kalian ingat-ingat dulu di video saya sebelumnya menjelaskan tentang SDLC atau System Life Cycle Development",
+   "temperature": 0.0,
+   "avg_logprob": -0.0935,
+   "compression_ratio": 2.005,
+   "no_speech_prob": 0.0038
+  },
+  {
+   "id": 31,
+   "start": 214.73,
+   "end": 217.15,
+   "text": " itu ada 5 tahapan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1598,
+   "compression_ratio": 1.511,
+   "no_speech_prob": 0.0056
+  },
+  {
+   "id": 32,
+   "start": 217.15,
+   "end": 219.07,
+   "text": " pokok yang bisa kalian",
+   "temperature": 0.0,
+   "avg_logprob": -0.1598,
+   "compression_ratio": 1.511,
+   "no_speech_prob": 0.0056
+  },
+  {
+   "id": 33,
+   "start": 219.07,
+   "end": 220.87,
+   "text": " jadikan sebuah siklus untuk",
+   "temperature": 0.0,
+   "avg_logprob": -0.1598,
+   "compression_ratio": 1.511,
+   "no_speech_prob": 0.0056
+  },
+  {
+   "id": 34,
+   "start": 220.87,
+   "end": 222.39,
+   "text": " mendesain sebuah sistem",
+   "temperature": 0.0,
+   "avg_logprob": -0.1598,
+   "compression_ratio": 1.511,
+   "no_speech_prob": 0.0056
+  },
+  {
+   "id": 35,
+   "start": 222.39,
+   "end": 224.81,
+   "text": " itu diawali dengan planning",
+   "temperature": 0.0,
+   "avg_logprob": -0.1598,
+   "compression_ratio": 1.511,
+   "no_speech_prob": 0.0056
+  },
+  {
+   "id": 36,
+   "start": 224.81,
+   "end": 226.57,
+   "text": " terus analisis",
+   "temperature": 0.0,
+   "avg_logprob": -0.1598,
+   "compression_ratio": 1.511,
+   "no_speech_prob": 0.0056
+  },
+  {
+   "id": 37,
+   "start": 226.57,
+   "end": 228.75,
+   "text": " design, implementation",
+   "temperature": 0.0,
+   "avg_logprob": -0.1598,
+   "compression_ratio": 1.511,
+   "no_speech_prob": 0.0056
+  },
+  {
+   "id": 38,
+   "start": 228.75,
+   "end": 231.13,
+   "text": " dan support dan security",
+   "temperature": 0.0,
+   "avg_logprob": -0.1598,
+   "compression_ratio": 1.511,
+   "no_speech_prob": 0.0056
+  },
+  {
+   "id": 39,
+   "start": 231.13,
+   "end": 232.39,
+   "text": " dari",
+   "temperature": 0.0,
+   "avg_logprob": -0.1598,
+   "compression_ratio": 1.511,
+   "no_speech_prob": 0.0056
+  },
+  {
+   "id": 40,
+   "start": 232.39,
+   "end": 235.07,
+   "text": " tahapan pokok",
+   "temperature": 0.0,
+   "avg_logprob": -0.1598,
+   "compression_ratio": 1.511,
+   "no_speech_prob": 0.0056
+  },
+  {
+   "id": 41,
+   "start": 235.07,
+   "end": 236.21,
+   "text": " SDLC tersebut",
+   "temperature": 0.0,
+   "avg_logprob": -0.1598,
+   "compression_ratio": 1.511,
+   "no_speech_prob": 0.0056
+  },
+  {
+   "id": 42,
+   "start": 236.21,
+   "end": 238.87,
+   "text": " dalam waterfall ini",
+   "temperature": 0.0,
+   "avg_logprob": -0.1598,
+   "compression_ratio": 1.511,
+   "no_speech_prob": 0.0056
+  },
+  {
+   "id": 43,
+   "start": 238.87,
+   "end": 241.41,
+   "text": " penampakannya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1598,
+   "compression_ratio": 1.511,
+   "no_speech_prob": 0.0056
+  },
+  {
+   "id": 44,
+   "start": 241.41,
+   "end": 243.17,
+   "text": " atau alurnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1598,
+   "compression_ratio": 1.511,
+   "no_speech_prob": 0.0056
+  },
+  {
+   "id": 45,
+   "start": 243.17,
+   "end": 244.73,
+   "text": " ini seperti air terjun",
+   "temperature": 0.0,
+   "avg_logprob": -0.1061,
+   "compression_ratio": 1.692,
+   "no_speech_prob": 0.0117
+  },
+  {
+   "id": 46,
+   "start": 244.73,
+   "end": 247.89,
+   "text": " jadi dari fase 1 itu turun ke fase 2",
+   "temperature": 0.0,
+   "avg_logprob": -0.1061,
+   "compression_ratio": 1.692,
+   "no_speech_prob": 0.0117
+  },
+  {
+   "id": 47,
+   "start": 247.89,
+   "end": 250.45,
+   "text": " fase 3, fase 4, dan fase 5",
+   "temperature": 0.0,
+   "avg_logprob": -0.1061,
+   "compression_ratio": 1.692,
+   "no_speech_prob": 0.0117
+  },
+  {
+   "id": 48,
+   "start": 250.45,
+   "end": 254.25,
+   "text": " ini bisa kembali lagi ke atas ya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1061,
+   "compression_ratio": 1.692,
+   "no_speech_prob": 0.0117
+  },
+  {
+   "id": 49,
+   "start": 254.25,
+   "end": 257.41,
+   "text": " tapi saya rasa ini harus melalui fase 5 dulu",
+   "temperature": 0.0,
+   "avg_logprob": -0.1061,
+   "compression_ratio": 1.692,
+   "no_speech_prob": 0.0117
+  },
+  {
+   "id": 50,
+   "start": 257.41,
+   "end": 259.99,
+   "text": " baru bisa kembali ke atas",
+   "temperature": 0.0,
+   "avg_logprob": -0.1061,
+   "compression_ratio": 1.692,
+   "no_speech_prob": 0.0117
+  },
+  {
+   "id": 51,
+   "start": 259.99,
+   "end": 261.57,
+   "text": " kenapa namanya waterfall?",
+   "temperature": 0.0,
+   "avg_logprob": -0.1061,
+   "compression_ratio": 1.692,
+   "no_speech_prob": 0.0117
+  },
+  {
+   "id": 52,
+   "start": 261.71,
+   "end": 263.15,
+   "text": " karena seperti air terjun",
+   "temperature": 0.0,
+   "avg_logprob": -0.1061,
+   "compression_ratio": 1.692,
+   "no_speech_prob": 0.0117
+  },
+  {
+   "id": 53,
+   "start": 263.15,
+   "end": 267.57,
+   "text": " fase-fasenya itu melambangkan fase-fase",
+   "temperature": 0.0,
+   "avg_logprob": -0.1061,
+   "compression_ratio": 1.692,
+   "no_speech_prob": 0.0117
+  },
+  {
+   "id": 54,
+   "start": 267.57,
+   "end": 270.49,
+   "text": " yang ada di tahapan SDLC",
+   "temperature": 0.0,
+   "avg_logprob": -0.1061,
+   "compression_ratio": 1.692,
+   "no_speech_prob": 0.0117
+  },
+  {
+   "id": 55,
+   "start": 270.49,
+   "end": 272.43,
+   "text": " kalau misalnya lebih dari 5",
+   "temperature": 0.0,
+   "avg_logprob": -0.1061,
+   "compression_ratio": 1.692,
+   "no_speech_prob": 0.0117
+  },
+  {
+   "id": 56,
+   "start": 272.43,
+   "end": 274.53,
+   "text": " ini juga boleh ya ada variasinya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1576,
+   "compression_ratio": 1.681,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 57,
+   "start": 274.53,
+   "end": 276.23,
+   "text": " atau ada tambahannya tapi yang pokok",
+   "temperature": 0.0,
+   "avg_logprob": -0.1576,
+   "compression_ratio": 1.681,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 58,
+   "start": 276.23,
+   "end": 278.57,
+   "text": " saya rasa disini 5 ini",
+   "temperature": 0.0,
+   "avg_logprob": -0.1576,
+   "compression_ratio": 1.681,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 59,
+   "start": 278.57,
+   "end": 280.37,
+   "text": " sudah melambangkan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1576,
+   "compression_ratio": 1.681,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 60,
+   "start": 280.37,
+   "end": 281.23,
+   "text": " semuanya ya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1576,
+   "compression_ratio": 1.681,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 61,
+   "start": 281.23,
+   "end": 284.33,
+   "text": " dari beberapa",
+   "temperature": 0.0,
+   "avg_logprob": -0.1576,
+   "compression_ratio": 1.681,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 62,
+   "start": 284.33,
+   "end": 285.29,
+   "text": " tahapan ini",
+   "temperature": 0.0,
+   "avg_logprob": -0.1576,
+   "compression_ratio": 1.681,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 63,
+   "start": 285.29,
+   "end": 288.23,
+   "text": " dalam seri video ini kita akan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1576,
+   "compression_ratio": 1.681,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 64,
+   "start": 288.23,
+   "end": 290.03,
+   "text": " fokus ke analisis",
+   "temperature": 0.0,
+   "avg_logprob": -0.1576,
+   "compression_ratio": 1.681,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 65,
+   "start": 290.03,
+   "end": 292.15,
+   "text": " dan desain dari",
+   "temperature": 0.0,
+   "avg_logprob": -0.1576,
+   "compression_ratio": 1.681,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 66,
+   "start": 292.15,
+   "end": 294.45,
+   "text": " sistem. Nah untuk yang structured",
+   "temperature": 0.0,
+   "avg_logprob": -0.1576,
+   "compression_ratio": 1.681,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 67,
+   "start": 294.45,
+   "end": 296.41,
+   "text": " analisis contohnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1576,
+   "compression_ratio": 1.681,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 68,
+   "start": 296.41,
+   "end": 298.21,
+   "text": " adalah seperti ini jadi kita planning",
+   "temperature": 0.0,
+   "avg_logprob": -0.1576,
+   "compression_ratio": 1.681,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 69,
+   "start": 298.21,
+   "end": 300.79,
+   "text": " dulu setelah planning selesai",
+   "temperature": 0.0,
+   "avg_logprob": -0.1576,
+   "compression_ratio": 1.681,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 70,
+   "start": 300.79,
+   "end": 302.31,
+   "text": " baru kita ke",
+   "temperature": 0.0,
+   "avg_logprob": -0.1576,
+   "compression_ratio": 1.681,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 71,
+   "start": 302.31,
+   "end": 318.95,
+   "text": " analisis setelah analisis selesai sudah terdokumentasi dengan baik baru kita ke fase selanjutnya desain setelah desain selesai baru ke implementasi dan setelah implementasi selesai baru kita ke sistem support and security",
+   "temperature": 0.0,
+   "avg_logprob": -0.0977,
+   "compression_ratio": 1.826,
+   "no_speech_prob": 0.0159
+  },
+  {
+   "id": 72,
+   "start": 318.95,
+   "end": 331.95,
+   "text": " Jadi ciri khas dari waterfall ini, dia menunggu satu fase atau satu tahapan selesai dulu, selesai dengan baik, dan nantinya tidak akan ada perbaikan yang major atau yang berarti lagi ya.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1294,
+   "compression_ratio": 1.76,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 73,
+   "start": 332.29,
+   "end": 335.81,
+   "text": " Baru dia lanjut ke tahap yang selanjutnya.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1294,
+   "compression_ratio": 1.76,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 74,
+   "start": 336.67,
+   "end": 339.13,
+   "text": " Nah itu gambaran dari structured analysis.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1294,
+   "compression_ratio": 1.76,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 75,
+   "start": 339.99,
+   "end": 342.95,
+   "text": " Nah sekarang ini adalah gambaran dari object oriented analysis.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1294,
+   "compression_ratio": 1.76,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 76,
+   "start": 343.75,
+   "end": 345.97,
+   "text": " Nah di sini gambarannya sudah agak berbeda ya.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1294,
+   "compression_ratio": 1.76,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 77,
+   "start": 345.97,
+   "end": 348.77,
+   "text": " Tapi kita lihat tahapan-tahapannya mungkin mirip.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1294,
+   "compression_ratio": 1.76,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 78,
+   "start": 348.77,
+   "end": 356.31,
+   "text": " Coba kita lihat ada planning, ada analisis, ada desain, setelah itu dia menghasilkan prototype dan testing.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1102,
+   "compression_ratio": 1.489,
+   "no_speech_prob": 0.0024
+  },
+  {
+   "id": 79,
+   "start": 356.83,
+   "end": 371.59,
+   "text": " Di sini bedanya adalah dalam object oriented analysis ini dia mempunyai tahapan yang hampir mirip dengan SDLC atau yang waterfall tadi yang saya jelaskan.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1102,
+   "compression_ratio": 1.489,
+   "no_speech_prob": 0.0024
+  },
+  {
+   "id": 80,
+   "start": 371.59,
+   "end": 385.49,
+   "text": " Tapi tidak ada kepastian yang baku dari jumlah fasenya itu harus ada berapa dan nama dari fasenya itu apa saja gitu ya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1242,
+   "compression_ratio": 1.703,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 81,
+   "start": 385.49,
+   "end": 393.35,
+   "text": " Dan bentuknya kira-kira seperti ini untuk object oriented analysis tidak kaku seperti waterfall tadi ya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1242,
+   "compression_ratio": 1.703,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 82,
+   "start": 393.35,
+   "end": 400.13,
+   "text": " Tapi kita bisa lihat disini ada yang berulang seperti siklus yang pertama kita planning dulu",
+   "temperature": 0.0,
+   "avg_logprob": -0.1242,
+   "compression_ratio": 1.703,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 83,
+   "start": 400.13,
+   "end": 402.31,
+   "text": " setelah itu analisis",
+   "temperature": 0.0,
+   "avg_logprob": -0.1455,
+   "compression_ratio": 1.974,
+   "no_speech_prob": 0.0011
+  },
+  {
+   "id": 84,
+   "start": 402.31,
+   "end": 403.87,
+   "text": " terus design",
+   "temperature": 0.0,
+   "avg_logprob": -0.1455,
+   "compression_ratio": 1.974,
+   "no_speech_prob": 0.0011
+  },
+  {
+   "id": 85,
+   "start": 403.87,
+   "end": 406.17,
+   "text": " dan satu",
+   "temperature": 0.0,
+   "avg_logprob": -0.1455,
+   "compression_ratio": 1.974,
+   "no_speech_prob": 0.0011
+  },
+  {
+   "id": 86,
+   "start": 406.17,
+   "end": 408.09,
+   "text": " kali iterasi ini dia akan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1455,
+   "compression_ratio": 1.974,
+   "no_speech_prob": 0.0011
+  },
+  {
+   "id": 87,
+   "start": 408.09,
+   "end": 409.83,
+   "text": " menghasilkan prototype",
+   "temperature": 0.0,
+   "avg_logprob": -0.1455,
+   "compression_ratio": 1.974,
+   "no_speech_prob": 0.0011
+  },
+  {
+   "id": 88,
+   "start": 409.83,
+   "end": 412.03,
+   "text": " prototype itu sistem yang belum lengkap",
+   "temperature": 0.0,
+   "avg_logprob": -0.1455,
+   "compression_ratio": 1.974,
+   "no_speech_prob": 0.0011
+  },
+  {
+   "id": 89,
+   "start": 412.03,
+   "end": 412.65,
+   "text": " dulu ya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1455,
+   "compression_ratio": 1.974,
+   "no_speech_prob": 0.0011
+  },
+  {
+   "id": 90,
+   "start": 412.65,
+   "end": 415.81,
+   "text": " sistem yang belum lengkap atau",
+   "temperature": 0.0,
+   "avg_logprob": -0.1455,
+   "compression_ratio": 1.974,
+   "no_speech_prob": 0.0011
+  },
+  {
+   "id": 91,
+   "start": 415.81,
+   "end": 417.97,
+   "text": " prototype ini kita testing",
+   "temperature": 0.0,
+   "avg_logprob": -0.1455,
+   "compression_ratio": 1.974,
+   "no_speech_prob": 0.0011
+  },
+  {
+   "id": 92,
+   "start": 417.97,
+   "end": 420.13,
+   "text": " dulu bersama dengan user",
+   "temperature": 0.0,
+   "avg_logprob": -0.1455,
+   "compression_ratio": 1.974,
+   "no_speech_prob": 0.0011
+  },
+  {
+   "id": 93,
+   "start": 420.13,
+   "end": 422.03,
+   "text": " nah kalau sudah di testing dengan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1455,
+   "compression_ratio": 1.974,
+   "no_speech_prob": 0.0011
+  },
+  {
+   "id": 94,
+   "start": 422.03,
+   "end": 423.83,
+   "text": " user itu pasti kita mendapatkan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1455,
+   "compression_ratio": 1.974,
+   "no_speech_prob": 0.0011
+  },
+  {
+   "id": 95,
+   "start": 423.83,
+   "end": 426.27,
+   "text": " feedback ya disini kurangnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1455,
+   "compression_ratio": 1.974,
+   "no_speech_prob": 0.0011
+  },
+  {
+   "id": 96,
+   "start": 426.27,
+   "end": 428.15,
+   "text": " disini kurangnya nah feedback itu",
+   "temperature": 0.0,
+   "avg_logprob": -0.1455,
+   "compression_ratio": 1.974,
+   "no_speech_prob": 0.0011
+  },
+  {
+   "id": 97,
+   "start": 428.15,
+   "end": 429.87,
+   "text": " kita masukkan lagi ke tahap",
+   "temperature": 0.0,
+   "avg_logprob": -0.1455,
+   "compression_ratio": 1.974,
+   "no_speech_prob": 0.0011
+  },
+  {
+   "id": 98,
+   "start": 429.87,
+   "end": 432.59,
+   "text": " planning, terus lanjut lagi",
+   "temperature": 0.0,
+   "avg_logprob": -0.1455,
+   "compression_ratio": 1.823,
+   "no_speech_prob": 0.0065
+  },
+  {
+   "id": 99,
+   "start": 432.59,
+   "end": 434.39,
+   "text": " ke analisis, terus ke desain",
+   "temperature": 0.0,
+   "avg_logprob": -0.1455,
+   "compression_ratio": 1.823,
+   "no_speech_prob": 0.0065
+  },
+  {
+   "id": 100,
+   "start": 434.39,
+   "end": 436.37,
+   "text": " menghasilkan prototipe lagi",
+   "temperature": 0.0,
+   "avg_logprob": -0.1455,
+   "compression_ratio": 1.823,
+   "no_speech_prob": 0.0065
+  },
+  {
+   "id": 101,
+   "start": 436.37,
+   "end": 438.17,
+   "text": " testing lagi, dapat feedback lagi",
+   "temperature": 0.0,
+   "avg_logprob": -0.1455,
+   "compression_ratio": 1.823,
+   "no_speech_prob": 0.0065
+  },
+  {
+   "id": 102,
+   "start": 438.17,
+   "end": 439.77,
+   "text": " dan berulang lagi seperti ini",
+   "temperature": 0.0,
+   "avg_logprob": -0.1455,
+   "compression_ratio": 1.823,
+   "no_speech_prob": 0.0065
+  },
+  {
+   "id": 103,
+   "start": 439.77,
+   "end": 442.47,
+   "text": " nah, seperti itu kira-kira",
+   "temperature": 0.0,
+   "avg_logprob": -0.1455,
+   "compression_ratio": 1.823,
+   "no_speech_prob": 0.0065
+  },
+  {
+   "id": 104,
+   "start": 442.47,
+   "end": 444.55,
+   "text": " untuk objek oriented analisis",
+   "temperature": 0.0,
+   "avg_logprob": -0.1455,
+   "compression_ratio": 1.823,
+   "no_speech_prob": 0.0065
+  },
+  {
+   "id": 105,
+   "start": 444.55,
+   "end": 448.53,
+   "text": " siapa sebenarnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1455,
+   "compression_ratio": 1.823,
+   "no_speech_prob": 0.0065
+  },
+  {
+   "id": 106,
+   "start": 448.53,
+   "end": 450.07,
+   "text": " yang membangun sistem",
+   "temperature": 0.0,
+   "avg_logprob": -0.1455,
+   "compression_ratio": 1.823,
+   "no_speech_prob": 0.0065
+  },
+  {
+   "id": 107,
+   "start": 450.07,
+   "end": 451.75,
+   "text": " kita di dalam seri",
+   "temperature": 0.0,
+   "avg_logprob": -0.1455,
+   "compression_ratio": 1.823,
+   "no_speech_prob": 0.0065
+  },
+  {
+   "id": 108,
+   "start": 451.75,
+   "end": 454.13,
+   "text": " video tentang analisis dan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1455,
+   "compression_ratio": 1.823,
+   "no_speech_prob": 0.0065
+  },
+  {
+   "id": 109,
+   "start": 454.13,
+   "end": 456.29,
+   "text": " desain sistem ini, kita berperan sebagai",
+   "temperature": 0.0,
+   "avg_logprob": -0.1455,
+   "compression_ratio": 1.823,
+   "no_speech_prob": 0.0065
+  },
+  {
+   "id": 110,
+   "start": 456.29,
+   "end": 458.23,
+   "text": " apa sih sebenarnya, apakah sebagai",
+   "temperature": 0.0,
+   "avg_logprob": -0.1455,
+   "compression_ratio": 1.823,
+   "no_speech_prob": 0.0065
+  },
+  {
+   "id": 111,
+   "start": 458.23,
+   "end": 459.79,
+   "text": " programmer atau yang lain",
+   "temperature": 0.0,
+   "avg_logprob": -0.1455,
+   "compression_ratio": 1.823,
+   "no_speech_prob": 0.0065
+  },
+  {
+   "id": 112,
+   "start": 459.79,
+   "end": 464.73,
+   "text": " nah siapa yang membangun sistem itu ada dua jenis ya",
+   "temperature": 0.0,
+   "avg_logprob": -0.07,
+   "compression_ratio": 2.051,
+   "no_speech_prob": 0.0026
+  },
+  {
+   "id": 113,
+   "start": 464.73,
+   "end": 468.19,
+   "text": " kita bisa secara umum membaginya menjadi dua jenis",
+   "temperature": 0.0,
+   "avg_logprob": -0.07,
+   "compression_ratio": 2.051,
+   "no_speech_prob": 0.0026
+  },
+  {
+   "id": 114,
+   "start": 468.19,
+   "end": 470.07,
+   "text": " ada in-house application",
+   "temperature": 0.0,
+   "avg_logprob": -0.07,
+   "compression_ratio": 2.051,
+   "no_speech_prob": 0.0026
+  },
+  {
+   "id": 115,
+   "start": 470.07,
+   "end": 473.49,
+   "text": " jadi sebuah perusahaan itu membangun sistem informasinya sendiri",
+   "temperature": 0.0,
+   "avg_logprob": -0.07,
+   "compression_ratio": 2.051,
+   "no_speech_prob": 0.0026
+  },
+  {
+   "id": 116,
+   "start": 473.49,
+   "end": 478.45,
+   "text": " sebuah perusahaan tersebut punya divisi untuk membangun sistem sendiri",
+   "temperature": 0.0,
+   "avg_logprob": -0.07,
+   "compression_ratio": 2.051,
+   "no_speech_prob": 0.0026
+  },
+  {
+   "id": 117,
+   "start": 478.45,
+   "end": 480.05,
+   "text": " yang di dalam perusahaan tersebut",
+   "temperature": 0.0,
+   "avg_logprob": -0.07,
+   "compression_ratio": 2.051,
+   "no_speech_prob": 0.0026
+  },
+  {
+   "id": 118,
+   "start": 480.05,
+   "end": 484.29,
+   "text": " yang kedua perusahaan itu bisa membeli software packages",
+   "temperature": 0.0,
+   "avg_logprob": -0.07,
+   "compression_ratio": 2.051,
+   "no_speech_prob": 0.0026
+  },
+  {
+   "id": 119,
+   "start": 484.29,
+   "end": 487.55,
+   "text": " yang dijual oleh vendor dari luar perusahaan",
+   "temperature": 0.0,
+   "avg_logprob": -0.07,
+   "compression_ratio": 2.051,
+   "no_speech_prob": 0.0026
+  },
+  {
+   "id": 120,
+   "start": 487.55,
+   "end": 505.55,
+   "text": " Kita juga bisa misalnya di dalam perusahaan tersebut tidak mempunyai divisi IT yang bisa untuk membangun sistem sendiri, perusahaan bisa membeli dari luar dan akhirnya menginstal sistemnya di dalam perusahaan tersebut.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0966,
+   "compression_ratio": 1.627,
+   "no_speech_prob": 0.0017
+  },
+  {
+   "id": 121,
+   "start": 505.55,
+   "end": 511.79,
+   "text": " contohnya di dalam suatu perusahaan misalnya ada IT department seperti ini",
+   "temperature": 0.0,
+   "avg_logprob": -0.093,
+   "compression_ratio": 1.808,
+   "no_speech_prob": 0.0023
+  },
+  {
+   "id": 122,
+   "start": 511.79,
+   "end": 518.67,
+   "text": " itu membawahi ada application development, system support and security dan lain-lainnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.093,
+   "compression_ratio": 1.808,
+   "no_speech_prob": 0.0023
+  },
+  {
+   "id": 123,
+   "start": 518.67,
+   "end": 524.93,
+   "text": " nanti siapa yang membangun sistem itu ada di application development",
+   "temperature": 0.0,
+   "avg_logprob": -0.093,
+   "compression_ratio": 1.808,
+   "no_speech_prob": 0.0023
+  },
+  {
+   "id": 124,
+   "start": 524.93,
+   "end": 532.17,
+   "text": " dan di dalam divisi application development itu terdiri dari beberapa fungsi seperti ini",
+   "temperature": 0.0,
+   "avg_logprob": -0.093,
+   "compression_ratio": 1.808,
+   "no_speech_prob": 0.0023
+  },
+  {
+   "id": 125,
+   "start": 532.17,
+   "end": 545.17,
+   "text": " Nah, ini sangat umum sekali ya dan tidak semua perusahaan mengikuti yang seperti ini, tetapi pasti di sana ada project manager, ada sistem analis, dan ada programmer.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1634,
+   "compression_ratio": 1.733,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 126,
+   "start": 545.95,
+   "end": 554.15,
+   "text": " Nah, di dalam analisis dan desain sistem informasi itu semuanya adalah tugas dari sistem analis.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1634,
+   "compression_ratio": 1.733,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 127,
+   "start": 555.07,
+   "end": 556.91,
+   "text": " Oke, project manager tugasnya apa?",
+   "temperature": 0.0,
+   "avg_logprob": -0.1634,
+   "compression_ratio": 1.733,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 128,
+   "start": 556.91,
+   "end": 559.27,
+   "text": " tugasnya adalah planning",
+   "temperature": 0.0,
+   "avg_logprob": -0.1267,
+   "compression_ratio": 1.861,
+   "no_speech_prob": 0.0038
+  },
+  {
+   "id": 129,
+   "start": 559.27,
+   "end": 560.81,
+   "text": " apa saja",
+   "temperature": 0.0,
+   "avg_logprob": -0.1267,
+   "compression_ratio": 1.861,
+   "no_speech_prob": 0.0038
+  },
+  {
+   "id": 130,
+   "start": 560.81,
+   "end": 563.05,
+   "text": " yang menjadi fokus dalam planning",
+   "temperature": 0.0,
+   "avg_logprob": -0.1267,
+   "compression_ratio": 1.861,
+   "no_speech_prob": 0.0038
+  },
+  {
+   "id": 131,
+   "start": 563.05,
+   "end": 565.01,
+   "text": " itu sudah ada di video saya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1267,
+   "compression_ratio": 1.861,
+   "no_speech_prob": 0.0038
+  },
+  {
+   "id": 132,
+   "start": 565.01,
+   "end": 567.01,
+   "text": " sebelumnya, apa saja yang ada",
+   "temperature": 0.0,
+   "avg_logprob": -0.1267,
+   "compression_ratio": 1.861,
+   "no_speech_prob": 0.0038
+  },
+  {
+   "id": 133,
+   "start": 567.01,
+   "end": 567.55,
+   "text": " di",
+   "temperature": 0.0,
+   "avg_logprob": -0.1267,
+   "compression_ratio": 1.861,
+   "no_speech_prob": 0.0038
+  },
+  {
+   "id": 134,
+   "start": 567.55,
+   "end": 570.97,
+   "text": " tugas dari analis",
+   "temperature": 0.0,
+   "avg_logprob": -0.1267,
+   "compression_ratio": 1.861,
+   "no_speech_prob": 0.0038
+  },
+  {
+   "id": 135,
+   "start": 570.97,
+   "end": 572.71,
+   "text": " itu ada di tahap analisis",
+   "temperature": 0.0,
+   "avg_logprob": -0.1267,
+   "compression_ratio": 1.861,
+   "no_speech_prob": 0.0038
+  },
+  {
+   "id": 136,
+   "start": 572.71,
+   "end": 574.33,
+   "text": " dan tahap desain",
+   "temperature": 0.0,
+   "avg_logprob": -0.1267,
+   "compression_ratio": 1.861,
+   "no_speech_prob": 0.0038
+  },
+  {
+   "id": 137,
+   "start": 574.33,
+   "end": 576.83,
+   "text": " dan programmer disini tugasnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1267,
+   "compression_ratio": 1.861,
+   "no_speech_prob": 0.0038
+  },
+  {
+   "id": 138,
+   "start": 576.83,
+   "end": 579.25,
+   "text": " adalah di tahap implementation",
+   "temperature": 0.0,
+   "avg_logprob": -0.1267,
+   "compression_ratio": 1.861,
+   "no_speech_prob": 0.0038
+  },
+  {
+   "id": 139,
+   "start": 579.25,
+   "end": 581.03,
+   "text": " jadi di dalam seri",
+   "temperature": 0.0,
+   "avg_logprob": -0.1267,
+   "compression_ratio": 1.861,
+   "no_speech_prob": 0.0038
+  },
+  {
+   "id": 140,
+   "start": 581.03,
+   "end": 582.19,
+   "text": " video ini kita hanya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1267,
+   "compression_ratio": 1.861,
+   "no_speech_prob": 0.0038
+  },
+  {
+   "id": 141,
+   "start": 582.19,
+   "end": 584.43,
+   "text": " berperan sebagai sistem analis",
+   "temperature": 0.0,
+   "avg_logprob": -0.1267,
+   "compression_ratio": 1.861,
+   "no_speech_prob": 0.0038
+  },
+  {
+   "id": 142,
+   "start": 584.43,
+   "end": 591.23,
+   "text": " kita ada di tahap analis dan tahap desain dari sebuah perangkat luna",
+   "temperature": 0.0,
+   "avg_logprob": -0.0931,
+   "compression_ratio": 1.774,
+   "no_speech_prob": 0.001
+  },
+  {
+   "id": 143,
+   "start": 591.23,
+   "end": 598.71,
+   "text": " oke terima kasih untuk kalian yang sudah menonton video ini sampai terakhir",
+   "temperature": 0.0,
+   "avg_logprob": -0.0931,
+   "compression_ratio": 1.774,
+   "no_speech_prob": 0.001
+  },
+  {
+   "id": 144,
+   "start": 598.71,
+   "end": 605.91,
+   "text": " jadi kalian mungkin sudah lebih mengerti apa perbedaan dari structured analysis dan object oriented analysis",
+   "temperature": 0.0,
+   "avg_logprob": -0.0931,
+   "compression_ratio": 1.774,
+   "no_speech_prob": 0.001
+  },
+  {
+   "id": 145,
+   "start": 605.91,
+   "end": 612.51,
+   "text": " untuk video-video selanjutnya saya akan membahas tentang structured analysis terlebih dahulu",
+   "temperature": 0.0,
+   "avg_logprob": -0.0931,
+   "compression_ratio": 1.774,
+   "no_speech_prob": 0.001
+  },
+  {
+   "id": 146,
+   "start": 612.51,
+   "end": 615.53,
+   "text": " dan menggunakan data flow diagram",
+   "temperature": 0.0,
+   "avg_logprob": -0.1298,
+   "compression_ratio": 1.627,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 147,
+   "start": 615.53,
+   "end": 617.43,
+   "text": " untuk seri video selanjutnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1298,
+   "compression_ratio": 1.627,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 148,
+   "start": 617.43,
+   "end": 619.43,
+   "text": " saya juga akan menjelaskan tentang",
+   "temperature": 0.0,
+   "avg_logprob": -0.1298,
+   "compression_ratio": 1.627,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 149,
+   "start": 619.43,
+   "end": 620.93,
+   "text": " object oriented analysis",
+   "temperature": 0.0,
+   "avg_logprob": -0.1298,
+   "compression_ratio": 1.627,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 150,
+   "start": 620.93,
+   "end": 622.71,
+   "text": " dengan menggunakan tools",
+   "temperature": 0.0,
+   "avg_logprob": -0.1298,
+   "compression_ratio": 1.627,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 151,
+   "start": 622.71,
+   "end": 625.35,
+   "text": " unified modeling language",
+   "temperature": 0.0,
+   "avg_logprob": -0.1298,
+   "compression_ratio": 1.627,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 152,
+   "start": 625.35,
+   "end": 627.53,
+   "text": " terima kasih untuk kalian semua",
+   "temperature": 0.0,
+   "avg_logprob": -0.1298,
+   "compression_ratio": 1.627,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 153,
+   "start": 627.53,
+   "end": 630.37,
+   "text": " dan sampai ketemu di video saya selanjutnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1298,
+   "compression_ratio": 1.627,
+   "no_speech_prob": 0.0003
+  }
+ ]
+}

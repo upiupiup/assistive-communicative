@@ -1,0 +1,608 @@
+{
+ "mode": "ct2",
+ "model": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\output\\tahap3_v2\\model\\ct2_dasar",
+ "nama": "ct2_dasar_sendiri",
+ "perangkat": "cuda",
+ "compute_type": "float16",
+ "segmen": [
+  {
+   "seg_latih_id": "AOK-01_001",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\AOK-01_001.wav"
+  },
+  {
+   "seg_latih_id": "AOK-01_002",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\AOK-01_002.wav"
+  },
+  {
+   "seg_latih_id": "AOK-01_003",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\AOK-01_003.wav"
+  },
+  {
+   "seg_latih_id": "AOK-01_004",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\AOK-01_004.wav"
+  },
+  {
+   "seg_latih_id": "AOK-01_005",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\AOK-01_005.wav"
+  },
+  {
+   "seg_latih_id": "AOK-01_006",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\AOK-01_006.wav"
+  },
+  {
+   "seg_latih_id": "AOK-01_007",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\AOK-01_007.wav"
+  },
+  {
+   "seg_latih_id": "AOK-01_008",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\AOK-01_008.wav"
+  },
+  {
+   "seg_latih_id": "AOK-01_009",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\AOK-01_009.wav"
+  },
+  {
+   "seg_latih_id": "AOK-01_010",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\AOK-01_010.wav"
+  },
+  {
+   "seg_latih_id": "AOK-01_011",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\AOK-01_011.wav"
+  },
+  {
+   "seg_latih_id": "AOK-01_012",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\AOK-01_012.wav"
+  },
+  {
+   "seg_latih_id": "AOK-01_013",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\AOK-01_013.wav"
+  },
+  {
+   "seg_latih_id": "AOK-01_014",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\AOK-01_014.wav"
+  },
+  {
+   "seg_latih_id": "AOK-01_015",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\AOK-01_015.wav"
+  },
+  {
+   "seg_latih_id": "AOK-01_016",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\AOK-01_016.wav"
+  },
+  {
+   "seg_latih_id": "AOK-01_017",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\AOK-01_017.wav"
+  },
+  {
+   "seg_latih_id": "AOK-01_018",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\AOK-01_018.wav"
+  },
+  {
+   "seg_latih_id": "AOK-01_019",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\AOK-01_019.wav"
+  },
+  {
+   "seg_latih_id": "AOK-01_020",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\AOK-01_020.wav"
+  },
+  {
+   "seg_latih_id": "AOK-01_021",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\AOK-01_021.wav"
+  },
+  {
+   "seg_latih_id": "AOK-01_022",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\AOK-01_022.wav"
+  },
+  {
+   "seg_latih_id": "AOK-01_023",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\AOK-01_023.wav"
+  },
+  {
+   "seg_latih_id": "AOK-01_024",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\AOK-01_024.wav"
+  },
+  {
+   "seg_latih_id": "AOK-01_025",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\AOK-01_025.wav"
+  },
+  {
+   "seg_latih_id": "AOK-01_026",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\AOK-01_026.wav"
+  },
+  {
+   "seg_latih_id": "AOK-01_027",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\AOK-01_027.wav"
+  },
+  {
+   "seg_latih_id": "AOK-01_028",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\AOK-01_028.wav"
+  },
+  {
+   "seg_latih_id": "AOK-01_029",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\AOK-01_029.wav"
+  },
+  {
+   "seg_latih_id": "APS-02_001",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\APS-02_001.wav"
+  },
+  {
+   "seg_latih_id": "APS-02_002",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\APS-02_002.wav"
+  },
+  {
+   "seg_latih_id": "APS-02_003",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\APS-02_003.wav"
+  },
+  {
+   "seg_latih_id": "APS-02_004",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\APS-02_004.wav"
+  },
+  {
+   "seg_latih_id": "APS-02_005",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\APS-02_005.wav"
+  },
+  {
+   "seg_latih_id": "APS-02_006",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\APS-02_006.wav"
+  },
+  {
+   "seg_latih_id": "APS-02_007",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\APS-02_007.wav"
+  },
+  {
+   "seg_latih_id": "APS-02_008",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\APS-02_008.wav"
+  },
+  {
+   "seg_latih_id": "APS-02_009",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\APS-02_009.wav"
+  },
+  {
+   "seg_latih_id": "APS-02_010",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\APS-02_010.wav"
+  },
+  {
+   "seg_latih_id": "APS-02_011",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\APS-02_011.wav"
+  },
+  {
+   "seg_latih_id": "APS-02_012",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\APS-02_012.wav"
+  },
+  {
+   "seg_latih_id": "APS-02_013",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\APS-02_013.wav"
+  },
+  {
+   "seg_latih_id": "APS-02_014",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\APS-02_014.wav"
+  },
+  {
+   "seg_latih_id": "APS-02_015",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\APS-02_015.wav"
+  },
+  {
+   "seg_latih_id": "APS-02_016",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\APS-02_016.wav"
+  },
+  {
+   "seg_latih_id": "APS-02_017",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\APS-02_017.wav"
+  },
+  {
+   "seg_latih_id": "APS-02_018",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\APS-02_018.wav"
+  },
+  {
+   "seg_latih_id": "APS-02_019",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\APS-02_019.wav"
+  },
+  {
+   "seg_latih_id": "APS-02_020",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\APS-02_020.wav"
+  },
+  {
+   "seg_latih_id": "APS-02_021",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\APS-02_021.wav"
+  },
+  {
+   "seg_latih_id": "APS-02_022",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\APS-02_022.wav"
+  },
+  {
+   "seg_latih_id": "APS-02_023",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\APS-02_023.wav"
+  },
+  {
+   "seg_latih_id": "APS-02_024",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\APS-02_024.wav"
+  },
+  {
+   "seg_latih_id": "APS-02_025",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\APS-02_025.wav"
+  },
+  {
+   "seg_latih_id": "APS-02_026",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\APS-02_026.wav"
+  },
+  {
+   "seg_latih_id": "APS-02_027",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\APS-02_027.wav"
+  },
+  {
+   "seg_latih_id": "APS-02_028",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\APS-02_028.wav"
+  },
+  {
+   "seg_latih_id": "JARNIR-05_001",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\JARNIR-05_001.wav"
+  },
+  {
+   "seg_latih_id": "JARNIR-05_002",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\JARNIR-05_002.wav"
+  },
+  {
+   "seg_latih_id": "JARNIR-05_003",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\JARNIR-05_003.wav"
+  },
+  {
+   "seg_latih_id": "JARNIR-05_004",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\JARNIR-05_004.wav"
+  },
+  {
+   "seg_latih_id": "JARNIR-05_005",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\JARNIR-05_005.wav"
+  },
+  {
+   "seg_latih_id": "JARNIR-05_006",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\JARNIR-05_006.wav"
+  },
+  {
+   "seg_latih_id": "JARNIR-05_007",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\JARNIR-05_007.wav"
+  },
+  {
+   "seg_latih_id": "JARNIR-05_008",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\JARNIR-05_008.wav"
+  },
+  {
+   "seg_latih_id": "JARNIR-05_009",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\JARNIR-05_009.wav"
+  },
+  {
+   "seg_latih_id": "JARNIR-05_010",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\JARNIR-05_010.wav"
+  },
+  {
+   "seg_latih_id": "JARNIR-05_011",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\JARNIR-05_011.wav"
+  },
+  {
+   "seg_latih_id": "JARNIR-05_012",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\JARNIR-05_012.wav"
+  },
+  {
+   "seg_latih_id": "JARNIR-05_013",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\JARNIR-05_013.wav"
+  },
+  {
+   "seg_latih_id": "JARNIR-05_014",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\JARNIR-05_014.wav"
+  },
+  {
+   "seg_latih_id": "JARNIR-05_015",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\JARNIR-05_015.wav"
+  },
+  {
+   "seg_latih_id": "JARNIR-05_016",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\JARNIR-05_016.wav"
+  },
+  {
+   "seg_latih_id": "JARNIR-05_017",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\JARNIR-05_017.wav"
+  },
+  {
+   "seg_latih_id": "JARNIR-05_018",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\JARNIR-05_018.wav"
+  },
+  {
+   "seg_latih_id": "JARNIR-05_019",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\JARNIR-05_019.wav"
+  },
+  {
+   "seg_latih_id": "JARNIR-05_020",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\JARNIR-05_020.wav"
+  },
+  {
+   "seg_latih_id": "JARNIR-05_021",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\JARNIR-05_021.wav"
+  },
+  {
+   "seg_latih_id": "JARNIR-05_022",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\JARNIR-05_022.wav"
+  },
+  {
+   "seg_latih_id": "JARNIR-05_023",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\JARNIR-05_023.wav"
+  },
+  {
+   "seg_latih_id": "JARNIR-05_024",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\JARNIR-05_024.wav"
+  },
+  {
+   "seg_latih_id": "JARNIR-05_025",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\JARNIR-05_025.wav"
+  },
+  {
+   "seg_latih_id": "JARNIR-05_026",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\JARNIR-05_026.wav"
+  },
+  {
+   "seg_latih_id": "JARNIR-05_027",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\JARNIR-05_027.wav"
+  },
+  {
+   "seg_latih_id": "JARNIR-05_028",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\JARNIR-05_028.wav"
+  },
+  {
+   "seg_latih_id": "JARNIR-05_029",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\JARNIR-05_029.wav"
+  },
+  {
+   "seg_latih_id": "JARNIR-05_030",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\JARNIR-05_030.wav"
+  },
+  {
+   "seg_latih_id": "JARNIR-05_031",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\JARNIR-05_031.wav"
+  },
+  {
+   "seg_latih_id": "JARNIR-05_032",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\JARNIR-05_032.wav"
+  },
+  {
+   "seg_latih_id": "JARNIR-05_033",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\JARNIR-05_033.wav"
+  },
+  {
+   "seg_latih_id": "JARNIR-05_034",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\JARNIR-05_034.wav"
+  },
+  {
+   "seg_latih_id": "JARNIR-05_035",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\JARNIR-05_035.wav"
+  },
+  {
+   "seg_latih_id": "JARNIR-05_036",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\JARNIR-05_036.wav"
+  },
+  {
+   "seg_latih_id": "JARNIR-05_037",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\JARNIR-05_037.wav"
+  },
+  {
+   "seg_latih_id": "JARNIR-05_038",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\JARNIR-05_038.wav"
+  },
+  {
+   "seg_latih_id": "JARNIR-05_039",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\JARNIR-05_039.wav"
+  },
+  {
+   "seg_latih_id": "JARNIR-05_040",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\JARNIR-05_040.wav"
+  },
+  {
+   "seg_latih_id": "JARNIR-05_041",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\JARNIR-05_041.wav"
+  },
+  {
+   "seg_latih_id": "JARNIR-05_042",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\JARNIR-05_042.wav"
+  },
+  {
+   "seg_latih_id": "JARNIR-05_043",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\JARNIR-05_043.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_001",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_001.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_002",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_002.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_003",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_003.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_004",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_004.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_005",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_005.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_006",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_006.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_007",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_007.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_008",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_008.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_009",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_009.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_010",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_010.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_011",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_011.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_012",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_012.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_013",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_013.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_014",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_014.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_015",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_015.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_016",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_016.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_017",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_017.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_018",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_018.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_019",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_019.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_020",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_020.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_021",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_021.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_022",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_022.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_023",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_023.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_024",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_024.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_025",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_025.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_026",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_026.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_027",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_027.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_028",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_028.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_029",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_029.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_030",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_030.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_031",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_031.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_032",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_032.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_033",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_033.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_034",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_034.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_035",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_035.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_036",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_036.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_037",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_037.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_038",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_038.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_039",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_039.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_040",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_040.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_041",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_041.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_042",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_042.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_043",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_043.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_044",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_044.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_045",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_045.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_046",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_046.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_047",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_047.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_048",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_048.wav"
+  },
+  {
+   "seg_latih_id": "RPL-02_049",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\segmen_latih\\validasi\\RPL-02_049.wav"
+  }
+ ],
+ "eval_batch": 2,
+ "maks_token_baru": 440,
+ "keluaran": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\output\\tahap3_v2\\kesetaraan\\ct2_dasar_sendiri.jsonl"
+}

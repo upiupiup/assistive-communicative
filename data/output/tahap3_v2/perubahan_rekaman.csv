@@ -1,0 +1,10 @@
+﻿file_id,mata_kuliah,jalur_acuan,WER_T1-E,WER_T2,WER_T3,selisih_WER_vs_T1-E,selisih_WER_vs_T2,TTER_T1-E,TTER_T2,TTER_T3,selisih_TTER_vs_T1-E,selisih_TTER_vs_T2,arah_vs_T1-E,arah_vs_T2
+AOK-04,AOK,whisper,2.27,10.12,6.77,4.49,-3.35,8.39,15.03,15.38,6.99,0.35,,berlawanan
+AOK-07,AOK,whisper,1.1,7.84,4.47,3.37,-3.37,4.17,6.55,4.17,0.0,-2.38,,
+APS-03,APS,whisper,0.26,5.01,2.76,2.5,-2.25,0.8,8.0,8.8,8.0,0.8,,berlawanan
+APS-05,APS,whisper,0.38,8.66,3.66,3.27,-5.0,1.05,6.81,5.76,4.71,-1.05,,
+IMK-02,IMK,whisper,0.0,0.35,0.17,0.17,-0.17,0.0,2.8,0.0,0.0,-2.8,,
+JARNIR-03,JARNIR,wav2vec2,10.79,25.59,10.05,-0.74,-15.53,1.85,26.85,4.63,2.78,-22.22,berlawanan,
+PKK-02,PKK,wav2vec2,16.7,20.61,15.74,-0.96,-4.87,16.36,20.0,16.36,0.0,-3.64,,
+RPL-07,RPL,wav2vec2,5.79,5.61,5.93,0.14,0.32,5.62,5.0,5.62,0.0,0.62,,
+RPL-10,RPL,wav2vec2,5.32,5.45,5.41,0.09,-0.05,5.3,5.3,5.3,0.0,0.0,,

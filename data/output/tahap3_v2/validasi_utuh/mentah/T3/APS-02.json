@@ -1,0 +1,1449 @@
+{
+ "file_id": "APS-02",
+ "konfigurasi": "T3",
+ "model": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\output\\tahap3_v2\\model\\ct2_t3",
+ "compute_type": "float16",
+ "parameter": {
+  "language": "id",
+  "task": "transcribe",
+  "beam_size": 5,
+  "temperature": [
+   0.0,
+   0.2,
+   0.4,
+   0.6,
+   0.8,
+   1.0
+  ],
+  "vad_filter": true,
+  "condition_on_previous_text": false,
+  "word_timestamps": false
+ },
+ "info": {
+  "duration": 668.409625,
+  "duration_after_vad": 660.313625,
+  "language": "id"
+ },
+ "segmen": [
+  {
+   "id": 1,
+   "start": 0.0,
+   "end": 3.58,
+   "text": " Selamat datang di video materi mata kuliah rekayasa perangkat lunak.",
+   "temperature": 0.0,
+   "avg_logprob": -0.086,
+   "compression_ratio": 2.03,
+   "no_speech_prob": 0.004
+  },
+  {
+   "id": 2,
+   "start": 4.12,
+   "end": 8.16,
+   "text": " Pada kesempatan kali ini, materi yang dibahas adalah tentang konsep perancangan.",
+   "temperature": 0.0,
+   "avg_logprob": -0.086,
+   "compression_ratio": 2.03,
+   "no_speech_prob": 0.004
+  },
+  {
+   "id": 3,
+   "start": 8.66,
+   "end": 9.4,
+   "text": " Selamat menyimak.",
+   "temperature": 0.0,
+   "avg_logprob": -0.086,
+   "compression_ratio": 2.03,
+   "no_speech_prob": 0.004
+  },
+  {
+   "id": 4,
+   "start": 10.34,
+   "end": 12.56,
+   "text": " Topik pembahasan dalam video ini ada tiga.",
+   "temperature": 0.0,
+   "avg_logprob": -0.086,
+   "compression_ratio": 2.03,
+   "no_speech_prob": 0.004
+  },
+  {
+   "id": 5,
+   "start": 12.98,
+   "end": 16.82,
+   "text": " Pertama adalah tentang proses perancangan di dalam rekayasa perangkat lunak.",
+   "temperature": 0.0,
+   "avg_logprob": -0.086,
+   "compression_ratio": 2.03,
+   "no_speech_prob": 0.004
+  },
+  {
+   "id": 6,
+   "start": 17.34,
+   "end": 20.9,
+   "text": " Lalu topik yang kedua adalah tentang kualitas dalam perancangan software.",
+   "temperature": 0.0,
+   "avg_logprob": -0.086,
+   "compression_ratio": 2.03,
+   "no_speech_prob": 0.004
+  },
+  {
+   "id": 7,
+   "start": 21.46,
+   "end": 25.62,
+   "text": " Dan topik terakhir atau yang ketiga adalah konsep-konsep kunci dalam proses perancangan.",
+   "temperature": 0.0,
+   "avg_logprob": -0.086,
+   "compression_ratio": 2.03,
+   "no_speech_prob": 0.004
+  },
+  {
+   "id": 8,
+   "start": 26.22,
+   "end": 27.72,
+   "text": " Mari kita bahas satu per satu.",
+   "temperature": 0.0,
+   "avg_logprob": -0.086,
+   "compression_ratio": 2.03,
+   "no_speech_prob": 0.004
+  },
+  {
+   "id": 9,
+   "start": 27.72,
+   "end": 41.04,
+   "text": " Dalam rekayasa perangkat lunak, tahap desain atau tahap membuat rancangan software dilakukan setelah melewati tahap analisis kebetuhan, terlepas dari apapun metodologi pengembangan perangkat lunak yang kita gunakan.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0557,
+   "compression_ratio": 1.673,
+   "no_speech_prob": 0.0069
+  },
+  {
+   "id": 10,
+   "start": 41.46,
+   "end": 51.04,
+   "text": " Biasanya proses perancangan ini bersifat iteratif, di mana setiap spesifikasi kebutuhan atau requirements diterjemahkan menjadi blueprint dari sistem yang dibuat.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0557,
+   "compression_ratio": 1.673,
+   "no_speech_prob": 0.0069
+  },
+  {
+   "id": 11,
+   "start": 51.04,
+   "end": 57.4,
+   "text": " Penting untuk dipahami bahwa perancangan perangkat lunak harus berdasarkan requirements atau kebutuhannya",
+   "temperature": 0.0,
+   "avg_logprob": -0.0736,
+   "compression_ratio": 1.863,
+   "no_speech_prob": 0.0068
+  },
+  {
+   "id": 12,
+   "start": 57.4,
+   "end": 64.64,
+   "text": " Kita hanya melakukan hal yang sia-sia jika membuat rancangan begitu saja tanpa mempedulikan requirementsnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.0736,
+   "compression_ratio": 1.863,
+   "no_speech_prob": 0.0068
+  },
+  {
+   "id": 13,
+   "start": 64.64,
+   "end": 70.38,
+   "text": " Selain itu, tentu perancangan juga perlu memperhatikan atribut-atribut kualitas yang menyertainya",
+   "temperature": 0.0,
+   "avg_logprob": -0.0736,
+   "compression_ratio": 1.863,
+   "no_speech_prob": 0.0068
+  },
+  {
+   "id": 14,
+   "start": 70.38,
+   "end": 73.16,
+   "text": " Apa saja yang dibuat rancangannya?",
+   "temperature": 0.0,
+   "avg_logprob": -0.0736,
+   "compression_ratio": 1.863,
+   "no_speech_prob": 0.0068
+  },
+  {
+   "id": 15,
+   "start": 73.7,
+   "end": 79.56,
+   "text": " Sebetulnya tidak ada peraturan yang eksplisit mewajibkan kita untuk membuat apa saja saat merancang perangkat lunak",
+   "temperature": 0.0,
+   "avg_logprob": -0.0736,
+   "compression_ratio": 1.863,
+   "no_speech_prob": 0.0068
+  },
+  {
+   "id": 16,
+   "start": 79.56,
+   "end": 84.48,
+   "text": " itu semua tergantung dari kebutuhan software engineer dan juga perangkat lunaknya.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0912,
+   "compression_ratio": 1.861,
+   "no_speech_prob": 0.0005
+  },
+  {
+   "id": 17,
+   "start": 85.22,
+   "end": 89.02,
+   "text": " Namun demikian, biasanya ada empat rancangan yang dibuat pada tahap desain ini,",
+   "temperature": 0.0,
+   "avg_logprob": -0.0912,
+   "compression_ratio": 1.861,
+   "no_speech_prob": 0.0005
+  },
+  {
+   "id": 18,
+   "start": 89.56,
+   "end": 95.26,
+   "text": " yaitu rancangan data atau kelas, rancangan arsitektur, rancangan antarmuka atau interface,",
+   "temperature": 0.0,
+   "avg_logprob": -0.0912,
+   "compression_ratio": 1.861,
+   "no_speech_prob": 0.0005
+  },
+  {
+   "id": 19,
+   "start": 95.44,
+   "end": 97.28,
+   "text": " dan keempat adalah rancangan komponen.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0912,
+   "compression_ratio": 1.861,
+   "no_speech_prob": 0.0005
+  },
+  {
+   "id": 20,
+   "start": 98.08,
+   "end": 103.06,
+   "text": " Keempat rancangan ini haruslah dibuat berdasarkan spesifikasi kebutuhan atau sistem requirements.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0912,
+   "compression_ratio": 1.861,
+   "no_speech_prob": 0.0005
+  },
+  {
+   "id": 21,
+   "start": 103.86,
+   "end": 106.44,
+   "text": " Requirements yang sudah kita kumpulkan pada tahap sebelumnya,",
+   "temperature": 0.0,
+   "avg_logprob": -0.0912,
+   "compression_ratio": 1.861,
+   "no_speech_prob": 0.0005
+  },
+  {
+   "id": 22,
+   "start": 106.44,
+   "end": 109.4,
+   "text": " dijadikan acuan untuk membuat empat rancangan tersebut.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0912,
+   "compression_ratio": 1.861,
+   "no_speech_prob": 0.0005
+  },
+  {
+   "id": 23,
+   "start": 109.56,
+   "end": 116.9,
+   "text": " Atau jika dibalik, setiap rancangan software yang kita buat haruslah sejalan dengan kebutuhan atau requirements dari software tersebut.",
+   "temperature": 0.0,
+   "avg_logprob": -0.074,
+   "compression_ratio": 1.804,
+   "no_speech_prob": 0.0005
+  },
+  {
+   "id": 24,
+   "start": 119.47,
+   "end": 130.47,
+   "text": " Esensinya, tahap desain ini memang menerjemahkan spesifikasi kebutuhan, termasuk model-model kebutuhan yang sudah dibuat sebelumnya, menjadi rancangan perangkat lunak yang siap untuk diimplementasikan.",
+   "temperature": 0.0,
+   "avg_logprob": -0.074,
+   "compression_ratio": 1.804,
+   "no_speech_prob": 0.0005
+  },
+  {
+   "id": 25,
+   "start": 131.31,
+   "end": 138.15,
+   "text": " Desain harus dibuat berdasarkan requirements, itu sudah semacam kesepakatan yang tidak bisa ditawar dalam rekayasa perangkat lunak.",
+   "temperature": 0.0,
+   "avg_logprob": -0.074,
+   "compression_ratio": 1.804,
+   "no_speech_prob": 0.0005
+  },
+  {
+   "id": 26,
+   "start": 138.79,
+   "end": 145.07,
+   "text": " Gambar yang terlihat ini adalah pemetaan bagaimana model-model kebutuhan dapat dibuatkan rancangan perangkat lunaknya.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0928,
+   "compression_ratio": 1.695,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 27,
+   "start": 146.03,
+   "end": 151.37,
+   "text": " Seperti yang sudah pernah dibahas pada video materi sebelumnya, ada tiga model kebutuhan yang bisa kita buat.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0928,
+   "compression_ratio": 1.695,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 28,
+   "start": 151.53,
+   "end": 157.19,
+   "text": " Empat rancangan yang dibuat pada tahap desain ini berkorelasi dengan tiga jenis model kebutuhan tersebut.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0928,
+   "compression_ratio": 1.695,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 29,
+   "start": 157.83,
+   "end": 163.71,
+   "text": " Skenario base model, baik itu yang berupa use case, activity diagram, atau swimline diagram,",
+   "temperature": 0.0,
+   "avg_logprob": -0.1255,
+   "compression_ratio": 2.137,
+   "no_speech_prob": 0.0028
+  },
+  {
+   "id": 30,
+   "start": 164.13,
+   "end": 168.07,
+   "text": " merupakan dasar atau input untuk membuat rancangan interface atau antarmuka.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1255,
+   "compression_ratio": 2.137,
+   "no_speech_prob": 0.0028
+  },
+  {
+   "id": 31,
+   "start": 169.35,
+   "end": 173.33,
+   "text": " Sementara itu behavioral model seperti state diagram atau sequence diagram,",
+   "temperature": 0.0,
+   "avg_logprob": -0.1255,
+   "compression_ratio": 2.137,
+   "no_speech_prob": 0.0028
+  },
+  {
+   "id": 32,
+   "start": 173.77,
+   "end": 177.87,
+   "text": " merupakan dasar atau input untuk membuat rancangan komponen dan juga interface.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1255,
+   "compression_ratio": 2.137,
+   "no_speech_prob": 0.0028
+  },
+  {
+   "id": 33,
+   "start": 178.61,
+   "end": 184.41,
+   "text": " Sedangkan class base model seperti class diagram, digunakan untuk membuat rancangan data atau rancangan kelas,",
+   "temperature": 0.0,
+   "avg_logprob": -0.1255,
+   "compression_ratio": 2.137,
+   "no_speech_prob": 0.0028
+  },
+  {
+   "id": 34,
+   "start": 184.41,
+   "end": 187.73,
+   "text": " Rancangan arsitektur dan juga rancangan komponen",
+   "temperature": 0.0,
+   "avg_logprob": -0.0757,
+   "compression_ratio": 2.123,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 35,
+   "start": 187.73,
+   "end": 190.69,
+   "text": " Atau gambar ini juga dapat dibaca",
+   "temperature": 0.0,
+   "avg_logprob": -0.0757,
+   "compression_ratio": 2.123,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 36,
+   "start": 190.69,
+   "end": 195.29,
+   "text": " Untuk membuat rancangan data atau kelas dan juga rancangan arsitektur perangkat lunak",
+   "temperature": 0.0,
+   "avg_logprob": -0.0757,
+   "compression_ratio": 2.123,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 37,
+   "start": 195.29,
+   "end": 198.23,
+   "text": " Kita perlu membuat model kebutuhan kelas base",
+   "temperature": 0.0,
+   "avg_logprob": -0.0757,
+   "compression_ratio": 2.123,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 38,
+   "start": 198.23,
+   "end": 201.09,
+   "text": " Seperti kelas diagram atau CRC model",
+   "temperature": 0.0,
+   "avg_logprob": -0.0757,
+   "compression_ratio": 2.123,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 39,
+   "start": 201.09,
+   "end": 203.65,
+   "text": " Lalu untuk membuat rancangan interface",
+   "temperature": 0.0,
+   "avg_logprob": -0.0757,
+   "compression_ratio": 2.123,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 40,
+   "start": 203.65,
+   "end": 206.85,
+   "text": " Kita perlu membuat skenario base dan behavioral model",
+   "temperature": 0.0,
+   "avg_logprob": -0.0757,
+   "compression_ratio": 2.123,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 41,
+   "start": 206.85,
+   "end": 212.31,
+   "text": " Sedangkan rancangan komponen bisa dibuat dari kelas base model dan juga behavioral model",
+   "temperature": 0.0,
+   "avg_logprob": -0.0757,
+   "compression_ratio": 2.123,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 42,
+   "start": 212.31,
+   "end": 219.3,
+   "text": " Rancangan yang kita buat dapat mempengaruhi kualitas dari perangkat lunak yang dikembangkan",
+   "temperature": 0.0,
+   "avg_logprob": -0.0573,
+   "compression_ratio": 2.004,
+   "no_speech_prob": 0.0103
+  },
+  {
+   "id": 43,
+   "start": 219.3,
+   "end": 224.94,
+   "text": " Rancangan dengan kualitas yang baik lebih mudah untuk menghasilkan perangkat lunak yang baik kualitasnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.0573,
+   "compression_ratio": 2.004,
+   "no_speech_prob": 0.0103
+  },
+  {
+   "id": 44,
+   "start": 224.94,
+   "end": 229.98,
+   "text": " Oleh karena itulah, kita perlu memperhatikan aspek kualitas dalam setiap rancangan yang kita buat",
+   "temperature": 0.0,
+   "avg_logprob": -0.0573,
+   "compression_ratio": 2.004,
+   "no_speech_prob": 0.0103
+  },
+  {
+   "id": 45,
+   "start": 229.98,
+   "end": 234.94,
+   "text": " Pertanyaan selanjutnya, seperti apakah sebetulnya rancangan yang berkualitas tersebut?",
+   "temperature": 0.0,
+   "avg_logprob": -0.0573,
+   "compression_ratio": 2.004,
+   "no_speech_prob": 0.0103
+  },
+  {
+   "id": 46,
+   "start": 235.7,
+   "end": 240.4,
+   "text": " Rancangan atau desain yang berkualitas haruslah memiliki sekurang-kurangnya 8 hal berikut",
+   "temperature": 0.0,
+   "avg_logprob": -0.0573,
+   "compression_ratio": 2.004,
+   "no_speech_prob": 0.0103
+  },
+  {
+   "id": 47,
+   "start": 240.4,
+   "end": 247.0,
+   "text": " Pertama adalah mengikuti best practice, pola, atau cara perancangan yang sudah dikenal atau umum digunakan",
+   "temperature": 0.0,
+   "avg_logprob": -0.0764,
+   "compression_ratio": 1.621,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 48,
+   "start": 247.0,
+   "end": 253.3,
+   "text": " Kedua bersifat modular, yaitu secara logika dibagi ke dalam elemen-elemen atau subsistem",
+   "temperature": 0.0,
+   "avg_logprob": -0.0764,
+   "compression_ratio": 1.621,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 49,
+   "start": 253.3,
+   "end": 260.56,
+   "text": " Yang ketiga secara jelas merepresentasikan data, arsitektur, antarmuka, dan juga komponen dari software",
+   "temperature": 0.0,
+   "avg_logprob": -0.0764,
+   "compression_ratio": 1.621,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 50,
+   "start": 261.82,
+   "end": 267.32,
+   "text": " Keempat memuat struktur data yang sesuai untuk kelas, paling tidak dapat terlihat polanya",
+   "temperature": 0.0,
+   "avg_logprob": -0.0764,
+   "compression_ratio": 1.621,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 51,
+   "start": 267.32,
+   "end": 272.5,
+   "text": " Kelima adalah memperlihatkan karakteristik fungsional dari tiap komponennya",
+   "temperature": 0.0,
+   "avg_logprob": -0.0664,
+   "compression_ratio": 1.721,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 52,
+   "start": 272.5,
+   "end": 275.66,
+   "text": " Dan keenam memuat antarmuka atau interface",
+   "temperature": 0.0,
+   "avg_logprob": -0.0664,
+   "compression_ratio": 1.721,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 53,
+   "start": 275.66,
+   "end": 280.84,
+   "text": " Ketujuh bersifat iteratif atau memiliki perulangan dalam proses pembuatannya",
+   "temperature": 0.0,
+   "avg_logprob": -0.0664,
+   "compression_ratio": 1.721,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 54,
+   "start": 280.84,
+   "end": 288.56,
+   "text": " Dan terakhir yang kedelapan direpresentasikan dengan notasi, simbol atau ilustrasi yang efektif merepresentasikan maknanya",
+   "temperature": 0.0,
+   "avg_logprob": -0.0664,
+   "compression_ratio": 1.721,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 55,
+   "start": 288.56,
+   "end": 293.02,
+   "text": " Tentu masih banyak lagi karakteristik rencangan berkualitas lainnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.0664,
+   "compression_ratio": 1.721,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 56,
+   "start": 293.02,
+   "end": 296.22,
+   "text": " Namun delapan hal tersebut sudah cukup untuk memwakilinya",
+   "temperature": 0.0,
+   "avg_logprob": -0.0664,
+   "compression_ratio": 1.721,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 57,
+   "start": 296.22,
+   "end": 303.09,
+   "text": " Tentu kita juga perlu memahami atribut-atribut kualitas dalam rancangan perangkat lunak",
+   "temperature": 0.0,
+   "avg_logprob": -0.0661,
+   "compression_ratio": 1.831,
+   "no_speech_prob": 0.0021
+  },
+  {
+   "id": 58,
+   "start": 303.09,
+   "end": 308.85,
+   "text": " Ini penting karena akan menjadi ukuran kualitas dari perangkat lunak yang dihasilkan dari rancangan tersebut",
+   "temperature": 0.0,
+   "avg_logprob": -0.0661,
+   "compression_ratio": 1.831,
+   "no_speech_prob": 0.0021
+  },
+  {
+   "id": 59,
+   "start": 308.85,
+   "end": 317.13,
+   "text": " Atribut kualitas dalam rancangan mencakup functionality, usability, reliability, performance, dan supportability",
+   "temperature": 0.0,
+   "avg_logprob": -0.0661,
+   "compression_ratio": 1.831,
+   "no_speech_prob": 0.0021
+  },
+  {
+   "id": 60,
+   "start": 317.13,
+   "end": 319.93,
+   "text": " Atau disingkat FURPS",
+   "temperature": 0.0,
+   "avg_logprob": -0.0661,
+   "compression_ratio": 1.831,
+   "no_speech_prob": 0.0021
+  },
+  {
+   "id": 61,
+   "start": 319.93,
+   "end": 323.79,
+   "text": " Pertama adalah functionality atau fungsionalitas",
+   "temperature": 0.0,
+   "avg_logprob": -0.0661,
+   "compression_ratio": 1.831,
+   "no_speech_prob": 0.0021
+  },
+  {
+   "id": 62,
+   "start": 323.79,
+   "end": 330.99,
+   "text": " Ini dinilai dengan mengevaluasi fitur, fungsi, kemampuan program serta keamanan sistem secara keseluruhan",
+   "temperature": 0.0,
+   "avg_logprob": -0.0556,
+   "compression_ratio": 1.824,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 63,
+   "start": 330.99,
+   "end": 335.17,
+   "text": " Atribut yang kedua adalah usability atau kegunaan",
+   "temperature": 0.0,
+   "avg_logprob": -0.0556,
+   "compression_ratio": 1.824,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 64,
+   "start": 335.17,
+   "end": 340.77,
+   "text": " Dinilai dengan mempertimbangkan manusia atau pengguna, estetika serta dokumentasinya",
+   "temperature": 0.0,
+   "avg_logprob": -0.0556,
+   "compression_ratio": 1.824,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 65,
+   "start": 340.77,
+   "end": 344.79,
+   "text": " Yang ketiga adalah reliability atau keandalan",
+   "temperature": 0.0,
+   "avg_logprob": -0.0556,
+   "compression_ratio": 1.824,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 66,
+   "start": 344.79,
+   "end": 352.79,
+   "text": " Ini dinilai dengan mengukur tingkat kegagalan sistem, akurasi keluaran atau output dan juga selang waktu antar kegagalan sistem",
+   "temperature": 0.0,
+   "avg_logprob": -0.0556,
+   "compression_ratio": 1.824,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 67,
+   "start": 352.79,
+   "end": 362.17,
+   "text": " Yang keempat adalah performance atau kinerja, diukur dengan mempertimbangkan kecepatan memprosesan, penggunaan sumber daya, serta efisiensinya",
+   "temperature": 0.0,
+   "avg_logprob": -0.0563,
+   "compression_ratio": 1.754,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 68,
+   "start": 362.17,
+   "end": 371.01,
+   "text": " Dan yang kelima adalah supportability atau daya dukung, ini diukur dari pemeliharaan sistem atau istilahnya adalah maintainability",
+   "temperature": 0.0,
+   "avg_logprob": -0.0563,
+   "compression_ratio": 1.754,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 69,
+   "start": 372.07,
+   "end": 379.33,
+   "text": " Tidak semua atribut kualitas ini memiliki bobot yang sama, bobotnya akan tergantung dari perangkat lunak dan sistem yang dikembangkan",
+   "temperature": 0.0,
+   "avg_logprob": -0.0563,
+   "compression_ratio": 1.754,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 70,
+   "start": 379.33,
+   "end": 386.87,
+   "text": " Sebelum membuat rancangan sistem atau perangkat lunak, ada baiknya jika kita memahami konsep-konsep yang ada di baliknya",
+   "temperature": 0.0,
+   "avg_logprob": -0.0635,
+   "compression_ratio": 1.903,
+   "no_speech_prob": 0.0072
+  },
+  {
+   "id": 71,
+   "start": 386.87,
+   "end": 390.43,
+   "text": " Ada enam konsep yang berkaitan dengan rancangan perangkat lunak",
+   "temperature": 0.0,
+   "avg_logprob": -0.0635,
+   "compression_ratio": 1.903,
+   "no_speech_prob": 0.0072
+  },
+  {
+   "id": 72,
+   "start": 390.43,
+   "end": 395.57,
+   "text": " Yang pertama adalah abstraksi, ini merepresentasikan sistem yang sudah berjalan",
+   "temperature": 0.0,
+   "avg_logprob": -0.0635,
+   "compression_ratio": 1.903,
+   "no_speech_prob": 0.0072
+  },
+  {
+   "id": 73,
+   "start": 395.57,
+   "end": 400.07,
+   "text": " Sebagai catatan yang direpresentasikan hanya elemen yang pentingnya saja",
+   "temperature": 0.0,
+   "avg_logprob": -0.0635,
+   "compression_ratio": 1.903,
+   "no_speech_prob": 0.0072
+  },
+  {
+   "id": 74,
+   "start": 400.07,
+   "end": 404.97,
+   "text": " Yang kedua adalah arsitektur, yang merupakan struktur keseluruhan perangkat lunak",
+   "temperature": 0.0,
+   "avg_logprob": -0.0635,
+   "compression_ratio": 1.903,
+   "no_speech_prob": 0.0072
+  },
+  {
+   "id": 75,
+   "start": 404.97,
+   "end": 409.31,
+   "text": " Menjelaskan komponen-komponen sistem beserta hubungan atau interaksinya",
+   "temperature": 0.0,
+   "avg_logprob": -0.0635,
+   "compression_ratio": 1.903,
+   "no_speech_prob": 0.0072
+  },
+  {
+   "id": 76,
+   "start": 409.31,
+   "end": 411.67,
+   "text": " Yang ketiga adalah pola",
+   "temperature": 0.0,
+   "avg_logprob": -0.0625,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 77,
+   "start": 411.67,
+   "end": 416.19,
+   "text": " Konsep ini menekankan pada penggunaan pola-pola perancangan yang sudah ada sebelumnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.0625,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 78,
+   "start": 416.19,
+   "end": 420.81,
+   "text": " Apabila dapat digunakan kembali untuk memenuhi kebutuhan aplikasi saat ini",
+   "temperature": 0.0,
+   "avg_logprob": -0.0625,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 79,
+   "start": 420.81,
+   "end": 424.01,
+   "text": " Keempat adalah pemisahan masalah",
+   "temperature": 0.0,
+   "avg_logprob": -0.0625,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 80,
+   "start": 424.01,
+   "end": 427.39,
+   "text": " Konsep ini menggunakan prinsip bahwa masalah yang kompleks",
+   "temperature": 0.0,
+   "avg_logprob": -0.0625,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 81,
+   "start": 427.39,
+   "end": 431.49,
+   "text": " Lebih mudah ditangani apabila dibagi-bagi menjadi bagian-bagian kecil",
+   "temperature": 0.0,
+   "avg_logprob": -0.0625,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 82,
+   "start": 431.49,
+   "end": 434.51,
+   "text": " Yang kelima adalah modularitas",
+   "temperature": 0.0,
+   "avg_logprob": -0.0625,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 83,
+   "start": 434.51,
+   "end": 436.67,
+   "text": " Yaitu dibagi menjadi komponen-komponen",
+   "temperature": 0.0,
+   "avg_logprob": -0.0625,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 84,
+   "start": 436.67,
+   "end": 439.15,
+   "text": " Sering disebut juga sebagai modul-modul",
+   "temperature": 0.0,
+   "avg_logprob": -0.0625,
+   "compression_ratio": 1.802,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 85,
+   "start": 439.89,
+   "end": 448.95,
+   "text": " Keenam adalah paradigma, maksudnya adalah mengikuti suatu paradigma tertentu, misalnya objek orientate, user center design, dan lain sebagainya.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1111,
+   "compression_ratio": 1.761,
+   "no_speech_prob": 0.0021
+  },
+  {
+   "id": 86,
+   "start": 449.91,
+   "end": 456.01,
+   "text": " Dengan memahami enam konsep tersebut seharusnya akan memudahkan kita dalam membuat rancangan-rancangan perangkat lunak dengan lebih baik.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1111,
+   "compression_ratio": 1.761,
+   "no_speech_prob": 0.0021
+  },
+  {
+   "id": 87,
+   "start": 458.78,
+   "end": 465.2,
+   "text": " Model perancangan perangkat lunak dapat dilihat dari dua dimensi yang berbeda, yaitu dimensi abstraksi dan dimensi proses.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1111,
+   "compression_ratio": 1.761,
+   "no_speech_prob": 0.0021
+  },
+  {
+   "id": 88,
+   "start": 465.96,
+   "end": 467.74,
+   "text": " Perhatikan gambar yang Anda lihat berikut.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0913,
+   "compression_ratio": 1.765,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 89,
+   "start": 468.38,
+   "end": 471.22,
+   "text": " Gambar ini menunjukkan dimensi-dimensi model perancangan.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0913,
+   "compression_ratio": 1.765,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 90,
+   "start": 471.98,
+   "end": 475.9,
+   "text": " Dimensi abstraksi mengindikasikan tingkat detail atau rincian informasi",
+   "temperature": 0.0,
+   "avg_logprob": -0.0913,
+   "compression_ratio": 1.765,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 91,
+   "start": 475.9,
+   "end": 480.48,
+   "text": " yang disediakannya untuk diimplementasikan menjadi sebuah komponen perangkat lunak.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0913,
+   "compression_ratio": 1.765,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 92,
+   "start": 481.22,
+   "end": 485.88,
+   "text": " Semakin ke bawah atau semakin menuju tingkat abstraksi yang rendah akan semakin detail.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0913,
+   "compression_ratio": 1.765,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 93,
+   "start": 487.02,
+   "end": 491.28,
+   "text": " Pada dimensi abstraksi, batas antara model requirements atau model analisis",
+   "temperature": 0.0,
+   "avg_logprob": -0.0913,
+   "compression_ratio": 1.765,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 94,
+   "start": 491.28,
+   "end": 496.2,
+   "text": " dengan model rancangan atau desain model adalah garis putus-putus yang ada pada gambar.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0802,
+   "compression_ratio": 1.831,
+   "no_speech_prob": 0.0005
+  },
+  {
+   "id": 95,
+   "start": 496.92,
+   "end": 500.06,
+   "text": " Terlihat bahwa semua model rancangan berada di bawah model analisis.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0802,
+   "compression_ratio": 1.831,
+   "no_speech_prob": 0.0005
+  },
+  {
+   "id": 96,
+   "start": 500.6,
+   "end": 504.04,
+   "text": " Ini menandakan bahwa informasi yang disediakan oleh model rancangan",
+   "temperature": 0.0,
+   "avg_logprob": -0.0802,
+   "compression_ratio": 1.831,
+   "no_speech_prob": 0.0005
+  },
+  {
+   "id": 97,
+   "start": 504.04,
+   "end": 508.14,
+   "text": " lebih detail dibandingkan dengan model kebutuhan dalam konteks perangkat lunak.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0802,
+   "compression_ratio": 1.831,
+   "no_speech_prob": 0.0005
+  },
+  {
+   "id": 98,
+   "start": 509.22,
+   "end": 511.88,
+   "text": " Sementara itu, dimensi yang kedua atau dimensi proses",
+   "temperature": 0.0,
+   "avg_logprob": -0.0802,
+   "compression_ratio": 1.831,
+   "no_speech_prob": 0.0005
+  },
+  {
+   "id": 99,
+   "start": 511.88,
+   "end": 514.76,
+   "text": " mengindikasikan evolusi dari model perancangan.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0802,
+   "compression_ratio": 1.831,
+   "no_speech_prob": 0.0005
+  },
+  {
+   "id": 100,
+   "start": 514.76,
+   "end": 517.12,
+   "text": " Ada empat dimensi perancangan di sini,",
+   "temperature": 0.0,
+   "avg_logprob": -0.0802,
+   "compression_ratio": 1.831,
+   "no_speech_prob": 0.0005
+  },
+  {
+   "id": 101,
+   "start": 517.64,
+   "end": 522.26,
+   "text": " yaitu arsitektur, interface, komponen, dan terakhir adalah deployment.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0816,
+   "compression_ratio": 1.759,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 102,
+   "start": 523.06,
+   "end": 527.48,
+   "text": " Pada gambar, batas antar dimensi proses adalah garis vertikal yang tidak terputus.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0816,
+   "compression_ratio": 1.759,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 103,
+   "start": 528.2,
+   "end": 532.5,
+   "text": " Perlu diperhatikan bahwa elemen-elemen model sepanjang sumbu horizontal dimensi proses ini",
+   "temperature": 0.0,
+   "avg_logprob": -0.0816,
+   "compression_ratio": 1.759,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 104,
+   "start": 532.5,
+   "end": 534.94,
+   "text": " tidak selalu dikembangkan secara berurutan,",
+   "temperature": 0.0,
+   "avg_logprob": -0.0816,
+   "compression_ratio": 1.759,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 105,
+   "start": 535.52,
+   "end": 538.84,
+   "text": " berbeda dengan model-model pada sumbu vertikal dimensi abstraksi",
+   "temperature": 0.0,
+   "avg_logprob": -0.0816,
+   "compression_ratio": 1.759,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 106,
+   "start": 538.84,
+   "end": 540.98,
+   "text": " yang perlu dibuat secara berurutan.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0816,
+   "compression_ratio": 1.759,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 107,
+   "start": 541.78,
+   "end": 545.54,
+   "text": " Contohnya, kita bisa saja membuat rancangan interface terlebih dahulu",
+   "temperature": 0.0,
+   "avg_logprob": -0.0816,
+   "compression_ratio": 1.759,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 108,
+   "start": 545.54,
+   "end": 547.66,
+   "text": " sebelum membuat rancangan arsitektur",
+   "temperature": 0.0,
+   "avg_logprob": -0.0984,
+   "compression_ratio": 2.03,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 109,
+   "start": 547.66,
+   "end": 550.68,
+   "text": " atau membuat rancangan komponen terlebih dahulu",
+   "temperature": 0.0,
+   "avg_logprob": -0.0984,
+   "compression_ratio": 2.03,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 110,
+   "start": 550.68,
+   "end": 552.72,
+   "text": " sebelum membuat rancangan interface.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0984,
+   "compression_ratio": 2.03,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 111,
+   "start": 553.62,
+   "end": 556.48,
+   "text": " Namun demikian, saat membuat rancangan interface,",
+   "temperature": 0.0,
+   "avg_logprob": -0.0984,
+   "compression_ratio": 2.03,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 112,
+   "start": 556.84,
+   "end": 560.1,
+   "text": " kita perlu membuat use case dan activity diagram terlebih dahulu",
+   "temperature": 0.0,
+   "avg_logprob": -0.0984,
+   "compression_ratio": 2.03,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 113,
+   "start": 560.1,
+   "end": 562.74,
+   "text": " sebelum membuat model rancangan navigasinya.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0984,
+   "compression_ratio": 2.03,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 114,
+   "start": 563.36,
+   "end": 564.6,
+   "text": " Dan tidak bisa sebaliknya.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0984,
+   "compression_ratio": 2.03,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 115,
+   "start": 566.68,
+   "end": 570.12,
+   "text": " Sebagai penutup, mari kita lihat beberapa contoh rancangan perangkat lunak",
+   "temperature": 0.0,
+   "avg_logprob": -0.0984,
+   "compression_ratio": 2.03,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 116,
+   "start": 570.12,
+   "end": 571.78,
+   "text": " yang dihasilkan dari tahap desain.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0984,
+   "compression_ratio": 2.03,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 117,
+   "start": 572.54,
+   "end": 575.14,
+   "text": " Contoh pertama adalah contoh rancangan arsitektur.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0984,
+   "compression_ratio": 2.03,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 118,
+   "start": 575.14,
+   "end": 578.92,
+   "text": " Ini merupakan rancangan sederhana untuk aplikasi berbasis web.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0965,
+   "compression_ratio": 1.734,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 119,
+   "start": 579.54,
+   "end": 587.14,
+   "text": " Dari rancangan arsitektur ini, dapat kita lihat dengan jelas bahwa terdapat pemisahan server untuk web, database, dan juga application.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0965,
+   "compression_ratio": 1.734,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 120,
+   "start": 587.88,
+   "end": 591.04,
+   "text": " Dan untuk mengakses aplikasi ini dibutuhkan koneksi internet.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0965,
+   "compression_ratio": 1.734,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 121,
+   "start": 592.36,
+   "end": 595.9,
+   "text": " Contoh yang kedua adalah interface design atau rancangan antarmuka.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0965,
+   "compression_ratio": 1.734,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 122,
+   "start": 596.5,
+   "end": 599.18,
+   "text": " Ini adalah contoh interface yang masih berupa wireframe.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0965,
+   "compression_ratio": 1.734,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 123,
+   "start": 599.18,
+   "end": 604.14,
+   "text": " Dapat kita lihat bahwa ini merupakan rancangan antarmuka dari aplikasi e-commerce",
+   "temperature": 0.0,
+   "avg_logprob": -0.0958,
+   "compression_ratio": 1.747,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 124,
+   "start": 604.14,
+   "end": 607.16,
+   "text": " Dimana kategori produk ditempatkan di atas",
+   "temperature": 0.0,
+   "avg_logprob": -0.0958,
+   "compression_ratio": 1.747,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 125,
+   "start": 607.16,
+   "end": 610.0,
+   "text": " Lalu ada 3 buah banner yang ditampilkan",
+   "temperature": 0.0,
+   "avg_logprob": -0.0958,
+   "compression_ratio": 1.747,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 126,
+   "start": 610.0,
+   "end": 612.34,
+   "text": " Mungkin untuk menampilkan produk unggulan",
+   "temperature": 0.0,
+   "avg_logprob": -0.0958,
+   "compression_ratio": 1.747,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 127,
+   "start": 612.34,
+   "end": 615.5,
+   "text": " Bagian di bawahnya adalah list produk-produk yang dijual",
+   "temperature": 0.0,
+   "avg_logprob": -0.0958,
+   "compression_ratio": 1.747,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 128,
+   "start": 615.5,
+   "end": 619.14,
+   "text": " Dan sebelah kirinya ada opsi untuk melakukan filtering produk",
+   "temperature": 0.0,
+   "avg_logprob": -0.0958,
+   "compression_ratio": 1.747,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 129,
+   "start": 619.14,
+   "end": 622.44,
+   "text": " Misalnya berdasarkan jenis ataupun rentang harga",
+   "temperature": 0.0,
+   "avg_logprob": -0.0958,
+   "compression_ratio": 1.747,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 130,
+   "start": 622.44,
+   "end": 626.48,
+   "text": " Rancangan desain interface ini akan memberikan arahan bagi programmer",
+   "temperature": 0.0,
+   "avg_logprob": -0.0958,
+   "compression_ratio": 1.747,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 131,
+   "start": 626.48,
+   "end": 629.12,
+   "text": " Saat membuat bagian frontend pada aplikasi ini",
+   "temperature": 0.0,
+   "avg_logprob": -0.0958,
+   "compression_ratio": 1.747,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 132,
+   "start": 629.12,
+   "end": 631.14,
+   "text": " di tahap implementasi nantinya.",
+   "temperature": 0.0,
+   "avg_logprob": -0.123,
+   "compression_ratio": 1.789,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 133,
+   "start": 632.36,
+   "end": 635.04,
+   "text": " Dan contoh yang terakhir adalah rancangan data.",
+   "temperature": 0.0,
+   "avg_logprob": -0.123,
+   "compression_ratio": 1.789,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 134,
+   "start": 635.6,
+   "end": 638.24,
+   "text": " Ini dibuat dalam bentuk entity relationship diagram.",
+   "temperature": 0.0,
+   "avg_logprob": -0.123,
+   "compression_ratio": 1.789,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 135,
+   "start": 638.92,
+   "end": 642.28,
+   "text": " Ini adalah contoh untuk aplikasi inventory sebuah perusahaan",
+   "temperature": 0.0,
+   "avg_logprob": -0.123,
+   "compression_ratio": 1.789,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 136,
+   "start": 642.28,
+   "end": 644.9,
+   "text": " yang kantor cabangnya tersebar di berbagai tempat.",
+   "temperature": 0.0,
+   "avg_logprob": -0.123,
+   "compression_ratio": 1.789,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 137,
+   "start": 645.92,
+   "end": 649.42,
+   "text": " Dari rancangan ini kita dapat ketahui berapa tabel database yang dibuat,",
+   "temperature": 0.0,
+   "avg_logprob": -0.123,
+   "compression_ratio": 1.789,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 138,
+   "start": 649.94,
+   "end": 651.48,
+   "text": " bagaimana relasi antar tabel,",
+   "temperature": 0.0,
+   "avg_logprob": -0.123,
+   "compression_ratio": 1.789,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 139,
+   "start": 651.82,
+   "end": 655.44,
+   "text": " dan apa saja variabelnya saat memasuki tahap implementasi nantinya.",
+   "temperature": 0.0,
+   "avg_logprob": -0.123,
+   "compression_ratio": 1.789,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 140,
+   "start": 655.44,
+   "end": 661.02,
+   "text": " Baiklah ketiga contoh rancangan tadi mengakhiri pembahasan materi dalam video ini",
+   "temperature": 0.0,
+   "avg_logprob": -0.054,
+   "compression_ratio": 1.445,
+   "no_speech_prob": 0.0027
+  },
+  {
+   "id": 141,
+   "start": 661.02,
+   "end": 664.6,
+   "text": " Berikut adalah dua referensi utama dalam penyusunan materinya",
+   "temperature": 0.0,
+   "avg_logprob": -0.054,
+   "compression_ratio": 1.445,
+   "no_speech_prob": 0.0027
+  },
+  {
+   "id": 142,
+   "start": 664.6,
+   "end": 667.54,
+   "text": " Terima kasih karena Anda sudah menyimak sampai selesai",
+   "temperature": 0.0,
+   "avg_logprob": -0.054,
+   "compression_ratio": 1.445,
+   "no_speech_prob": 0.0027
+  }
+ ]
+}

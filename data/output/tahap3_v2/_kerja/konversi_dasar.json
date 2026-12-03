@@ -1,0 +1,8 @@
+{
+ "nama": "dasar",
+ "model_id": "openai/whisper-large-v3",
+ "adapter": null,
+ "hf_keluaran": "data/output/tahap3_v2/model/hf_dasar",
+ "ct2_keluaran": "data/output/tahap3_v2/model/ct2_dasar",
+ "quantization": "float16"
+}

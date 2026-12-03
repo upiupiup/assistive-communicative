@@ -1,0 +1,6 @@
+﻿file_id,jalur_acuan,WER_dasar,WER_T3,CER_dasar,CER_T3,TTER_dasar,TTER_T3,selisih_WER,selisih_CER,selisih_TTER
+AOK-01,whisper,1.32,4.41,0.65,2.02,2.27,5.68,3.09,1.37,3.41
+APS-02,whisper,0.0,0.64,0.0,0.12,0.0,0.7,0.64,0.12,0.7
+JARNIR-05,wav2vec2,12.31,12.07,4.49,4.01,14.71,16.18,-0.24,-0.48,1.47
+RPL-02,wav2vec2,5.69,5.29,1.66,1.52,6.05,6.41,-0.4,-0.14,0.36
+agregat,,5.68,6.2,1.9,2.0,4.02,4.99,0.52,0.1,0.97

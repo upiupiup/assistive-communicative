@@ -1,0 +1,3269 @@
+{
+ "file_id": "JARNIR-05",
+ "konfigurasi": "T3",
+ "model": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\output\\tahap3_v2\\model\\ct2_t3",
+ "compute_type": "float16",
+ "parameter": {
+  "language": "id",
+  "task": "transcribe",
+  "beam_size": 5,
+  "temperature": [
+   0.0,
+   0.2,
+   0.4,
+   0.6,
+   0.8,
+   1.0
+  ],
+  "vad_filter": true,
+  "condition_on_previous_text": false,
+  "word_timestamps": false
+ },
+ "info": {
+  "duration": 882.0135,
+  "duration_after_vad": 869.344,
+  "language": "id"
+ },
+ "segmen": [
+  {
+   "id": 1,
+   "start": 0.62,
+   "end": 5.1,
+   "text": " Halo semuanya, jumpa lagi di channel Agus Mulyana, Ngopreknologi.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0883,
+   "compression_ratio": 1.601,
+   "no_speech_prob": 0.0111
+  },
+  {
+   "id": 2,
+   "start": 5.56,
+   "end": 9.96,
+   "text": " Semoga teman-teman semua dalam keadaan sehat dan selamat menjalankan ibadah puasa",
+   "temperature": 0.0,
+   "avg_logprob": -0.0883,
+   "compression_ratio": 1.601,
+   "no_speech_prob": 0.0111
+  },
+  {
+   "id": 3,
+   "start": 9.96,
+   "end": 12.6,
+   "text": " bagi teman-teman yang sedang melaksanakannya.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0883,
+   "compression_ratio": 1.601,
+   "no_speech_prob": 0.0111
+  },
+  {
+   "id": 4,
+   "start": 13.16,
+   "end": 18.46,
+   "text": " Oke, pada sharing session kali ini, izinkan saya diskusi dan sharing mengenai",
+   "temperature": 0.0,
+   "avg_logprob": -0.0883,
+   "compression_ratio": 1.601,
+   "no_speech_prob": 0.0111
+  },
+  {
+   "id": 5,
+   "start": 18.46,
+   "end": 21.08,
+   "text": " Embedded System, Wireless Sensor Network, dan IoT.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0883,
+   "compression_ratio": 1.601,
+   "no_speech_prob": 0.0111
+  },
+  {
+   "id": 6,
+   "start": 21.86,
+   "end": 24.42,
+   "text": " Tentu batasan di sini adalah berbicara secara umum,",
+   "temperature": 0.0,
+   "avg_logprob": -0.0883,
+   "compression_ratio": 1.601,
+   "no_speech_prob": 0.0111
+  },
+  {
+   "id": 7,
+   "start": 24.68,
+   "end": 28.4,
+   "text": " karena nanti kita bikin per segmen dan tetap untuk melanjutkan",
+   "temperature": 0.0,
+   "avg_logprob": -0.0883,
+   "compression_ratio": 1.601,
+   "no_speech_prob": 0.0111
+  },
+  {
+   "id": 8,
+   "start": 28.4,
+   "end": 30.34,
+   "text": " perlu apa istilahnya follow up",
+   "temperature": 0.0,
+   "avg_logprob": -0.1359,
+   "compression_ratio": 1.671,
+   "no_speech_prob": 0.0056
+  },
+  {
+   "id": 9,
+   "start": 30.34,
+   "end": 32.38,
+   "text": " perlu lanjutan yang tidak terbatas",
+   "temperature": 0.0,
+   "avg_logprob": -0.1359,
+   "compression_ratio": 1.671,
+   "no_speech_prob": 0.0056
+  },
+  {
+   "id": 10,
+   "start": 32.38,
+   "end": 34.42,
+   "text": " dengan presentasi pada video",
+   "temperature": 0.0,
+   "avg_logprob": -0.1359,
+   "compression_ratio": 1.671,
+   "no_speech_prob": 0.0056
+  },
+  {
+   "id": 11,
+   "start": 34.42,
+   "end": 35.0,
+   "text": " kali ini",
+   "temperature": 0.0,
+   "avg_logprob": -0.1359,
+   "compression_ratio": 1.671,
+   "no_speech_prob": 0.0056
+  },
+  {
+   "id": 12,
+   "start": 35.0,
+   "end": 37.9,
+   "text": " baik kita mulai dari",
+   "temperature": 0.0,
+   "avg_logprob": -0.1359,
+   "compression_ratio": 1.671,
+   "no_speech_prob": 0.0056
+  },
+  {
+   "id": 13,
+   "start": 37.9,
+   "end": 40.36,
+   "text": " overview nya kita bicara",
+   "temperature": 0.0,
+   "avg_logprob": -0.1359,
+   "compression_ratio": 1.671,
+   "no_speech_prob": 0.0056
+  },
+  {
+   "id": 14,
+   "start": 40.36,
+   "end": 42.18,
+   "text": " di tiga area yaitu immediate system",
+   "temperature": 0.0,
+   "avg_logprob": -0.1359,
+   "compression_ratio": 1.671,
+   "no_speech_prob": 0.0056
+  },
+  {
+   "id": 15,
+   "start": 42.18,
+   "end": 44.28,
+   "text": " WSN dan internet of things",
+   "temperature": 0.0,
+   "avg_logprob": -0.1359,
+   "compression_ratio": 1.671,
+   "no_speech_prob": 0.0056
+  },
+  {
+   "id": 16,
+   "start": 44.28,
+   "end": 46.6,
+   "text": " sebetulnya ini menjadi sebuah",
+   "temperature": 0.0,
+   "avg_logprob": -0.1359,
+   "compression_ratio": 1.671,
+   "no_speech_prob": 0.0056
+  },
+  {
+   "id": 17,
+   "start": 46.6,
+   "end": 48.18,
+   "text": " subsystem atau",
+   "temperature": 0.0,
+   "avg_logprob": -0.1359,
+   "compression_ratio": 1.671,
+   "no_speech_prob": 0.0056
+  },
+  {
+   "id": 18,
+   "start": 48.18,
+   "end": 49.66,
+   "text": " sistem kesatuan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1359,
+   "compression_ratio": 1.671,
+   "no_speech_prob": 0.0056
+  },
+  {
+   "id": 19,
+   "start": 49.66,
+   "end": 52.28,
+   "text": " yang nanti masing-masing punya bagian",
+   "temperature": 0.0,
+   "avg_logprob": -0.1359,
+   "compression_ratio": 1.671,
+   "no_speech_prob": 0.0056
+  },
+  {
+   "id": 20,
+   "start": 52.28,
+   "end": 54.62,
+   "text": " sehingga kalau kita turunkan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1359,
+   "compression_ratio": 1.671,
+   "no_speech_prob": 0.0056
+  },
+  {
+   "id": 21,
+   "start": 54.62,
+   "end": 56.64,
+   "text": " internet of things sebagai superset",
+   "temperature": 0.0,
+   "avg_logprob": -0.1359,
+   "compression_ratio": 1.671,
+   "no_speech_prob": 0.0056
+  },
+  {
+   "id": 22,
+   "start": 56.64,
+   "end": 74.2,
+   "text": " Atau semestanya nanti ada WSN, WSN itu jaringan wireless sensor yang bisa dia terkoneksi ke internet untuk kebutuhan ke internet of things ataupun hanya komunikasi di intranet menggunakan radio, BLE atau yang lain tanpa perlu ke internet.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0807,
+   "compression_ratio": 1.469,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 23,
+   "start": 74.2,
+   "end": 88.02,
+   "text": " Dan paling bawah tentu adalah bagian embedded system yang berkaitan dengan sensing untuk perceptual layer ataupun actuator untuk menggerakkan sesuatu berkaitan dengan kebutuhan di sistem, misalkan motor DC, motor servo, atau yang lain.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0851,
+   "compression_ratio": 1.709,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 24,
+   "start": 89.12,
+   "end": 101.42,
+   "text": " Oke, jadi kalau kita bicara di semestanya Internet of Things, di sebelah kiri ini sudah jelas ada area embedded system, ya perangkat yang terdiri dari controller, sensor, actuator, dan yang lainnya.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0851,
+   "compression_ratio": 1.709,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 25,
+   "start": 101.42,
+   "end": 106.38,
+   "text": " Ada juga yang dilengkapi dengan RTOS, Real Time Operating System",
+   "temperature": 0.0,
+   "avg_logprob": -0.0692,
+   "compression_ratio": 1.659,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 26,
+   "start": 106.38,
+   "end": 108.36,
+   "text": " Ataupun ada yang memang tanpa OS",
+   "temperature": 0.0,
+   "avg_logprob": -0.0692,
+   "compression_ratio": 1.659,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 27,
+   "start": 108.36,
+   "end": 113.2,
+   "text": " Nah teman-teman sekalian di area Internet of Things ini juga",
+   "temperature": 0.0,
+   "avg_logprob": -0.0692,
+   "compression_ratio": 1.659,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 28,
+   "start": 113.2,
+   "end": 115.26,
+   "text": " Kalau kita lihat ada kebutuhan di network",
+   "temperature": 0.0,
+   "avg_logprob": -0.0692,
+   "compression_ratio": 1.659,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 29,
+   "start": 115.26,
+   "end": 119.22,
+   "text": " Di network jelas ada pilihan komunikasi antar perangkat",
+   "temperature": 0.0,
+   "avg_logprob": -0.0692,
+   "compression_ratio": 1.659,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 30,
+   "start": 119.22,
+   "end": 121.44,
+   "text": " Lalu ada kebutuhan terkoneksi ke gateway",
+   "temperature": 0.0,
+   "avg_logprob": -0.0692,
+   "compression_ratio": 1.659,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 31,
+   "start": 121.44,
+   "end": 125.1,
+   "text": " Agar dia terhubung ke cloud lewat internet",
+   "temperature": 0.0,
+   "avg_logprob": -0.0692,
+   "compression_ratio": 1.659,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 32,
+   "start": 125.1,
+   "end": 128.42,
+   "text": " Dari situ akan terhubung ke aplikasi layanan di cloud",
+   "temperature": 0.0,
+   "avg_logprob": -0.0692,
+   "compression_ratio": 1.659,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 33,
+   "start": 128.42,
+   "end": 130.66,
+   "text": " Yang itu bervariasi bisa kita bikin sendiri",
+   "temperature": 0.0,
+   "avg_logprob": -0.0692,
+   "compression_ratio": 1.659,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 34,
+   "start": 130.66,
+   "end": 133.02,
+   "text": " Bisa juga menggunakan layanan yang sudah ada",
+   "temperature": 0.0,
+   "avg_logprob": -0.0891,
+   "compression_ratio": 1.895,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 35,
+   "start": 133.02,
+   "end": 134.78,
+   "text": " Yang sudah ada pun dibagi dua",
+   "temperature": 0.0,
+   "avg_logprob": -0.0891,
+   "compression_ratio": 1.895,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 36,
+   "start": 134.78,
+   "end": 135.56,
+   "text": " Ada yang free",
+   "temperature": 0.0,
+   "avg_logprob": -0.0891,
+   "compression_ratio": 1.895,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 37,
+   "start": 135.56,
+   "end": 137.76,
+   "text": " Ada yang sebagian free",
+   "temperature": 0.0,
+   "avg_logprob": -0.0891,
+   "compression_ratio": 1.895,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 38,
+   "start": 137.76,
+   "end": 139.88,
+   "text": " Ada yang memang harus berbayar",
+   "temperature": 0.0,
+   "avg_logprob": -0.0891,
+   "compression_ratio": 1.895,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 39,
+   "start": 139.88,
+   "end": 143.32,
+   "text": " Oke kita akan mulai dari embedded system",
+   "temperature": 0.0,
+   "avg_logprob": -0.0891,
+   "compression_ratio": 1.895,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 40,
+   "start": 143.32,
+   "end": 144.22,
+   "text": " Teman-teman sekalian",
+   "temperature": 0.0,
+   "avg_logprob": -0.0891,
+   "compression_ratio": 1.895,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 41,
+   "start": 144.22,
+   "end": 146.88,
+   "text": " Bayangkan teman-teman pada slide ini",
+   "temperature": 0.0,
+   "avg_logprob": -0.0891,
+   "compression_ratio": 1.895,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 42,
+   "start": 146.88,
+   "end": 147.98,
+   "text": " Apa itu embedded system",
+   "temperature": 0.0,
+   "avg_logprob": -0.0891,
+   "compression_ratio": 1.895,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 43,
+   "start": 147.98,
+   "end": 150.02,
+   "text": " Sebetulnya teman-teman kita keseharian",
+   "temperature": 0.0,
+   "avg_logprob": -0.0891,
+   "compression_ratio": 1.895,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 44,
+   "start": 150.02,
+   "end": 152.58,
+   "text": " Dominan menggunakan itu",
+   "temperature": 0.0,
+   "avg_logprob": -0.0891,
+   "compression_ratio": 1.895,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 45,
+   "start": 152.58,
+   "end": 154.12,
+   "text": " Hanya mungkin kita tidak sadari",
+   "temperature": 0.0,
+   "avg_logprob": -0.0891,
+   "compression_ratio": 1.895,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 46,
+   "start": 154.12,
+   "end": 156.98,
+   "text": " Smartphone itu bagian dari embedded system",
+   "temperature": 0.0,
+   "avg_logprob": -0.0891,
+   "compression_ratio": 1.895,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 47,
+   "start": 156.98,
+   "end": 158.82,
+   "text": " Kita ke ATM",
+   "temperature": 0.0,
+   "avg_logprob": -0.0891,
+   "compression_ratio": 1.895,
+   "no_speech_prob": 0.0018
+  },
+  {
+   "id": 48,
+   "start": 158.82,
+   "end": 165.4,
+   "text": " Kita ngambil uang atau transaksi yang lain itu bagian dari embedded system yang kita temukan",
+   "temperature": 0.0,
+   "avg_logprob": -0.0768,
+   "compression_ratio": 1.695,
+   "no_speech_prob": 0.0023
+  },
+  {
+   "id": 49,
+   "start": 165.4,
+   "end": 166.4,
+   "text": " Dan banyak yang lain",
+   "temperature": 0.0,
+   "avg_logprob": -0.0768,
+   "compression_ratio": 1.695,
+   "no_speech_prob": 0.0023
+  },
+  {
+   "id": 50,
+   "start": 166.4,
+   "end": 170.7,
+   "text": " Jadi embedded system adalah biasanya sebuah sistem dengan fungsi yang spesifik",
+   "temperature": 0.0,
+   "avg_logprob": -0.0768,
+   "compression_ratio": 1.695,
+   "no_speech_prob": 0.0023
+  },
+  {
+   "id": 51,
+   "start": 170.7,
+   "end": 173.68,
+   "text": " Atau masuk di special purpose computer",
+   "temperature": 0.0,
+   "avg_logprob": -0.0768,
+   "compression_ratio": 1.695,
+   "no_speech_prob": 0.0023
+  },
+  {
+   "id": 52,
+   "start": 173.68,
+   "end": 177.46,
+   "text": " Yang terdiri dari sensor, unit pemroses",
+   "temperature": 0.0,
+   "avg_logprob": -0.0768,
+   "compression_ratio": 1.695,
+   "no_speech_prob": 0.0023
+  },
+  {
+   "id": 53,
+   "start": 177.46,
+   "end": 180.56,
+   "text": " Dan kalau perlu ada actuator walaupun tidak selalu",
+   "temperature": 0.0,
+   "avg_logprob": -0.0768,
+   "compression_ratio": 1.695,
+   "no_speech_prob": 0.0023
+  },
+  {
+   "id": 54,
+   "start": 180.56,
+   "end": 186.72,
+   "text": " Dan dari sini ada dua output yang kalau ditarik datanya ada yang sifatnya di lokal",
+   "temperature": 0.0,
+   "avg_logprob": -0.0768,
+   "compression_ratio": 1.695,
+   "no_speech_prob": 0.0023
+  },
+  {
+   "id": 55,
+   "start": 186.72,
+   "end": 190.18,
+   "text": " Ataupun dia bisa keluar, artinya terhubung ke jaringan internet",
+   "temperature": 0.0,
+   "avg_logprob": -0.0703,
+   "compression_ratio": 1.763,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 56,
+   "start": 190.18,
+   "end": 195.6,
+   "text": " Nah, secara prinsip embedded system itu memiliki fungsi yang spesifik",
+   "temperature": 0.0,
+   "avg_logprob": -0.0703,
+   "compression_ratio": 1.763,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 57,
+   "start": 195.6,
+   "end": 198.8,
+   "text": " Tidak seperti general purpose computer",
+   "temperature": 0.0,
+   "avg_logprob": -0.0703,
+   "compression_ratio": 1.763,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 58,
+   "start": 198.8,
+   "end": 204.92,
+   "text": " Beberapa karakteristik di embedded system teman-teman bisa lihat di sini",
+   "temperature": 0.0,
+   "avg_logprob": -0.0703,
+   "compression_ratio": 1.763,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 59,
+   "start": 204.92,
+   "end": 209.0,
+   "text": " Jadi ada macam-macam mulai dari yang task spesifik yang tadi disampaikan",
+   "temperature": 0.0,
+   "avg_logprob": -0.0703,
+   "compression_ratio": 1.763,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 60,
+   "start": 209.0,
+   "end": 211.5,
+   "text": " Dia masuk ke pengerjaan tugas yang spesifik",
+   "temperature": 0.0,
+   "avg_logprob": -0.0703,
+   "compression_ratio": 1.763,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 61,
+   "start": 211.5,
+   "end": 214.1,
+   "text": " Lalu juga pengerjaannya dibatasi dengan waktu",
+   "temperature": 0.0,
+   "avg_logprob": -0.0703,
+   "compression_ratio": 1.763,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 62,
+   "start": 214.1,
+   "end": 217.18,
+   "text": " Jadi penekatannya lebih ke fungsi-fungsi yang berbatas waktu",
+   "temperature": 0.0,
+   "avg_logprob": -0.0703,
+   "compression_ratio": 1.763,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 63,
+   "start": 217.18,
+   "end": 218.72,
+   "text": " atau nanti kaitannya ke real time",
+   "temperature": 0.0,
+   "avg_logprob": -0.0701,
+   "compression_ratio": 1.855,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 64,
+   "start": 218.72,
+   "end": 221.86,
+   "text": " usernya terbatas dan lain-lain",
+   "temperature": 0.0,
+   "avg_logprob": -0.0701,
+   "compression_ratio": 1.855,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 65,
+   "start": 221.86,
+   "end": 223.9,
+   "text": " teman-teman bisa lihat karakteristik yang lainnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.0701,
+   "compression_ratio": 1.855,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 66,
+   "start": 223.9,
+   "end": 226.68,
+   "text": " yang menjadi indikator ini embedded system atau bukan",
+   "temperature": 0.0,
+   "avg_logprob": -0.0701,
+   "compression_ratio": 1.855,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 67,
+   "start": 226.68,
+   "end": 232.54,
+   "text": " nah seiring waktu di tren perkembangan kecerdasan buatan",
+   "temperature": 0.0,
+   "avg_logprob": -0.0701,
+   "compression_ratio": 1.855,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 68,
+   "start": 232.54,
+   "end": 234.32,
+   "text": " masuk ke machine learning dan deep learning",
+   "temperature": 0.0,
+   "avg_logprob": -0.0701,
+   "compression_ratio": 1.855,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 69,
+   "start": 234.32,
+   "end": 238.16,
+   "text": " tentu bagaimana kalau kita ingin mendeploy hasil training",
+   "temperature": 0.0,
+   "avg_logprob": -0.0701,
+   "compression_ratio": 1.855,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 70,
+   "start": 238.16,
+   "end": 240.82,
+   "text": " atau model kecerdasan buatan yang kita bikin",
+   "temperature": 0.0,
+   "avg_logprob": -0.0701,
+   "compression_ratio": 1.855,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 71,
+   "start": 240.82,
+   "end": 242.0,
+   "text": " anggaplah di machine learning",
+   "temperature": 0.0,
+   "avg_logprob": -0.0701,
+   "compression_ratio": 1.855,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 72,
+   "start": 242.0,
+   "end": 245.54,
+   "text": " pada perangkat tertanam atau embedded system",
+   "temperature": 0.0,
+   "avg_logprob": -0.0701,
+   "compression_ratio": 1.855,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 73,
+   "start": 245.54,
+   "end": 248.82,
+   "text": " Dulu mungkin belum begitu leluasa",
+   "temperature": 0.0,
+   "avg_logprob": -0.0991,
+   "compression_ratio": 1.691,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 74,
+   "start": 248.82,
+   "end": 251.14,
+   "text": " Tapi saya nyoba 2 tahun lalu",
+   "temperature": 0.0,
+   "avg_logprob": -0.0991,
+   "compression_ratio": 1.691,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 75,
+   "start": 251.14,
+   "end": 255.54,
+   "text": " Mulai menggunakan tools atau platform Edge Impulse",
+   "temperature": 0.0,
+   "avg_logprob": -0.0991,
+   "compression_ratio": 1.691,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 76,
+   "start": 255.54,
+   "end": 256.8,
+   "text": " Dan ini sangat membantu sekali",
+   "temperature": 0.0,
+   "avg_logprob": -0.0991,
+   "compression_ratio": 1.691,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 77,
+   "start": 256.8,
+   "end": 258.5,
+   "text": " Jadi kita men-training model",
+   "temperature": 0.0,
+   "avg_logprob": -0.0991,
+   "compression_ratio": 1.691,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 78,
+   "start": 258.5,
+   "end": 261.24,
+   "text": " Bisa menggunakan perangkat controller",
+   "temperature": 0.0,
+   "avg_logprob": -0.0991,
+   "compression_ratio": 1.691,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 79,
+   "start": 261.24,
+   "end": 262.3,
+   "text": " Bisa menggunakan handphone",
+   "temperature": 0.0,
+   "avg_logprob": -0.0991,
+   "compression_ratio": 1.691,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 80,
+   "start": 262.3,
+   "end": 264.38,
+   "text": " Untuk training pertama",
+   "temperature": 0.0,
+   "avg_logprob": -0.0991,
+   "compression_ratio": 1.691,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 81,
+   "start": 264.38,
+   "end": 266.82,
+   "text": " Setelah itu kita masukkan ruler engine-nya",
+   "temperature": 0.0,
+   "avg_logprob": -0.0991,
+   "compression_ratio": 1.691,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 82,
+   "start": 266.82,
+   "end": 268.76,
+   "text": " Setelah training data",
+   "temperature": 0.0,
+   "avg_logprob": -0.0991,
+   "compression_ratio": 1.691,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 83,
+   "start": 268.76,
+   "end": 270.6,
+   "text": " Kita compile jadi model",
+   "temperature": 0.0,
+   "avg_logprob": -0.0991,
+   "compression_ratio": 1.691,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 84,
+   "start": 270.6,
+   "end": 272.38,
+   "text": " Model di-export jadi library",
+   "temperature": 0.0,
+   "avg_logprob": -0.0991,
+   "compression_ratio": 1.691,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 85,
+   "start": 272.38,
+   "end": 274.14,
+   "text": " Nah library inilah yang kita gunakan",
+   "temperature": 0.0,
+   "avg_logprob": -0.0991,
+   "compression_ratio": 1.691,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 86,
+   "start": 274.14,
+   "end": 276.04,
+   "text": " Anggaplah untuk di Arduino",
+   "temperature": 0.0,
+   "avg_logprob": -0.1357,
+   "compression_ratio": 1.684,
+   "no_speech_prob": 0.0028
+  },
+  {
+   "id": 87,
+   "start": 276.04,
+   "end": 278.58,
+   "text": " Portenta",
+   "temperature": 0.0,
+   "avg_logprob": -0.1357,
+   "compression_ratio": 1.684,
+   "no_speech_prob": 0.0028
+  },
+  {
+   "id": 88,
+   "start": 278.58,
+   "end": 279.9,
+   "text": " Atau Arduino yang",
+   "temperature": 0.0,
+   "avg_logprob": -0.1357,
+   "compression_ratio": 1.684,
+   "no_speech_prob": 0.0028
+  },
+  {
+   "id": 89,
+   "start": 279.9,
+   "end": 281.44,
+   "text": " BLSense atau yang lain",
+   "temperature": 0.0,
+   "avg_logprob": -0.1357,
+   "compression_ratio": 1.684,
+   "no_speech_prob": 0.0028
+  },
+  {
+   "id": 90,
+   "start": 281.44,
+   "end": 283.98,
+   "text": " Tergantung supportnya ada nanti kalau teman-teman",
+   "temperature": 0.0,
+   "avg_logprob": -0.1357,
+   "compression_ratio": 1.684,
+   "no_speech_prob": 0.0028
+  },
+  {
+   "id": 91,
+   "start": 283.98,
+   "end": 285.78,
+   "text": " Bikin akun login dan mencoba sendiri",
+   "temperature": 0.0,
+   "avg_logprob": -0.1357,
+   "compression_ratio": 1.684,
+   "no_speech_prob": 0.0028
+  },
+  {
+   "id": 92,
+   "start": 285.78,
+   "end": 288.3,
+   "text": " Jadi bisakah kesimpulannya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1357,
+   "compression_ratio": 1.684,
+   "no_speech_prob": 0.0028
+  },
+  {
+   "id": 93,
+   "start": 288.3,
+   "end": 290.36,
+   "text": " MBD system gabung dengan machine learning",
+   "temperature": 0.0,
+   "avg_logprob": -0.1357,
+   "compression_ratio": 1.684,
+   "no_speech_prob": 0.0028
+  },
+  {
+   "id": 94,
+   "start": 290.36,
+   "end": 292.36,
+   "text": " Bisa dengan beberapa batasan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1357,
+   "compression_ratio": 1.684,
+   "no_speech_prob": 0.0028
+  },
+  {
+   "id": 95,
+   "start": 292.36,
+   "end": 294.4,
+   "text": " Yang memang apa istilahnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1357,
+   "compression_ratio": 1.684,
+   "no_speech_prob": 0.0028
+  },
+  {
+   "id": 96,
+   "start": 294.4,
+   "end": 296.14,
+   "text": " Tadi kembali ke fungsi yang spesifik",
+   "temperature": 0.0,
+   "avg_logprob": -0.1357,
+   "compression_ratio": 1.684,
+   "no_speech_prob": 0.0028
+  },
+  {
+   "id": 97,
+   "start": 296.14,
+   "end": 298.02,
+   "text": " Tapi ini sangat memungkinkan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1357,
+   "compression_ratio": 1.684,
+   "no_speech_prob": 0.0028
+  },
+  {
+   "id": 98,
+   "start": 298.02,
+   "end": 299.76,
+   "text": " Ya selain live dari yang sudah ada",
+   "temperature": 0.0,
+   "avg_logprob": -0.1357,
+   "compression_ratio": 1.684,
+   "no_speech_prob": 0.0028
+  },
+  {
+   "id": 99,
+   "start": 299.76,
+   "end": 301.14,
+   "text": " Misalkan Tini machine learning",
+   "temperature": 0.0,
+   "avg_logprob": -0.1357,
+   "compression_ratio": 1.684,
+   "no_speech_prob": 0.0028
+  },
+  {
+   "id": 100,
+   "start": 301.14,
+   "end": 304.06,
+   "text": " Tapi juga yang menurut saya powerpool bisa menggunakan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1357,
+   "compression_ratio": 1.684,
+   "no_speech_prob": 0.0028
+  },
+  {
+   "id": 101,
+   "start": 304.06,
+   "end": 305.64,
+   "text": " edge impulse",
+   "temperature": 0.0,
+   "avg_logprob": -0.1055,
+   "compression_ratio": 1.751,
+   "no_speech_prob": 0.0048
+  },
+  {
+   "id": 102,
+   "start": 305.64,
+   "end": 307.86,
+   "text": " oke kita masuk ke",
+   "temperature": 0.0,
+   "avg_logprob": -0.1055,
+   "compression_ratio": 1.751,
+   "no_speech_prob": 0.0048
+  },
+  {
+   "id": 103,
+   "start": 307.86,
+   "end": 309.66,
+   "text": " WSN, nah WSN",
+   "temperature": 0.0,
+   "avg_logprob": -0.1055,
+   "compression_ratio": 1.751,
+   "no_speech_prob": 0.0048
+  },
+  {
+   "id": 104,
+   "start": 309.66,
+   "end": 312.1,
+   "text": " kalau kita lihat di sebelah kiri, tadi disebutkan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1055,
+   "compression_ratio": 1.751,
+   "no_speech_prob": 0.0048
+  },
+  {
+   "id": 105,
+   "start": 312.1,
+   "end": 313.4,
+   "text": " supersetnya adalah IOT",
+   "temperature": 0.0,
+   "avg_logprob": -0.1055,
+   "compression_ratio": 1.751,
+   "no_speech_prob": 0.0048
+  },
+  {
+   "id": 106,
+   "start": 313.4,
+   "end": 316.04,
+   "text": " lalu ada himpunan bagiannya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1055,
+   "compression_ratio": 1.751,
+   "no_speech_prob": 0.0048
+  },
+  {
+   "id": 107,
+   "start": 316.04,
+   "end": 317.72,
+   "text": " atau subsetnya ada mesin to mesin",
+   "temperature": 0.0,
+   "avg_logprob": -0.1055,
+   "compression_ratio": 1.751,
+   "no_speech_prob": 0.0048
+  },
+  {
+   "id": 108,
+   "start": 317.72,
+   "end": 319.32,
+   "text": " dan juga wireless sensor network",
+   "temperature": 0.0,
+   "avg_logprob": -0.1055,
+   "compression_ratio": 1.751,
+   "no_speech_prob": 0.0048
+  },
+  {
+   "id": 109,
+   "start": 319.32,
+   "end": 322.02,
+   "text": " jadi wireless sensor network itu",
+   "temperature": 0.0,
+   "avg_logprob": -0.1055,
+   "compression_ratio": 1.751,
+   "no_speech_prob": 0.0048
+  },
+  {
+   "id": 110,
+   "start": 322.02,
+   "end": 323.64,
+   "text": " bayangkan kalau kita di rumah",
+   "temperature": 0.0,
+   "avg_logprob": -0.1055,
+   "compression_ratio": 1.751,
+   "no_speech_prob": 0.0048
+  },
+  {
+   "id": 111,
+   "start": 323.64,
+   "end": 325.7,
+   "text": " memasang beberapa titik",
+   "temperature": 0.0,
+   "avg_logprob": -0.1055,
+   "compression_ratio": 1.751,
+   "no_speech_prob": 0.0048
+  },
+  {
+   "id": 112,
+   "start": 325.7,
+   "end": 327.58,
+   "text": " sensor suhu kelembaban",
+   "temperature": 0.0,
+   "avg_logprob": -0.1055,
+   "compression_ratio": 1.751,
+   "no_speech_prob": 0.0048
+  },
+  {
+   "id": 113,
+   "start": 327.58,
+   "end": 329.56,
+   "text": " lalu dia terkoneksi, supaya memberitahu",
+   "temperature": 0.0,
+   "avg_logprob": -0.1055,
+   "compression_ratio": 1.751,
+   "no_speech_prob": 0.0048
+  },
+  {
+   "id": 114,
+   "start": 329.56,
+   "end": 331.78,
+   "text": " titik area panas itu di area mana",
+   "temperature": 0.0,
+   "avg_logprob": -0.1055,
+   "compression_ratio": 1.751,
+   "no_speech_prob": 0.0048
+  },
+  {
+   "id": 115,
+   "start": 331.78,
+   "end": 333.78,
+   "text": " dapur, ruang tengah, kamar",
+   "temperature": 0.0,
+   "avg_logprob": -0.1055,
+   "compression_ratio": 1.751,
+   "no_speech_prob": 0.0048
+  },
+  {
+   "id": 116,
+   "start": 333.78,
+   "end": 341.1,
+   "text": " tidur garasi ruang depan dan lain-lain tanpa perlu terhubung ke internet nah skema ini bisa kita",
+   "temperature": 0.0,
+   "avg_logprob": -0.0828,
+   "compression_ratio": 1.692,
+   "no_speech_prob": 0.0215
+  },
+  {
+   "id": 117,
+   "start": 341.1,
+   "end": 346.54,
+   "text": " gunakan untuk area-area tertentu yang tidak selalu membutuhkan koneksi data keluar atau menerima",
+   "temperature": 0.0,
+   "avg_logprob": -0.0828,
+   "compression_ratio": 1.692,
+   "no_speech_prob": 0.0215
+  },
+  {
+   "id": 118,
+   "start": 346.54,
+   "end": 353.1,
+   "text": " data dari luar namun ketika hasil WSN ini kita hubungkan ke gateway dan itu dikirim ke cloud",
+   "temperature": 0.0,
+   "avg_logprob": -0.0828,
+   "compression_ratio": 1.692,
+   "no_speech_prob": 0.0215
+  },
+  {
+   "id": 119,
+   "start": 353.1,
+   "end": 358.18,
+   "text": " artinya nanti ada pemrosesan di cloud atau sebaliknya kita sistem kita WSN ini menerima",
+   "temperature": 0.0,
+   "avg_logprob": -0.0828,
+   "compression_ratio": 1.692,
+   "no_speech_prob": 0.0215
+  },
+  {
+   "id": 120,
+   "start": 358.18,
+   "end": 360.42,
+   "text": " data dari cloud, maka itu sudah masuk ke bagiannya",
+   "temperature": 0.0,
+   "avg_logprob": -0.0956,
+   "compression_ratio": 1.807,
+   "no_speech_prob": 0.0202
+  },
+  {
+   "id": 121,
+   "start": 360.42,
+   "end": 361.54,
+   "text": " di internet of things",
+   "temperature": 0.0,
+   "avg_logprob": -0.0956,
+   "compression_ratio": 1.807,
+   "no_speech_prob": 0.0202
+  },
+  {
+   "id": 122,
+   "start": 361.54,
+   "end": 364.32,
+   "text": " jadi sebelah kanan itu ilustrasi",
+   "temperature": 0.0,
+   "avg_logprob": -0.0956,
+   "compression_ratio": 1.807,
+   "no_speech_prob": 0.0202
+  },
+  {
+   "id": 123,
+   "start": 364.32,
+   "end": 366.34,
+   "text": " yang lain, itu vsn bisa beberapa",
+   "temperature": 0.0,
+   "avg_logprob": -0.0956,
+   "compression_ratio": 1.807,
+   "no_speech_prob": 0.0202
+  },
+  {
+   "id": 124,
+   "start": 366.34,
+   "end": 368.3,
+   "text": " bagian, biasanya dia menggunakan skema",
+   "temperature": 0.0,
+   "avg_logprob": -0.0956,
+   "compression_ratio": 1.807,
+   "no_speech_prob": 0.0202
+  },
+  {
+   "id": 125,
+   "start": 368.3,
+   "end": 370.28,
+   "text": " multi hop, datanya dilewatkan",
+   "temperature": 0.0,
+   "avg_logprob": -0.0956,
+   "compression_ratio": 1.807,
+   "no_speech_prob": 0.0202
+  },
+  {
+   "id": 126,
+   "start": 370.28,
+   "end": 372.2,
+   "text": " lewat tetangganya, nitip kirim",
+   "temperature": 0.0,
+   "avg_logprob": -0.0956,
+   "compression_ratio": 1.807,
+   "no_speech_prob": 0.0202
+  },
+  {
+   "id": 127,
+   "start": 372.2,
+   "end": 374.6,
+   "text": " ke tetangga terdekat, nanti tetangganya",
+   "temperature": 0.0,
+   "avg_logprob": -0.0956,
+   "compression_ratio": 1.807,
+   "no_speech_prob": 0.0202
+  },
+  {
+   "id": 128,
+   "start": 374.6,
+   "end": 376.34,
+   "text": " melewatkan kembali sampai ketemu",
+   "temperature": 0.0,
+   "avg_logprob": -0.0956,
+   "compression_ratio": 1.807,
+   "no_speech_prob": 0.0202
+  },
+  {
+   "id": 129,
+   "start": 376.34,
+   "end": 377.78,
+   "text": " gateway, gateway baru ke cloud",
+   "temperature": 0.0,
+   "avg_logprob": -0.0956,
+   "compression_ratio": 1.807,
+   "no_speech_prob": 0.0202
+  },
+  {
+   "id": 130,
+   "start": 377.78,
+   "end": 379.94,
+   "text": " oke itu vsn",
+   "temperature": 0.0,
+   "avg_logprob": -0.0956,
+   "compression_ratio": 1.807,
+   "no_speech_prob": 0.0202
+  },
+  {
+   "id": 131,
+   "start": 379.94,
+   "end": 382.3,
+   "text": " teman-teman, dan tentunya berkaitan dengan",
+   "temperature": 0.0,
+   "avg_logprob": -0.0956,
+   "compression_ratio": 1.807,
+   "no_speech_prob": 0.0202
+  },
+  {
+   "id": 132,
+   "start": 382.3,
+   "end": 384.1,
+   "text": " network kita tidak akan jauh dari topologi",
+   "temperature": 0.0,
+   "avg_logprob": -0.0956,
+   "compression_ratio": 1.807,
+   "no_speech_prob": 0.0202
+  },
+  {
+   "id": 133,
+   "start": 384.1,
+   "end": 385.62,
+   "text": " ada macam-macam topologinya",
+   "temperature": 0.0,
+   "avg_logprob": -0.0956,
+   "compression_ratio": 1.807,
+   "no_speech_prob": 0.0202
+  },
+  {
+   "id": 134,
+   "start": 385.62,
+   "end": 389.3,
+   "text": " Tergantung yang disesuaikan kebutuhan di area penempatan",
+   "temperature": 0.0,
+   "avg_logprob": -0.0882,
+   "compression_ratio": 1.857,
+   "no_speech_prob": 0.0035
+  },
+  {
+   "id": 135,
+   "start": 389.3,
+   "end": 392.56,
+   "text": " Di area implementasi dengan beberapa batasan sistem di area itu",
+   "temperature": 0.0,
+   "avg_logprob": -0.0882,
+   "compression_ratio": 1.857,
+   "no_speech_prob": 0.0035
+  },
+  {
+   "id": 136,
+   "start": 392.56,
+   "end": 394.12,
+   "text": " Jadi bisa milih yang mana",
+   "temperature": 0.0,
+   "avg_logprob": -0.0882,
+   "compression_ratio": 1.857,
+   "no_speech_prob": 0.0035
+  },
+  {
+   "id": 137,
+   "start": 394.12,
+   "end": 396.88,
+   "text": " Tadi kalau pengen bisa multi hop ya jelas mesh",
+   "temperature": 0.0,
+   "avg_logprob": -0.0882,
+   "compression_ratio": 1.857,
+   "no_speech_prob": 0.0035
+  },
+  {
+   "id": 138,
+   "start": 396.88,
+   "end": 399.02,
+   "text": " Tapi mesh itu kompleksitasnya lumayan tinggi",
+   "temperature": 0.0,
+   "avg_logprob": -0.0882,
+   "compression_ratio": 1.857,
+   "no_speech_prob": 0.0035
+  },
+  {
+   "id": 139,
+   "start": 399.02,
+   "end": 401.02,
+   "text": " Artinya kebutuhan kalau full mesh",
+   "temperature": 0.0,
+   "avg_logprob": -0.0882,
+   "compression_ratio": 1.857,
+   "no_speech_prob": 0.0035
+  },
+  {
+   "id": 140,
+   "start": 401.02,
+   "end": 403.6,
+   "text": " Tapi kalau partial mesh lumayan setengahnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.0882,
+   "compression_ratio": 1.857,
+   "no_speech_prob": 0.0035
+  },
+  {
+   "id": 141,
+   "start": 403.6,
+   "end": 406.52,
+   "text": " Tapi kalau misalkan pengen agak cepat",
+   "temperature": 0.0,
+   "avg_logprob": -0.0882,
+   "compression_ratio": 1.857,
+   "no_speech_prob": 0.0035
+  },
+  {
+   "id": 142,
+   "start": 406.52,
+   "end": 411.02,
+   "text": " Ya bisa pakai star dengan kompleksitas yang bisa teman-teman perhatikan di gambar ini",
+   "temperature": 0.0,
+   "avg_logprob": -0.0882,
+   "compression_ratio": 1.857,
+   "no_speech_prob": 0.0035
+  },
+  {
+   "id": 143,
+   "start": 411.02,
+   "end": 413.48,
+   "text": " baiklah berikutnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1566,
+   "compression_ratio": 1.701,
+   "no_speech_prob": 0.0159
+  },
+  {
+   "id": 144,
+   "start": 413.48,
+   "end": 415.8,
+   "text": " apakah ada simulator dan ide sekaligus",
+   "temperature": 0.0,
+   "avg_logprob": -0.1566,
+   "compression_ratio": 1.701,
+   "no_speech_prob": 0.0159
+  },
+  {
+   "id": 145,
+   "start": 415.8,
+   "end": 417.8,
+   "text": " ada, jadi teman-teman bisa",
+   "temperature": 0.0,
+   "avg_logprob": -0.1566,
+   "compression_ratio": 1.701,
+   "no_speech_prob": 0.0159
+  },
+  {
+   "id": 146,
+   "start": 417.8,
+   "end": 419.62,
+   "text": " download namanya CapCarbon",
+   "temperature": 0.0,
+   "avg_logprob": -0.1566,
+   "compression_ratio": 1.701,
+   "no_speech_prob": 0.0159
+  },
+  {
+   "id": 147,
+   "start": 419.62,
+   "end": 421.84,
+   "text": " CapCarbon ini free, silahkan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1566,
+   "compression_ratio": 1.701,
+   "no_speech_prob": 0.0159
+  },
+  {
+   "id": 148,
+   "start": 421.84,
+   "end": 423.74,
+   "text": " di download, install, based on java",
+   "temperature": 0.0,
+   "avg_logprob": -0.1566,
+   "compression_ratio": 1.701,
+   "no_speech_prob": 0.0159
+  },
+  {
+   "id": 149,
+   "start": 423.74,
+   "end": 425.86,
+   "text": " nah apa keunggulannya, jadi ini",
+   "temperature": 0.0,
+   "avg_logprob": -0.1566,
+   "compression_ratio": 1.701,
+   "no_speech_prob": 0.0159
+  },
+  {
+   "id": 150,
+   "start": 425.86,
+   "end": 428.0,
+   "text": " bisa melakukan simulasi",
+   "temperature": 0.0,
+   "avg_logprob": -0.1566,
+   "compression_ratio": 1.701,
+   "no_speech_prob": 0.0159
+  },
+  {
+   "id": 151,
+   "start": 428.0,
+   "end": 429.82,
+   "text": " simulasi bagaimana",
+   "temperature": 0.0,
+   "avg_logprob": -0.1566,
+   "compression_ratio": 1.701,
+   "no_speech_prob": 0.0159
+  },
+  {
+   "id": 152,
+   "start": 429.82,
+   "end": 431.82,
+   "text": " kita merancang psn dan juga iot",
+   "temperature": 0.0,
+   "avg_logprob": -0.1566,
+   "compression_ratio": 1.701,
+   "no_speech_prob": 0.0159
+  },
+  {
+   "id": 153,
+   "start": 431.82,
+   "end": 433.88,
+   "text": " tetapi lebih dari sekedar itu",
+   "temperature": 0.0,
+   "avg_logprob": -0.1566,
+   "compression_ratio": 1.701,
+   "no_speech_prob": 0.0159
+  },
+  {
+   "id": 154,
+   "start": 433.88,
+   "end": 435.9,
+   "text": " ini dapat kita memprogram node-nya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1566,
+   "compression_ratio": 1.701,
+   "no_speech_prob": 0.0159
+  },
+  {
+   "id": 155,
+   "start": 435.9,
+   "end": 437.48,
+   "text": " secara dinamis menggunakan python",
+   "temperature": 0.0,
+   "avg_logprob": -0.1566,
+   "compression_ratio": 1.701,
+   "no_speech_prob": 0.0159
+  },
+  {
+   "id": 156,
+   "start": 437.48,
+   "end": 439.82,
+   "text": " atau bahasa bawaannya, saya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1566,
+   "compression_ratio": 1.701,
+   "no_speech_prob": 0.0159
+  },
+  {
+   "id": 157,
+   "start": 439.82,
+   "end": 451.0,
+   "text": " Biasanya menggunakan Python, nanti parameter komunikasi, cost komunikasi antar node, sampai kita dapat meng-combine antara yang virtual dengan yang real.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1663,
+   "compression_ratio": 1.587,
+   "no_speech_prob": 0.0032
+  },
+  {
+   "id": 158,
+   "start": 451.2,
+   "end": 452.92,
+   "text": " Ini nanti gaitanya ke digital twin.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1663,
+   "compression_ratio": 1.587,
+   "no_speech_prob": 0.0032
+  },
+  {
+   "id": 159,
+   "start": 453.7,
+   "end": 459.92,
+   "text": " Tapi yang lebih menarik dari sini adalah Capcarbon itu mampu meng-generate Arduino code compatible.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1663,
+   "compression_ratio": 1.587,
+   "no_speech_prob": 0.0032
+  },
+  {
+   "id": 160,
+   "start": 460.66,
+   "end": 467.1,
+   "text": " Jadi kalau teman-teman mau bikin kode Arduino tetapi ingin simulasikan dulu dengan bantuan GUI visualisasinya,",
+   "temperature": 0.0,
+   "avg_logprob": -0.1663,
+   "compression_ratio": 1.587,
+   "no_speech_prob": 0.0032
+  },
+  {
+   "id": 161,
+   "start": 467.1,
+   "end": 469.6,
+   "text": " maka bisa memilih cup carbon terlebih dahulu",
+   "temperature": 0.0,
+   "avg_logprob": -0.1397,
+   "compression_ratio": 1.712,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 162,
+   "start": 469.6,
+   "end": 471.66,
+   "text": " lalu nanti ada generate code",
+   "temperature": 0.0,
+   "avg_logprob": -0.1397,
+   "compression_ratio": 1.712,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 163,
+   "start": 471.66,
+   "end": 473.38,
+   "text": " untuk Arduino, nah ini",
+   "temperature": 0.0,
+   "avg_logprob": -0.1397,
+   "compression_ratio": 1.712,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 164,
+   "start": 473.38,
+   "end": 475.46,
+   "text": " lumayan menarik ya, jadi bisa",
+   "temperature": 0.0,
+   "avg_logprob": -0.1397,
+   "compression_ratio": 1.712,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 165,
+   "start": 475.46,
+   "end": 477.04,
+   "text": " membantu walaupun kalau kompleks",
+   "temperature": 0.0,
+   "avg_logprob": -0.1397,
+   "compression_ratio": 1.712,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 166,
+   "start": 477.04,
+   "end": 478.34,
+   "text": " cup carbon belum mampu",
+   "temperature": 0.0,
+   "avg_logprob": -0.1397,
+   "compression_ratio": 1.712,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 167,
+   "start": 478.34,
+   "end": 481.8,
+   "text": " oke terakhir di internet of things",
+   "temperature": 0.0,
+   "avg_logprob": -0.1397,
+   "compression_ratio": 1.712,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 168,
+   "start": 481.8,
+   "end": 483.34,
+   "text": " nah ini mungkin sesuatu yang sudah",
+   "temperature": 0.0,
+   "avg_logprob": -0.1397,
+   "compression_ratio": 1.712,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 169,
+   "start": 483.34,
+   "end": 484.84,
+   "text": " relatif tidak aneh teman-teman",
+   "temperature": 0.0,
+   "avg_logprob": -0.1397,
+   "compression_ratio": 1.712,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 170,
+   "start": 484.84,
+   "end": 487.44,
+   "text": " tapi kita bicara dari arsitektural",
+   "temperature": 0.0,
+   "avg_logprob": -0.1397,
+   "compression_ratio": 1.712,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 171,
+   "start": 487.44,
+   "end": 489.14,
+   "text": " nah internet of things itu",
+   "temperature": 0.0,
+   "avg_logprob": -0.1397,
+   "compression_ratio": 1.712,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 172,
+   "start": 489.14,
+   "end": 490.96,
+   "text": " bukan sekedar",
+   "temperature": 0.0,
+   "avg_logprob": -0.1397,
+   "compression_ratio": 1.712,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 173,
+   "start": 490.96,
+   "end": 493.52,
+   "text": " kirim ke internet, nerima data",
+   "temperature": 0.0,
+   "avg_logprob": -0.1397,
+   "compression_ratio": 1.712,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 174,
+   "start": 493.52,
+   "end": 495.22,
+   "text": " nyalain relay",
+   "temperature": 0.0,
+   "avg_logprob": -0.1397,
+   "compression_ratio": 1.712,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 175,
+   "start": 495.22,
+   "end": 497.4,
+   "text": " nanti relaynya dihubungkan ke beban induktif",
+   "temperature": 0.0,
+   "avg_logprob": -0.0972,
+   "compression_ratio": 1.736,
+   "no_speech_prob": 0.004
+  },
+  {
+   "id": 176,
+   "start": 497.4,
+   "end": 499.26,
+   "text": " anggap lampu, pompa, dan lain-lain",
+   "temperature": 0.0,
+   "avg_logprob": -0.0972,
+   "compression_ratio": 1.736,
+   "no_speech_prob": 0.004
+  },
+  {
+   "id": 177,
+   "start": 499.26,
+   "end": 501.38,
+   "text": " atau nyalain sesuatu",
+   "temperature": 0.0,
+   "avg_logprob": -0.0972,
+   "compression_ratio": 1.736,
+   "no_speech_prob": 0.004
+  },
+  {
+   "id": 178,
+   "start": 501.38,
+   "end": 503.6,
+   "text": " yang mungkin terlihat visual menarik lampu",
+   "temperature": 0.0,
+   "avg_logprob": -0.0972,
+   "compression_ratio": 1.736,
+   "no_speech_prob": 0.004
+  },
+  {
+   "id": 179,
+   "start": 503.6,
+   "end": 505.24,
+   "text": " ya, terus alarm",
+   "temperature": 0.0,
+   "avg_logprob": -0.0972,
+   "compression_ratio": 1.736,
+   "no_speech_prob": 0.004
+  },
+  {
+   "id": 180,
+   "start": 505.24,
+   "end": 507.5,
+   "text": " dan seterusnya, ya itu boleh secara aktual",
+   "temperature": 0.0,
+   "avg_logprob": -0.0972,
+   "compression_ratio": 1.736,
+   "no_speech_prob": 0.004
+  },
+  {
+   "id": 181,
+   "start": 507.5,
+   "end": 509.34,
+   "text": " tapi kita mulai dari sisi arsitektural",
+   "temperature": 0.0,
+   "avg_logprob": -0.0972,
+   "compression_ratio": 1.736,
+   "no_speech_prob": 0.004
+  },
+  {
+   "id": 182,
+   "start": 509.34,
+   "end": 511.52,
+   "text": " nah kenapa ini penting? karena berkaitan",
+   "temperature": 0.0,
+   "avg_logprob": -0.0972,
+   "compression_ratio": 1.736,
+   "no_speech_prob": 0.004
+  },
+  {
+   "id": 183,
+   "start": 511.52,
+   "end": 513.42,
+   "text": " dengan kebutuhan infrastruktur",
+   "temperature": 0.0,
+   "avg_logprob": -0.0972,
+   "compression_ratio": 1.736,
+   "no_speech_prob": 0.004
+  },
+  {
+   "id": 184,
+   "start": 513.42,
+   "end": 514.14,
+   "text": " pendukungnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.0972,
+   "compression_ratio": 1.736,
+   "no_speech_prob": 0.004
+  },
+  {
+   "id": 185,
+   "start": 514.14,
+   "end": 516.92,
+   "text": " kita bicara di perkotaan, maka",
+   "temperature": 0.0,
+   "avg_logprob": -0.0972,
+   "compression_ratio": 1.736,
+   "no_speech_prob": 0.004
+  },
+  {
+   "id": 186,
+   "start": 516.92,
+   "end": 519.26,
+   "text": " arsitektur dua tir aman, artinya apa?",
+   "temperature": 0.0,
+   "avg_logprob": -0.0972,
+   "compression_ratio": 1.736,
+   "no_speech_prob": 0.004
+  },
+  {
+   "id": 187,
+   "start": 519.38,
+   "end": 521.16,
+   "text": " kita didukung dengan koneksi",
+   "temperature": 0.0,
+   "avg_logprob": -0.0972,
+   "compression_ratio": 1.736,
+   "no_speech_prob": 0.004
+  },
+  {
+   "id": 188,
+   "start": 521.16,
+   "end": 523.44,
+   "text": " jangkauan internet yang relatif stabil dan merata",
+   "temperature": 0.0,
+   "avg_logprob": -0.0972,
+   "compression_ratio": 1.736,
+   "no_speech_prob": 0.004
+  },
+  {
+   "id": 189,
+   "start": 523.44,
+   "end": 525.92,
+   "text": " Mau tethering pun lumayan bagus lah ya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1311,
+   "compression_ratio": 1.66,
+   "no_speech_prob": 0.0174
+  },
+  {
+   "id": 190,
+   "start": 525.92,
+   "end": 528.16,
+   "text": " Jadi kalau kita punya perangkat",
+   "temperature": 0.0,
+   "avg_logprob": -0.1311,
+   "compression_ratio": 1.66,
+   "no_speech_prob": 0.0174
+  },
+  {
+   "id": 191,
+   "start": 528.16,
+   "end": 530.02,
+   "text": " Di level perangkat",
+   "temperature": 0.0,
+   "avg_logprob": -0.1311,
+   "compression_ratio": 1.66,
+   "no_speech_prob": 0.0174
+  },
+  {
+   "id": 192,
+   "start": 530.02,
+   "end": 531.08,
+   "text": " IOT nya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1311,
+   "compression_ratio": 1.66,
+   "no_speech_prob": 0.0174
+  },
+  {
+   "id": 193,
+   "start": 531.08,
+   "end": 534.26,
+   "text": " Kita nyantol ke wifi, kita tethering",
+   "temperature": 0.0,
+   "avg_logprob": -0.1311,
+   "compression_ratio": 1.66,
+   "no_speech_prob": 0.0174
+  },
+  {
+   "id": 194,
+   "start": 534.26,
+   "end": 535.54,
+   "text": " Pointing ke cloud",
+   "temperature": 0.0,
+   "avg_logprob": -0.1311,
+   "compression_ratio": 1.66,
+   "no_speech_prob": 0.0174
+  },
+  {
+   "id": 195,
+   "start": 535.54,
+   "end": 538.1,
+   "text": " Ya tadi kembali di awal, cloud nya bisa yang berbayar",
+   "temperature": 0.0,
+   "avg_logprob": -0.1311,
+   "compression_ratio": 1.66,
+   "no_speech_prob": 0.0174
+  },
+  {
+   "id": 196,
+   "start": 538.1,
+   "end": 539.36,
+   "text": " Yang free ya, itu lain cerita",
+   "temperature": 0.0,
+   "avg_logprob": -0.1311,
+   "compression_ratio": 1.66,
+   "no_speech_prob": 0.0174
+  },
+  {
+   "id": 197,
+   "start": 539.36,
+   "end": 541.44,
+   "text": " Tapi dengan skema 2 tier di area",
+   "temperature": 0.0,
+   "avg_logprob": -0.1311,
+   "compression_ratio": 1.66,
+   "no_speech_prob": 0.0174
+  },
+  {
+   "id": 198,
+   "start": 541.44,
+   "end": 543.92,
+   "text": " Urban itu relatif bagus, tapi kalau kita",
+   "temperature": 0.0,
+   "avg_logprob": -0.1311,
+   "compression_ratio": 1.66,
+   "no_speech_prob": 0.0174
+  },
+  {
+   "id": 199,
+   "start": 543.92,
+   "end": 545.36,
+   "text": " Geser ke rural, anggaplah",
+   "temperature": 0.0,
+   "avg_logprob": -0.1311,
+   "compression_ratio": 1.66,
+   "no_speech_prob": 0.0174
+  },
+  {
+   "id": 200,
+   "start": 545.36,
+   "end": 547.78,
+   "text": " Ke pinggiran Bandung Selatan gitu ya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1311,
+   "compression_ratio": 1.66,
+   "no_speech_prob": 0.0174
+  },
+  {
+   "id": 201,
+   "start": 547.78,
+   "end": 549.4,
+   "text": " Atau Sumedang Utara",
+   "temperature": 0.0,
+   "avg_logprob": -0.1311,
+   "compression_ratio": 1.66,
+   "no_speech_prob": 0.0174
+  },
+  {
+   "id": 202,
+   "start": 549.4,
+   "end": 551.48,
+   "text": " Atau Bandung Utara gitu ya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1311,
+   "compression_ratio": 1.66,
+   "no_speech_prob": 0.0174
+  },
+  {
+   "id": 203,
+   "start": 551.48,
+   "end": 553.22,
+   "text": " kalau di area Bandung, itu lumayan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1166,
+   "compression_ratio": 1.716,
+   "no_speech_prob": 0.0024
+  },
+  {
+   "id": 204,
+   "start": 553.22,
+   "end": 555.32,
+   "text": " gak semua area itu memiliki",
+   "temperature": 0.0,
+   "avg_logprob": -0.1166,
+   "compression_ratio": 1.716,
+   "no_speech_prob": 0.0024
+  },
+  {
+   "id": 205,
+   "start": 555.32,
+   "end": 557.04,
+   "text": " apa istilahnya, jangkauan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1166,
+   "compression_ratio": 1.716,
+   "no_speech_prob": 0.0024
+  },
+  {
+   "id": 206,
+   "start": 557.04,
+   "end": 559.28,
+   "text": " koneksi internet yang merata dan stabil",
+   "temperature": 0.0,
+   "avg_logprob": -0.1166,
+   "compression_ratio": 1.716,
+   "no_speech_prob": 0.0024
+  },
+  {
+   "id": 207,
+   "start": 559.28,
+   "end": 561.46,
+   "text": " maka bisa menggunakan 3 tier",
+   "temperature": 0.0,
+   "avg_logprob": -0.1166,
+   "compression_ratio": 1.716,
+   "no_speech_prob": 0.0024
+  },
+  {
+   "id": 208,
+   "start": 561.46,
+   "end": 563.44,
+   "text": " nah disini perlunya edge computing",
+   "temperature": 0.0,
+   "avg_logprob": -0.1166,
+   "compression_ratio": 1.716,
+   "no_speech_prob": 0.0024
+  },
+  {
+   "id": 209,
+   "start": 563.44,
+   "end": 565.72,
+   "text": " edge computing itu paradigma komputasi",
+   "temperature": 0.0,
+   "avg_logprob": -0.1166,
+   "compression_ratio": 1.716,
+   "no_speech_prob": 0.0024
+  },
+  {
+   "id": 210,
+   "start": 565.72,
+   "end": 566.72,
+   "text": " dengan menggeser",
+   "temperature": 0.0,
+   "avg_logprob": -0.1166,
+   "compression_ratio": 1.716,
+   "no_speech_prob": 0.0024
+  },
+  {
+   "id": 211,
+   "start": 566.72,
+   "end": 568.96,
+   "text": " skema cloud computing",
+   "temperature": 0.0,
+   "avg_logprob": -0.1166,
+   "compression_ratio": 1.716,
+   "no_speech_prob": 0.0024
+  },
+  {
+   "id": 212,
+   "start": 568.96,
+   "end": 570.98,
+   "text": " didekatkan ke sumber data",
+   "temperature": 0.0,
+   "avg_logprob": -0.1166,
+   "compression_ratio": 1.716,
+   "no_speech_prob": 0.0024
+  },
+  {
+   "id": 213,
+   "start": 570.98,
+   "end": 573.12,
+   "text": " dengan tujuan mereduksi latensi",
+   "temperature": 0.0,
+   "avg_logprob": -0.1166,
+   "compression_ratio": 1.716,
+   "no_speech_prob": 0.0024
+  },
+  {
+   "id": 214,
+   "start": 573.12,
+   "end": 574.36,
+   "text": " meningkatkan throughput",
+   "temperature": 0.0,
+   "avg_logprob": -0.1166,
+   "compression_ratio": 1.716,
+   "no_speech_prob": 0.0024
+  },
+  {
+   "id": 215,
+   "start": 574.36,
+   "end": 577.04,
+   "text": " terus menjaga keamanan data",
+   "temperature": 0.0,
+   "avg_logprob": -0.1166,
+   "compression_ratio": 1.716,
+   "no_speech_prob": 0.0024
+  },
+  {
+   "id": 216,
+   "start": 577.04,
+   "end": 579.36,
+   "text": " karena data gak lama di jaringan dan macem-macem",
+   "temperature": 0.0,
+   "avg_logprob": -0.1166,
+   "compression_ratio": 1.716,
+   "no_speech_prob": 0.0024
+  },
+  {
+   "id": 217,
+   "start": 579.36,
+   "end": 583.48,
+   "text": " Nah, artinya ini ada satu area komputasi sendiri ya, tetapi nanti ada plus minusnya.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0952,
+   "compression_ratio": 1.747,
+   "no_speech_prob": 0.0001
+  },
+  {
+   "id": 218,
+   "start": 584.34,
+   "end": 589.3,
+   "text": " Nah, dan terakhir, kalau kita ingin membangun infrastruktur yang lebih tertib dalam tanda petik ya,",
+   "temperature": 0.0,
+   "avg_logprob": -0.0952,
+   "compression_ratio": 1.747,
+   "no_speech_prob": 0.0001
+  },
+  {
+   "id": 219,
+   "start": 589.3,
+   "end": 594.14,
+   "text": " supaya ketika skalabilitasnya bertambah besar, maka kita membangun 4 tier.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0952,
+   "compression_ratio": 1.747,
+   "no_speech_prob": 0.0001
+  },
+  {
+   "id": 220,
+   "start": 594.38,
+   "end": 600.18,
+   "text": " Dari mulai internet opting, layer paling bawah, naik ke edge computing, naik ke fog computing, baru ke cloud.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0952,
+   "compression_ratio": 1.747,
+   "no_speech_prob": 0.0001
+  },
+  {
+   "id": 221,
+   "start": 600.72,
+   "end": 607.34,
+   "text": " Nah, pilihan ini tergantung tadi, ada batasan sistem, lingkungan, dan juga kebutuhan pengembangan skenario bisnis ya,",
+   "temperature": 0.0,
+   "avg_logprob": -0.0952,
+   "compression_ratio": 1.747,
+   "no_speech_prob": 0.0001
+  },
+  {
+   "id": 222,
+   "start": 607.5,
+   "end": 608.88,
+   "text": " kalau dikalikan ke bisnisnya.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0952,
+   "compression_ratio": 1.747,
+   "no_speech_prob": 0.0001
+  },
+  {
+   "id": 223,
+   "start": 609.36,
+   "end": 612.18,
+   "text": " oke internet opting framework untuk apa sih",
+   "temperature": 0.0,
+   "avg_logprob": -0.1471,
+   "compression_ratio": 1.943,
+   "no_speech_prob": 0.0185
+  },
+  {
+   "id": 224,
+   "start": 612.18,
+   "end": 613.98,
+   "text": " jadi kalau kita bicara di programming",
+   "temperature": 0.0,
+   "avg_logprob": -0.1471,
+   "compression_ratio": 1.943,
+   "no_speech_prob": 0.0185
+  },
+  {
+   "id": 225,
+   "start": 613.98,
+   "end": 615.5,
+   "text": " teman-teman menggunakan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1471,
+   "compression_ratio": 1.943,
+   "no_speech_prob": 0.0185
+  },
+  {
+   "id": 226,
+   "start": 615.5,
+   "end": 617.86,
+   "text": " pemrograman di web, desktop",
+   "temperature": 0.0,
+   "avg_logprob": -0.1471,
+   "compression_ratio": 1.943,
+   "no_speech_prob": 0.0185
+  },
+  {
+   "id": 227,
+   "start": 617.86,
+   "end": 620.32,
+   "text": " mobile, bahkan di embedded system",
+   "temperature": 0.0,
+   "avg_logprob": -0.1471,
+   "compression_ratio": 1.943,
+   "no_speech_prob": 0.0185
+  },
+  {
+   "id": 228,
+   "start": 620.32,
+   "end": 622.0,
+   "text": " kita menggunakan framework",
+   "temperature": 0.0,
+   "avg_logprob": -0.1471,
+   "compression_ratio": 1.943,
+   "no_speech_prob": 0.0185
+  },
+  {
+   "id": 229,
+   "start": 622.0,
+   "end": 623.86,
+   "text": " arduino itu kita luruskan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1471,
+   "compression_ratio": 1.943,
+   "no_speech_prob": 0.0185
+  },
+  {
+   "id": 230,
+   "start": 623.86,
+   "end": 625.88,
+   "text": " itu bukan bahasa pemrograman, tapi framework",
+   "temperature": 0.0,
+   "avg_logprob": -0.1471,
+   "compression_ratio": 1.943,
+   "no_speech_prob": 0.0185
+  },
+  {
+   "id": 231,
+   "start": 625.88,
+   "end": 627.82,
+   "text": " untuk embedded system, ataupun iot",
+   "temperature": 0.0,
+   "avg_logprob": -0.1471,
+   "compression_ratio": 1.943,
+   "no_speech_prob": 0.0185
+  },
+  {
+   "id": 232,
+   "start": 627.82,
+   "end": 630.24,
+   "text": " sebagian ya, nah bahasa pemrogramannya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1471,
+   "compression_ratio": 1.943,
+   "no_speech_prob": 0.0185
+  },
+  {
+   "id": 233,
+   "start": 630.24,
+   "end": 631.4,
+   "text": " c++",
+   "temperature": 0.0,
+   "avg_logprob": -0.1471,
+   "compression_ratio": 1.943,
+   "no_speech_prob": 0.0185
+  },
+  {
+   "id": 234,
+   "start": 631.4,
+   "end": 633.78,
+   "text": " nah begitu pun kalau kita di web misalkan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1471,
+   "compression_ratio": 1.943,
+   "no_speech_prob": 0.0185
+  },
+  {
+   "id": 235,
+   "start": 633.78,
+   "end": 635.7,
+   "text": " pakai larafel ya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1471,
+   "compression_ratio": 1.943,
+   "no_speech_prob": 0.0185
+  },
+  {
+   "id": 236,
+   "start": 635.7,
+   "end": 637.94,
+   "text": " pakai yid atau yang lain, ya kita di desktop",
+   "temperature": 0.0,
+   "avg_logprob": -0.1471,
+   "compression_ratio": 1.943,
+   "no_speech_prob": 0.0185
+  },
+  {
+   "id": 237,
+   "start": 637.94,
+   "end": 638.96,
+   "text": " Misalkan pakai .NET",
+   "temperature": 0.0,
+   "avg_logprob": -0.1198,
+   "compression_ratio": 1.701,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 238,
+   "start": 638.96,
+   "end": 641.44,
+   "text": " Kalau di mobile misalkan pakai Flutter",
+   "temperature": 0.0,
+   "avg_logprob": -0.1198,
+   "compression_ratio": 1.701,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 239,
+   "start": 641.44,
+   "end": 644.08,
+   "text": " Dan yang lain-lain ya teman-teman banyak",
+   "temperature": 0.0,
+   "avg_logprob": -0.1198,
+   "compression_ratio": 1.701,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 240,
+   "start": 644.08,
+   "end": 646.72,
+   "text": " Nah di internet opting sendiri banyak",
+   "temperature": 0.0,
+   "avg_logprob": -0.1198,
+   "compression_ratio": 1.701,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 241,
+   "start": 646.72,
+   "end": 648.48,
+   "text": " Jadi posisi framework itu untuk apa sih?",
+   "temperature": 0.0,
+   "avg_logprob": -0.1198,
+   "compression_ratio": 1.701,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 242,
+   "start": 648.62,
+   "end": 650.86,
+   "text": " Sebetulnya lebih memudahkan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1198,
+   "compression_ratio": 1.701,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 243,
+   "start": 650.86,
+   "end": 652.46,
+   "text": " Dalam tanah petik memudahkan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1198,
+   "compression_ratio": 1.701,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 244,
+   "start": 652.46,
+   "end": 654.88,
+   "text": " Ketika kita membangun sebuah sistem",
+   "temperature": 0.0,
+   "avg_logprob": -0.1198,
+   "compression_ratio": 1.701,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 245,
+   "start": 654.88,
+   "end": 657.84,
+   "text": " Yang nantinya bisa dikembangkan dengan leluasa",
+   "temperature": 0.0,
+   "avg_logprob": -0.1198,
+   "compression_ratio": 1.701,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 246,
+   "start": 657.84,
+   "end": 659.74,
+   "text": " Dalam artian kalau nambah perangkat",
+   "temperature": 0.0,
+   "avg_logprob": -0.1198,
+   "compression_ratio": 1.701,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 247,
+   "start": 659.74,
+   "end": 662.38,
+   "text": " Nambah konten, interkoneksinya banyak",
+   "temperature": 0.0,
+   "avg_logprob": -0.1198,
+   "compression_ratio": 1.701,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 248,
+   "start": 662.38,
+   "end": 664.5,
+   "text": " Itu tidak harus bongkar lagi dari awal",
+   "temperature": 0.0,
+   "avg_logprob": -0.1198,
+   "compression_ratio": 1.701,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 249,
+   "start": 664.5,
+   "end": 665.7,
+   "text": " Nah dengan framework ini",
+   "temperature": 0.0,
+   "avg_logprob": -0.1198,
+   "compression_ratio": 1.701,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 250,
+   "start": 665.7,
+   "end": 669.66,
+   "text": " Manajemen perangkat, manajemen hubungan antar perangkat",
+   "temperature": 0.0,
+   "avg_logprob": -0.096,
+   "compression_ratio": 1.677,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 251,
+   "start": 669.66,
+   "end": 672.0,
+   "text": " Manajemen data yang masuk",
+   "temperature": 0.0,
+   "avg_logprob": -0.096,
+   "compression_ratio": 1.677,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 252,
+   "start": 672.0,
+   "end": 674.84,
+   "text": " Bisa lewat skema publish, subscribe dan macam-macam",
+   "temperature": 0.0,
+   "avg_logprob": -0.096,
+   "compression_ratio": 1.677,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 253,
+   "start": 674.84,
+   "end": 676.52,
+   "text": " Sudah dipasilitasi gitu",
+   "temperature": 0.0,
+   "avg_logprob": -0.096,
+   "compression_ratio": 1.677,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 254,
+   "start": 676.52,
+   "end": 680.66,
+   "text": " Nah itu yang memudahkan developer bisa mengembangkan sistemnya lebih banyak",
+   "temperature": 0.0,
+   "avg_logprob": -0.096,
+   "compression_ratio": 1.677,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 255,
+   "start": 680.66,
+   "end": 683.1,
+   "text": " Dan concern ke fungsional atau ke fitur",
+   "temperature": 0.0,
+   "avg_logprob": -0.096,
+   "compression_ratio": 1.677,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 256,
+   "start": 683.1,
+   "end": 684.82,
+   "text": " Atau ke keunggulan sistemnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.096,
+   "compression_ratio": 1.677,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 257,
+   "start": 684.82,
+   "end": 687.1,
+   "text": " Jadi bukan ngoprek sesuatu yang punah mental kembali",
+   "temperature": 0.0,
+   "avg_logprob": -0.096,
+   "compression_ratio": 1.677,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 258,
+   "start": 687.1,
+   "end": 688.94,
+   "text": " Itu tujuannya framework ya",
+   "temperature": 0.0,
+   "avg_logprob": -0.096,
+   "compression_ratio": 1.677,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 259,
+   "start": 688.94,
+   "end": 690.84,
+   "text": " Dan ini sebagian besar sudah banyak",
+   "temperature": 0.0,
+   "avg_logprob": -0.096,
+   "compression_ratio": 1.677,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 260,
+   "start": 690.84,
+   "end": 692.04,
+   "text": " Teman-teman bisa lihat disini",
+   "temperature": 0.0,
+   "avg_logprob": -0.096,
+   "compression_ratio": 1.677,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 261,
+   "start": 692.04,
+   "end": 694.22,
+   "text": " Yang paling umum untuk pemula",
+   "temperature": 0.0,
+   "avg_logprob": -0.096,
+   "compression_ratio": 1.677,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 262,
+   "start": 694.22,
+   "end": 695.98,
+   "text": " mohon maaf biasanya menggunakan thingspeak",
+   "temperature": 0.0,
+   "avg_logprob": -0.1169,
+   "compression_ratio": 1.881,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 263,
+   "start": 695.98,
+   "end": 698.6,
+   "text": " walaupun kalau versi menengah keatasnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1169,
+   "compression_ratio": 1.881,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 264,
+   "start": 698.6,
+   "end": 700.24,
+   "text": " bisa combine dengan matlab bawaannya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1169,
+   "compression_ratio": 1.881,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 265,
+   "start": 700.24,
+   "end": 701.76,
+   "text": " itu juga sudah cukup bagus",
+   "temperature": 0.0,
+   "avg_logprob": -0.1169,
+   "compression_ratio": 1.881,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 266,
+   "start": 701.76,
+   "end": 703.24,
+   "text": " ya oke",
+   "temperature": 0.0,
+   "avg_logprob": -0.1169,
+   "compression_ratio": 1.881,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 267,
+   "start": 703.24,
+   "end": 706.1,
+   "text": " nah selain itu yang pernah",
+   "temperature": 0.0,
+   "avg_logprob": -0.1169,
+   "compression_ratio": 1.881,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 268,
+   "start": 706.1,
+   "end": 707.92,
+   "text": " saya gunakan dan rekomendasikan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1169,
+   "compression_ratio": 1.881,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 269,
+   "start": 707.92,
+   "end": 709.16,
+   "text": " dalam menggunakan thingsboard",
+   "temperature": 0.0,
+   "avg_logprob": -0.1169,
+   "compression_ratio": 1.881,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 270,
+   "start": 709.16,
+   "end": 711.8,
+   "text": " ini pun bagus teman-teman jadi di thingsboard ini",
+   "temperature": 0.0,
+   "avg_logprob": -0.1169,
+   "compression_ratio": 1.881,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 271,
+   "start": 711.8,
+   "end": 713.98,
+   "text": " juga apa yang menjadi keunggulannya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1169,
+   "compression_ratio": 1.881,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 272,
+   "start": 713.98,
+   "end": 715.7,
+   "text": " disini tuh sudah disiain",
+   "temperature": 0.0,
+   "avg_logprob": -0.1169,
+   "compression_ratio": 1.881,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 273,
+   "start": 715.7,
+   "end": 717.6,
+   "text": " templating gitu jadi kalau kita login",
+   "temperature": 0.0,
+   "avg_logprob": -0.1169,
+   "compression_ratio": 1.881,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 274,
+   "start": 717.6,
+   "end": 719.98,
+   "text": " sudah dikasih opsi kamu mau bikin apa sih",
+   "temperature": 0.0,
+   "avg_logprob": -0.1169,
+   "compression_ratio": 1.881,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 275,
+   "start": 719.98,
+   "end": 722.0,
+   "text": " sistem smart energy smart farming",
+   "temperature": 0.0,
+   "avg_logprob": -0.1169,
+   "compression_ratio": 1.881,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 276,
+   "start": 722.0,
+   "end": 723.36,
+   "text": " atau yang lain sehingga",
+   "temperature": 0.0,
+   "avg_logprob": -0.1169,
+   "compression_ratio": 1.881,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 277,
+   "start": 723.36,
+   "end": 725.36,
+   "text": " default template untuk UI-nya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1113,
+   "compression_ratio": 1.72,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 278,
+   "start": 725.36,
+   "end": 727.64,
+   "text": " termasuk manajemen perangkat",
+   "temperature": 0.0,
+   "avg_logprob": -0.1113,
+   "compression_ratio": 1.72,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 279,
+   "start": 727.64,
+   "end": 729.52,
+   "text": " dan datanya sudah dipasilitasi dan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1113,
+   "compression_ratio": 1.72,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 280,
+   "start": 729.52,
+   "end": 731.64,
+   "text": " didekatkan sedekat mungkin dengan kebutuhan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1113,
+   "compression_ratio": 1.72,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 281,
+   "start": 731.64,
+   "end": 733.5,
+   "text": " di area proses",
+   "temperature": 0.0,
+   "avg_logprob": -0.1113,
+   "compression_ratio": 1.72,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 282,
+   "start": 733.5,
+   "end": 735.8,
+   "text": " bisnis tersebut, misalkan kalau smart metering",
+   "temperature": 0.0,
+   "avg_logprob": -0.1113,
+   "compression_ratio": 1.72,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 283,
+   "start": 735.8,
+   "end": 737.72,
+   "text": " ya urusan pencatatan meter",
+   "temperature": 0.0,
+   "avg_logprob": -0.1113,
+   "compression_ratio": 1.72,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 284,
+   "start": 737.72,
+   "end": 739.92,
+   "text": " pengukuran dan telemetri dan seterusnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1113,
+   "compression_ratio": 1.72,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 285,
+   "start": 739.92,
+   "end": 741.44,
+   "text": " nah ini yang",
+   "temperature": 0.0,
+   "avg_logprob": -0.1113,
+   "compression_ratio": 1.72,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 286,
+   "start": 741.44,
+   "end": 743.68,
+   "text": " bagian aktual bagaimana",
+   "temperature": 0.0,
+   "avg_logprob": -0.1113,
+   "compression_ratio": 1.72,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 287,
+   "start": 743.68,
+   "end": 745.04,
+   "text": " kalau kita menggunakan framework",
+   "temperature": 0.0,
+   "avg_logprob": -0.1113,
+   "compression_ratio": 1.72,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 288,
+   "start": 745.04,
+   "end": 747.68,
+   "text": " tadi kembali ada yang free, ada yang setengah free",
+   "temperature": 0.0,
+   "avg_logprob": -0.1113,
+   "compression_ratio": 1.72,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 289,
+   "start": 747.68,
+   "end": 749.84,
+   "text": " ada yang berbayar, silakan teman-teman",
+   "temperature": 0.0,
+   "avg_logprob": -0.1113,
+   "compression_ratio": 1.72,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 290,
+   "start": 749.84,
+   "end": 750.76,
+   "text": " mencoba sendiri",
+   "temperature": 0.0,
+   "avg_logprob": -0.1113,
+   "compression_ratio": 1.72,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 291,
+   "start": 750.76,
+   "end": 754.32,
+   "text": " baik, apa implementasi di area pertanian",
+   "temperature": 0.0,
+   "avg_logprob": -0.1432,
+   "compression_ratio": 1.636,
+   "no_speech_prob": 0.0259
+  },
+  {
+   "id": 292,
+   "start": 754.32,
+   "end": 758.1,
+   "text": " tren pertanian di area industri 4.0 itu sangat",
+   "temperature": 0.0,
+   "avg_logprob": -0.1432,
+   "compression_ratio": 1.636,
+   "no_speech_prob": 0.0259
+  },
+  {
+   "id": 293,
+   "start": 758.1,
+   "end": 761.32,
+   "text": " apa ya, sangat menarik gitu untuk kita bicarakan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1432,
+   "compression_ratio": 1.636,
+   "no_speech_prob": 0.0259
+  },
+  {
+   "id": 294,
+   "start": 761.32,
+   "end": 765.32,
+   "text": " karena dominan IOT, cyber physical system",
+   "temperature": 0.0,
+   "avg_logprob": -0.1432,
+   "compression_ratio": 1.636,
+   "no_speech_prob": 0.0259
+  },
+  {
+   "id": 295,
+   "start": 765.32,
+   "end": 767.1,
+   "text": " terus digital twin dan macam-macam",
+   "temperature": 0.0,
+   "avg_logprob": -0.1432,
+   "compression_ratio": 1.636,
+   "no_speech_prob": 0.0259
+  },
+  {
+   "id": 296,
+   "start": 767.1,
+   "end": 769.34,
+   "text": " sampai ke machine learning itu punya peran penting disini",
+   "temperature": 0.0,
+   "avg_logprob": -0.1432,
+   "compression_ratio": 1.636,
+   "no_speech_prob": 0.0259
+  },
+  {
+   "id": 297,
+   "start": 769.34,
+   "end": 771.32,
+   "text": " mungkin robotik juga masuk ya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1432,
+   "compression_ratio": 1.636,
+   "no_speech_prob": 0.0259
+  },
+  {
+   "id": 298,
+   "start": 771.32,
+   "end": 774.66,
+   "text": " contoh disini ada 4 area yang atas kiri adalah",
+   "temperature": 0.0,
+   "avg_logprob": -0.1432,
+   "compression_ratio": 1.636,
+   "no_speech_prob": 0.0259
+  },
+  {
+   "id": 299,
+   "start": 774.66,
+   "end": 778.02,
+   "text": " robotik, autonomous soft driving untuk pengolahan tanah",
+   "temperature": 0.0,
+   "avg_logprob": -0.1432,
+   "compression_ratio": 1.636,
+   "no_speech_prob": 0.0259
+  },
+  {
+   "id": 300,
+   "start": 778.02,
+   "end": 781.06,
+   "text": " Bisa ke planting, penanaman dan lain-lain",
+   "temperature": 0.0,
+   "avg_logprob": -0.0897,
+   "compression_ratio": 1.693,
+   "no_speech_prob": 0.0036
+  },
+  {
+   "id": 301,
+   "start": 781.06,
+   "end": 783.1,
+   "text": " Yang kanan untuk cattle monitoring",
+   "temperature": 0.0,
+   "avg_logprob": -0.0897,
+   "compression_ratio": 1.693,
+   "no_speech_prob": 0.0036
+  },
+  {
+   "id": 302,
+   "start": 783.1,
+   "end": 785.26,
+   "text": " Ternak, monitoring pertumbuhan",
+   "temperature": 0.0,
+   "avg_logprob": -0.0897,
+   "compression_ratio": 1.693,
+   "no_speech_prob": 0.0036
+  },
+  {
+   "id": 303,
+   "start": 785.26,
+   "end": 787.68,
+   "text": " Tingkat kesehatan dan seterusnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.0897,
+   "compression_ratio": 1.693,
+   "no_speech_prob": 0.0036
+  },
+  {
+   "id": 304,
+   "start": 787.68,
+   "end": 789.36,
+   "text": " Yang kiri bawah itu drone",
+   "temperature": 0.0,
+   "avg_logprob": -0.0897,
+   "compression_ratio": 1.693,
+   "no_speech_prob": 0.0036
+  },
+  {
+   "id": 305,
+   "start": 789.36,
+   "end": 790.78,
+   "text": " Untuk pemetaan biasanya",
+   "temperature": 0.0,
+   "avg_logprob": -0.0897,
+   "compression_ratio": 1.693,
+   "no_speech_prob": 0.0036
+  },
+  {
+   "id": 306,
+   "start": 790.78,
+   "end": 792.66,
+   "text": " Untuk surveyor atau yang lainnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.0897,
+   "compression_ratio": 1.693,
+   "no_speech_prob": 0.0036
+  },
+  {
+   "id": 307,
+   "start": 792.66,
+   "end": 794.3,
+   "text": " Bisa juga pemupukan, penyiraman",
+   "temperature": 0.0,
+   "avg_logprob": -0.0897,
+   "compression_ratio": 1.693,
+   "no_speech_prob": 0.0036
+  },
+  {
+   "id": 308,
+   "start": 794.3,
+   "end": 796.64,
+   "text": " Dan paling kanan biasanya untuk monitoring",
+   "temperature": 0.0,
+   "avg_logprob": -0.0897,
+   "compression_ratio": 1.693,
+   "no_speech_prob": 0.0036
+  },
+  {
+   "id": 309,
+   "start": 796.64,
+   "end": 798.4,
+   "text": " Di kondisi tanah",
+   "temperature": 0.0,
+   "avg_logprob": -0.0897,
+   "compression_ratio": 1.693,
+   "no_speech_prob": 0.0036
+  },
+  {
+   "id": 310,
+   "start": 798.4,
+   "end": 802.12,
+   "text": " Unsur haranya, terus kapan dia boleh ditanam kembali",
+   "temperature": 0.0,
+   "avg_logprob": -0.0897,
+   "compression_ratio": 1.693,
+   "no_speech_prob": 0.0036
+  },
+  {
+   "id": 311,
+   "start": 802.12,
+   "end": 804.24,
+   "text": " Apa sarannya kalau ditanam A",
+   "temperature": 0.0,
+   "avg_logprob": -0.0897,
+   "compression_ratio": 1.693,
+   "no_speech_prob": 0.0036
+  },
+  {
+   "id": 312,
+   "start": 804.24,
+   "end": 806.16,
+   "text": " Pindah ke B dan macam-macam",
+   "temperature": 0.0,
+   "avg_logprob": -0.0897,
+   "compression_ratio": 1.693,
+   "no_speech_prob": 0.0036
+  },
+  {
+   "id": 313,
+   "start": 806.16,
+   "end": 813.86,
+   "text": " Nah, jadi kalau kita bicara di implementasinya atau use case di agriculture ini sangat luas dan masih terbuka untuk diimplementasikan di Indonesia.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1136,
+   "compression_ratio": 1.586,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 314,
+   "start": 814.88,
+   "end": 822.82,
+   "text": " Baik, teman-teman, ini yang sudah pernah dicobakan, jadi ini contoh studi kasus ya, nanti dibahas terpisah kali ya, di video terpisah.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1136,
+   "compression_ratio": 1.586,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 315,
+   "start": 822.82,
+   "end": 831.4,
+   "text": " Karena ini demo, saya menggunakan ISP32 yang sudah di embed dengan LoRa, lalu ngirim ke AWS, ya, menggunakan protokol MQTT.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1136,
+   "compression_ratio": 1.586,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 316,
+   "start": 831.4,
+   "end": 841.24,
+   "text": " Nah, mktt sendiri sebuah protokol pesan yang sifatnya publish dan subscribe, jadi nge-publish topik apa dan kita pun bisa nge-listen hanya pada topik itu dengan cara men-subscribe.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0921,
+   "compression_ratio": 1.645,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 317,
+   "start": 841.74,
+   "end": 852.04,
+   "text": " Dan ini memiliki keunggulan lewat kios 0-2, artinya apa? Ada keterjaminan pesan itu nyampe, walaupun nyampe langsung, nyampenya lambat, atau nyampenya harus berulang kali dikirim.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0921,
+   "compression_ratio": 1.645,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 318,
+   "start": 852.9,
+   "end": 857.32,
+   "text": " Sementara itu dulu, nanti kita lanjutkan di sesi ngoprek dan live demo di video yang lainnya.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0921,
+   "compression_ratio": 1.645,
+   "no_speech_prob": 0.0012
+  },
+  {
+   "id": 319,
+   "start": 857.32,
+   "end": 861.32,
+   "text": " Jika dirasa ada manfaatnya silahkan di like, subscribe, dan share",
+   "temperature": 0.0,
+   "avg_logprob": -0.0926,
+   "compression_ratio": 1.467,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 320,
+   "start": 861.32,
+   "end": 863.2,
+   "text": " Dan tolong di komen juga ya",
+   "temperature": 0.0,
+   "avg_logprob": -0.0926,
+   "compression_ratio": 1.467,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 321,
+   "start": 863.2,
+   "end": 866.46,
+   "text": " Mohon maaf jika ada yang salah, kurang atau kurang tepat",
+   "temperature": 0.0,
+   "avg_logprob": -0.0926,
+   "compression_ratio": 1.467,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 322,
+   "start": 866.46,
+   "end": 868.76,
+   "text": " Terima kasih teman-teman sekalian",
+   "temperature": 0.0,
+   "avg_logprob": -0.0926,
+   "compression_ratio": 1.467,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 323,
+   "start": 868.76,
+   "end": 869.76,
+   "text": " Jaga kesehatan",
+   "temperature": 0.0,
+   "avg_logprob": -0.0926,
+   "compression_ratio": 1.467,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 324,
+   "start": 869.76,
+   "end": 871.34,
+   "text": " Assalamualaikum warahmatullahi wabarakatuh",
+   "temperature": 0.0,
+   "avg_logprob": -0.0926,
+   "compression_ratio": 1.467,
+   "no_speech_prob": 0.0002
+  }
+ ]
+}

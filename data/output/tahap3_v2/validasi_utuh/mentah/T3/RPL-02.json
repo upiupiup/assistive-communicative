@@ -1,0 +1,2069 @@
+{
+ "file_id": "RPL-02",
+ "konfigurasi": "T3",
+ "model": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\output\\tahap3_v2\\model\\ct2_t3",
+ "compute_type": "float16",
+ "parameter": {
+  "language": "id",
+  "task": "transcribe",
+  "beam_size": 5,
+  "temperature": [
+   0.0,
+   0.2,
+   0.4,
+   0.6,
+   0.8,
+   1.0
+  ],
+  "vad_filter": true,
+  "condition_on_previous_text": false,
+  "word_timestamps": false
+ },
+ "info": {
+  "duration": 1140.0135,
+  "duration_after_vad": 1125.3895,
+  "language": "id"
+ },
+ "segmen": [
+  {
+   "id": 1,
+   "start": 0.0,
+   "end": 3.96,
+   "text": " Selamat datang di video materi untuk mata kuliah rekayasa perangkat lunak.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0851,
+   "compression_ratio": 2.02,
+   "no_speech_prob": 0.0016
+  },
+  {
+   "id": 2,
+   "start": 4.48,
+   "end": 8.12,
+   "text": " Dalam kesempatan kali ini kita akan membahas topik tentang software proses",
+   "temperature": 0.0,
+   "avg_logprob": -0.0851,
+   "compression_ratio": 2.02,
+   "no_speech_prob": 0.0016
+  },
+  {
+   "id": 3,
+   "start": 8.12,
+   "end": 11.14,
+   "text": " atau proses-proses pada rekayasa perangkat lunak.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0851,
+   "compression_ratio": 2.02,
+   "no_speech_prob": 0.0016
+  },
+  {
+   "id": 4,
+   "start": 11.64,
+   "end": 12.32,
+   "text": " Selamat menyimak.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0851,
+   "compression_ratio": 2.02,
+   "no_speech_prob": 0.0016
+  },
+  {
+   "id": 5,
+   "start": 14.65,
+   "end": 16.95,
+   "text": " Topik pembahasan dalam video kali ini ada tiga.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0851,
+   "compression_ratio": 2.02,
+   "no_speech_prob": 0.0016
+  },
+  {
+   "id": 6,
+   "start": 17.33,
+   "end": 20.09,
+   "text": " Pertama adalah pembahasan tentang software development framework.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0851,
+   "compression_ratio": 2.02,
+   "no_speech_prob": 0.0016
+  },
+  {
+   "id": 7,
+   "start": 20.77,
+   "end": 24.01,
+   "text": " Lalu kedua adalah pembahasan tentang alur proses dari software.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0851,
+   "compression_ratio": 2.02,
+   "no_speech_prob": 0.0016
+  },
+  {
+   "id": 8,
+   "start": 24.69,
+   "end": 28.89,
+   "text": " Dan topik pembahasan ketiga atau yang terakhir adalah model proses preskriptif.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0851,
+   "compression_ratio": 2.02,
+   "no_speech_prob": 0.0016
+  },
+  {
+   "id": 9,
+   "start": 28.89,
+   "end": 30.91,
+   "text": " Mari kita bahas satu persatu.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0851,
+   "compression_ratio": 2.02,
+   "no_speech_prob": 0.0016
+  },
+  {
+   "id": 10,
+   "start": 33.07,
+   "end": 37.73,
+   "text": " Kerangka atau framework merupakan gambaran besar atau high level perspektif.",
+   "temperature": 0.0,
+   "avg_logprob": -0.121,
+   "compression_ratio": 1.904,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 11,
+   "start": 37.73,
+   "end": 46.27,
+   "text": " Software development framework dapat diartikan sebagai gambaran umum tentang proses-proses yang dilalui untuk mengembangkan sebuah software.",
+   "temperature": 0.0,
+   "avg_logprob": -0.121,
+   "compression_ratio": 1.904,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 12,
+   "start": 47.05,
+   "end": 48.55,
+   "text": " Perhatikan gambar di sebelah kiri.",
+   "temperature": 0.0,
+   "avg_logprob": -0.121,
+   "compression_ratio": 1.904,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 13,
+   "start": 49.31,
+   "end": 52.69,
+   "text": " Ini merupakan framework atau kerangka pengembangan software.",
+   "temperature": 0.0,
+   "avg_logprob": -0.121,
+   "compression_ratio": 1.904,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 14,
+   "start": 53.83,
+   "end": 60.99,
+   "text": " Seperti yang terlihat, kerangka pengembangan software tersusun atas umbrella activities yang mendukung framework activity.",
+   "temperature": 0.0,
+   "avg_logprob": -0.121,
+   "compression_ratio": 1.904,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 15,
+   "start": 60.99,
+   "end": 67.67,
+   "text": " Dan di dalam framework activity terdapat sekumpulan task set yang merupakan unit terkecilnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.102,
+   "compression_ratio": 1.881,
+   "no_speech_prob": 0.0011
+  },
+  {
+   "id": 16,
+   "start": 67.67,
+   "end": 70.89,
+   "text": " Mari kita bahas lebih dalam tentang rangka ini",
+   "temperature": 0.0,
+   "avg_logprob": -0.102,
+   "compression_ratio": 1.881,
+   "no_speech_prob": 0.0011
+  },
+  {
+   "id": 17,
+   "start": 70.89,
+   "end": 77.01,
+   "text": " Di dalam framework tadi kita bisa lihat ada yang dinamakan dengan framework activity",
+   "temperature": 0.0,
+   "avg_logprob": -0.102,
+   "compression_ratio": 1.881,
+   "no_speech_prob": 0.0011
+  },
+  {
+   "id": 18,
+   "start": 77.01,
+   "end": 81.77,
+   "text": " Sebetulnya framework activity ini adalah aktivitas dari proses",
+   "temperature": 0.0,
+   "avg_logprob": -0.102,
+   "compression_ratio": 1.881,
+   "no_speech_prob": 0.0011
+  },
+  {
+   "id": 19,
+   "start": 81.77,
+   "end": 86.81,
+   "text": " Atau bisa kita sebut juga dengan framework proses untuk pengembangan software",
+   "temperature": 0.0,
+   "avg_logprob": -0.102,
+   "compression_ratio": 1.881,
+   "no_speech_prob": 0.0011
+  },
+  {
+   "id": 20,
+   "start": 86.81,
+   "end": 92.07,
+   "text": " Secara umum ada 4 proses atau proses framework tadi dalam rekayasa perangkat lunak",
+   "temperature": 0.0,
+   "avg_logprob": -0.0824,
+   "compression_ratio": 1.582,
+   "no_speech_prob": 0.0016
+  },
+  {
+   "id": 21,
+   "start": 92.07,
+   "end": 97.65,
+   "text": " Yaitu communication, planning, modeling, construction, dan deployment",
+   "temperature": 0.0,
+   "avg_logprob": -0.0824,
+   "compression_ratio": 1.582,
+   "no_speech_prob": 0.0016
+  },
+  {
+   "id": 22,
+   "start": 97.65,
+   "end": 102.19,
+   "text": " Communication yaitu melakukan komunikasi dengan stakeholders",
+   "temperature": 0.0,
+   "avg_logprob": -0.0824,
+   "compression_ratio": 1.582,
+   "no_speech_prob": 0.0016
+  },
+  {
+   "id": 23,
+   "start": 102.19,
+   "end": 108.07,
+   "text": " Untuk menyepakati tujuan, kebutuhan yang harus dipenuhi atau requirements",
+   "temperature": 0.0,
+   "avg_logprob": -0.0824,
+   "compression_ratio": 1.582,
+   "no_speech_prob": 0.0016
+  },
+  {
+   "id": 24,
+   "start": 108.07,
+   "end": 113.19,
+   "text": " Serta fitur dan fungsi yang diharapkan ada pada software yang akan dikembangkan",
+   "temperature": 0.0,
+   "avg_logprob": -0.0824,
+   "compression_ratio": 1.582,
+   "no_speech_prob": 0.0016
+  },
+  {
+   "id": 25,
+   "start": 113.19,
+   "end": 119.65,
+   "text": " Lalu proses planning ini merupakan membuat rencana pekerjaan apa saja yang harus dilakukan",
+   "temperature": 0.0,
+   "avg_logprob": -0.0734,
+   "compression_ratio": 1.615,
+   "no_speech_prob": 0.0006
+  },
+  {
+   "id": 26,
+   "start": 119.65,
+   "end": 129.57,
+   "text": " Dengan cara mendefinisikan tugas-tugas teknis, sumber daya yang diperlukan, luaran atau outputnya, dan juga resiko yang mungkin ditemukan",
+   "temperature": 0.0,
+   "avg_logprob": -0.0734,
+   "compression_ratio": 1.615,
+   "no_speech_prob": 0.0006
+  },
+  {
+   "id": 27,
+   "start": 129.57,
+   "end": 134.45,
+   "text": " Proses ini menghasilkan sesuatu yang dinamakan dengan software project plan",
+   "temperature": 0.0,
+   "avg_logprob": -0.0734,
+   "compression_ratio": 1.615,
+   "no_speech_prob": 0.0006
+  },
+  {
+   "id": 28,
+   "start": 134.45,
+   "end": 138.05,
+   "text": " Lalu proses yang ketiga adalah modeling",
+   "temperature": 0.0,
+   "avg_logprob": -0.0734,
+   "compression_ratio": 1.615,
+   "no_speech_prob": 0.0006
+  },
+  {
+   "id": 29,
+   "start": 138.05,
+   "end": 145.41,
+   "text": " Proses ini membuat berbagai model perangkat lunak untuk dapat menjelaskan kebutuhan atau requirements dengan baik",
+   "temperature": 0.0,
+   "avg_logprob": -0.0699,
+   "compression_ratio": 1.787,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 30,
+   "start": 145.41,
+   "end": 151.57,
+   "text": " Pada proses modeling ini kita juga membuat rancangan yang bisa memenuhi requirement tersebut",
+   "temperature": 0.0,
+   "avg_logprob": -0.0699,
+   "compression_ratio": 1.787,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 31,
+   "start": 151.57,
+   "end": 154.77,
+   "text": " Proses yang keempat adalah construction",
+   "temperature": 0.0,
+   "avg_logprob": -0.0699,
+   "compression_ratio": 1.787,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 32,
+   "start": 154.77,
+   "end": 161.29,
+   "text": " Ini membangun software sesuai rancangan termasuk melakukan coding dan juga testing dari software tersebut",
+   "temperature": 0.0,
+   "avg_logprob": -0.0699,
+   "compression_ratio": 1.787,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 33,
+   "start": 161.29,
+   "end": 164.03,
+   "text": " Dan proses yang terakhir adalah deployment",
+   "temperature": 0.0,
+   "avg_logprob": -0.0699,
+   "compression_ratio": 1.787,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 34,
+   "start": 164.03,
+   "end": 168.19,
+   "text": " Ini menyerahkan software kepada user untuk mereka gunakan.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1074,
+   "compression_ratio": 1.638,
+   "no_speech_prob": 0.0015
+  },
+  {
+   "id": 35,
+   "start": 168.75,
+   "end": 176.01,
+   "text": " Tentu penyerahannya disertai dengan manual penggunaan, pelatihan pengguna, dan juga skenario pemeliharaan software-nya.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1074,
+   "compression_ratio": 1.638,
+   "no_speech_prob": 0.0015
+  },
+  {
+   "id": 36,
+   "start": 177.07,
+   "end": 180.85,
+   "text": " Lima proses tersebut harus dilakukan secara berurutan.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1074,
+   "compression_ratio": 1.638,
+   "no_speech_prob": 0.0015
+  },
+  {
+   "id": 37,
+   "start": 181.33,
+   "end": 187.79,
+   "text": " Dan seperti yang tadi disebutkan, aktivitas yang ada di setiap proses tersebut dinamakan dengan framework activity.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1074,
+   "compression_ratio": 1.638,
+   "no_speech_prob": 0.0015
+  },
+  {
+   "id": 38,
+   "start": 187.79,
+   "end": 194.21,
+   "text": " Pada kerangka pengembangan software tadi kita juga melihat ada yang dinamakan dengan umbrella activity",
+   "temperature": 0.0,
+   "avg_logprob": -0.0824,
+   "compression_ratio": 1.845,
+   "no_speech_prob": 0.0064
+  },
+  {
+   "id": 39,
+   "start": 194.21,
+   "end": 198.99,
+   "text": " Saya sengaja membahas tentang proses framework dan framework activity terlebih dahulu",
+   "temperature": 0.0,
+   "avg_logprob": -0.0824,
+   "compression_ratio": 1.845,
+   "no_speech_prob": 0.0064
+  },
+  {
+   "id": 40,
+   "start": 198.99,
+   "end": 202.23,
+   "text": " Sebelum masuk ke pembahasan tentang umbrella activity ini",
+   "temperature": 0.0,
+   "avg_logprob": -0.0824,
+   "compression_ratio": 1.845,
+   "no_speech_prob": 0.0064
+  },
+  {
+   "id": 41,
+   "start": 202.23,
+   "end": 205.27,
+   "text": " Tujuannya agar lebih mudah untuk memahaminya",
+   "temperature": 0.0,
+   "avg_logprob": -0.0824,
+   "compression_ratio": 1.845,
+   "no_speech_prob": 0.0064
+  },
+  {
+   "id": 42,
+   "start": 205.27,
+   "end": 209.89,
+   "text": " Umbrella activity disini merujuk pada setiap aktivitas pelengkap",
+   "temperature": 0.0,
+   "avg_logprob": -0.0824,
+   "compression_ratio": 1.845,
+   "no_speech_prob": 0.0064
+  },
+  {
+   "id": 43,
+   "start": 209.89,
+   "end": 213.99,
+   "text": " Dari aktivitas di dalam proses pengembangan software secara keseluruhan",
+   "temperature": 0.0,
+   "avg_logprob": -0.0824,
+   "compression_ratio": 1.845,
+   "no_speech_prob": 0.0064
+  },
+  {
+   "id": 44,
+   "start": 213.99,
+   "end": 221.03,
+   "text": " Dengan tujuan untuk mengelola kemajuan, kualitas, perubahan, dan juga risiko",
+   "temperature": 0.0,
+   "avg_logprob": -0.0724,
+   "compression_ratio": 1.787,
+   "no_speech_prob": 0.0005
+  },
+  {
+   "id": 45,
+   "start": 221.03,
+   "end": 226.21,
+   "text": " Tadi kita sudah bahas bahwa ada 5 proses umum dari proses rekayasa perangkat lunak",
+   "temperature": 0.0,
+   "avg_logprob": -0.0724,
+   "compression_ratio": 1.787,
+   "no_speech_prob": 0.0005
+  },
+  {
+   "id": 46,
+   "start": 226.21,
+   "end": 230.09,
+   "text": " Umbrella Activity ini mencakup ke 5 proses tersebut",
+   "temperature": 0.0,
+   "avg_logprob": -0.0724,
+   "compression_ratio": 1.787,
+   "no_speech_prob": 0.0005
+  },
+  {
+   "id": 47,
+   "start": 230.09,
+   "end": 237.53,
+   "text": " Tujuan dari Umbrella Activity ini sebetulnya lebih mengarah pada atribut kualitas dari proses pengembangan softwarenya itu sendiri",
+   "temperature": 0.0,
+   "avg_logprob": -0.0724,
+   "compression_ratio": 1.787,
+   "no_speech_prob": 0.0005
+  },
+  {
+   "id": 48,
+   "start": 237.53,
+   "end": 243.51,
+   "text": " Tanpa melakukan Umbrella Activity, bisa saja softwarenya selesai dikembangkan",
+   "temperature": 0.0,
+   "avg_logprob": -0.0724,
+   "compression_ratio": 1.787,
+   "no_speech_prob": 0.0005
+  },
+  {
+   "id": 49,
+   "start": 243.51,
+   "end": 249.51,
+   "text": " namun belum tentu optimal baik dari sisi proses ataupun hasil software-nya itu sendiri.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1284,
+   "compression_ratio": 1.663,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 50,
+   "start": 250.05,
+   "end": 257.15,
+   "text": " Melengkapinya dengan serangkaian umbrella activity akan lebih menjamin keberhasilan dan juga kualitas dari proses pengembangan software.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1284,
+   "compression_ratio": 1.663,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 51,
+   "start": 259.08,
+   "end": 262.58,
+   "text": " Ada banyak aktivitas yang termasuk ke dalam umbrella activity ini.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1284,
+   "compression_ratio": 1.663,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 52,
+   "start": 263.24,
+   "end": 265.28,
+   "text": " Berikut ini adalah beberapa di antaranya.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1284,
+   "compression_ratio": 1.663,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 53,
+   "start": 266.04,
+   "end": 272.9,
+   "text": " Seperti misalnya software project tracking and control, risk management, software quality assurance,",
+   "temperature": 0.0,
+   "avg_logprob": -0.1284,
+   "compression_ratio": 1.663,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 54,
+   "start": 272.9,
+   "end": 283.54,
+   "text": " Technical Reviews, Measurement, Software Configuration Management, Reusability Management, dan juga Work Product Preparation and Production",
+   "temperature": 0.0,
+   "avg_logprob": -0.1304,
+   "compression_ratio": 1.605,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 55,
+   "start": 283.54,
+   "end": 288.33,
+   "text": " Kita lanjutkan pada alur proses software",
+   "temperature": 0.0,
+   "avg_logprob": -0.1304,
+   "compression_ratio": 1.605,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 56,
+   "start": 288.33,
+   "end": 296.07,
+   "text": " Proses-proses pada kerangka RPL mulai dari communication hingga deployment harus dilakukan secara sistematis",
+   "temperature": 0.0,
+   "avg_logprob": -0.1304,
+   "compression_ratio": 1.605,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 57,
+   "start": 296.07,
+   "end": 301.13,
+   "text": " Namun demikian, alur proses atau proses flownya bisa berbagai bentuk",
+   "temperature": 0.0,
+   "avg_logprob": -0.1304,
+   "compression_ratio": 1.605,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 58,
+   "start": 301.13,
+   "end": 305.79,
+   "text": " Contoh alur proses yang paling sederhana adalah alur proses linear",
+   "temperature": 0.0,
+   "avg_logprob": -0.0807,
+   "compression_ratio": 1.761,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 59,
+   "start": 305.79,
+   "end": 308.19,
+   "text": " Seperti yang terlihat pada gambar",
+   "temperature": 0.0,
+   "avg_logprob": -0.0807,
+   "compression_ratio": 1.761,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 60,
+   "start": 308.19,
+   "end": 313.97,
+   "text": " Pada alur proses linear, setiap proses dilakukan satu kali secara berurutan",
+   "temperature": 0.0,
+   "avg_logprob": -0.0807,
+   "compression_ratio": 1.761,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 61,
+   "start": 313.97,
+   "end": 320.15,
+   "text": " Mulai dari communication, planning, modeling, construction, hingga deployment",
+   "temperature": 0.0,
+   "avg_logprob": -0.0807,
+   "compression_ratio": 1.761,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 62,
+   "start": 320.15,
+   "end": 324.17,
+   "text": " Setiap proses tersebut hanya dilewati satu kali saja",
+   "temperature": 0.0,
+   "avg_logprob": -0.0807,
+   "compression_ratio": 1.761,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 63,
+   "start": 324.17,
+   "end": 329.15,
+   "text": " Dan untuk maju ke satu proses tertentu, proses sebelumnya harus sudah tuntas",
+   "temperature": 0.0,
+   "avg_logprob": -0.0807,
+   "compression_ratio": 1.761,
+   "no_speech_prob": 0.0008
+  },
+  {
+   "id": 64,
+   "start": 329.15,
+   "end": 334.33,
+   "text": " Alur proses software yang kedua adalah alur proses iteratif",
+   "temperature": 0.0,
+   "avg_logprob": -0.0586,
+   "compression_ratio": 1.803,
+   "no_speech_prob": 0.0024
+  },
+  {
+   "id": 65,
+   "start": 334.33,
+   "end": 341.55,
+   "text": " Seperti yang terlihat pada gambar, alur proses ini memungkinkan adanya pengulangan terhadap suatu proses tertentu",
+   "temperature": 0.0,
+   "avg_logprob": -0.0586,
+   "compression_ratio": 1.803,
+   "no_speech_prob": 0.0024
+  },
+  {
+   "id": 66,
+   "start": 341.55,
+   "end": 346.85,
+   "text": " Misalnya mengulangi kembali tahap communication setelah sampai pada tahap planning",
+   "temperature": 0.0,
+   "avg_logprob": -0.0586,
+   "compression_ratio": 1.803,
+   "no_speech_prob": 0.0024
+  },
+  {
+   "id": 67,
+   "start": 347.35,
+   "end": 351.41,
+   "text": " Perlu dicatat juga apabila suatu proses diulang kembali",
+   "temperature": 0.0,
+   "avg_logprob": -0.0586,
+   "compression_ratio": 1.803,
+   "no_speech_prob": 0.0024
+  },
+  {
+   "id": 68,
+   "start": 351.41,
+   "end": 357.11,
+   "text": " Maka proses selanjutnya haruslah proses yang secara urutan berada setelah proses tersebut",
+   "temperature": 0.0,
+   "avg_logprob": -0.0586,
+   "compression_ratio": 1.803,
+   "no_speech_prob": 0.0024
+  },
+  {
+   "id": 69,
+   "start": 357.79,
+   "end": 361.33,
+   "text": " Artinya, kita tidak bisa melompati urutan proses ke depan.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1259,
+   "compression_ratio": 1.716,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 70,
+   "start": 362.25,
+   "end": 368.77,
+   "text": " Alur proses ini memungkinkan suatu proses yang dijalankan lebih dari satu kali selama pengembangan software ini dilakukan.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1259,
+   "compression_ratio": 1.716,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 71,
+   "start": 369.75,
+   "end": 373.59,
+   "text": " Siklus ini berakhir jika proses deployment telah selesai dilakukan.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1259,
+   "compression_ratio": 1.716,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 72,
+   "start": 374.87,
+   "end": 378.53,
+   "text": " Alur proses berikutnya adalah evolutionary process flow.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1259,
+   "compression_ratio": 1.716,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 73,
+   "start": 379.27,
+   "end": 383.45,
+   "text": " Ciri khas dari siklus ini adalah increment release dari software tersebut.",
+   "temperature": 0.0,
+   "avg_logprob": -0.1259,
+   "compression_ratio": 1.716,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 74,
+   "start": 383.45,
+   "end": 388.37,
+   "text": " Proses ini berbentuk lingkaran yang bisa diulang terus putarannya",
+   "temperature": 0.0,
+   "avg_logprob": -0.0878,
+   "compression_ratio": 1.835,
+   "no_speech_prob": 0.0005
+  },
+  {
+   "id": 75,
+   "start": 388.37,
+   "end": 394.65,
+   "text": " Setelah proses deployment, kita bisa mengulangi kembali alur proses mulai dari communication",
+   "temperature": 0.0,
+   "avg_logprob": -0.0878,
+   "compression_ratio": 1.835,
+   "no_speech_prob": 0.0005
+  },
+  {
+   "id": 76,
+   "start": 394.65,
+   "end": 399.21,
+   "text": " Namun setiap putaran proses menghasilkan release increment software yang baru",
+   "temperature": 0.0,
+   "avg_logprob": -0.0878,
+   "compression_ratio": 1.835,
+   "no_speech_prob": 0.0005
+  },
+  {
+   "id": 77,
+   "start": 399.21,
+   "end": 404.39,
+   "text": " Perangkat lunak yang dikembangkan dengan alur proses ini dirilis secara bertahap",
+   "temperature": 0.0,
+   "avg_logprob": -0.0878,
+   "compression_ratio": 1.835,
+   "no_speech_prob": 0.0005
+  },
+  {
+   "id": 78,
+   "start": 404.57,
+   "end": 413.07,
+   "text": " Namun setiap kali rilis, softwarenya sudah bisa digunakan dan terus berkembang atau berevolusi pada putaran-putaran berikutnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.0878,
+   "compression_ratio": 1.835,
+   "no_speech_prob": 0.0005
+  },
+  {
+   "id": 79,
+   "start": 413.07,
+   "end": 417.99,
+   "text": " Proses berakhir apabila semua kebutuhan softwarenya sudah terpenuhi",
+   "temperature": 0.0,
+   "avg_logprob": -0.1044,
+   "compression_ratio": 1.805,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 80,
+   "start": 417.99,
+   "end": 423.05,
+   "text": " Atau bisa kita katakan setelah bentuk evolusi terakhir dari softwarenya tercapai",
+   "temperature": 0.0,
+   "avg_logprob": -0.1044,
+   "compression_ratio": 1.805,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 81,
+   "start": 423.05,
+   "end": 428.72,
+   "text": " Alur proses yang keempat adalah paralel proses flow",
+   "temperature": 0.0,
+   "avg_logprob": -0.1044,
+   "compression_ratio": 1.805,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 82,
+   "start": 428.72,
+   "end": 436.32,
+   "text": " Sesuai namanya, alur proses ini memungkinkan untuk ada proses yang dilakukan secara paralel atau bersamaan",
+   "temperature": 0.0,
+   "avg_logprob": -0.1044,
+   "compression_ratio": 1.805,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 83,
+   "start": 436.32,
+   "end": 439.06,
+   "text": " Contohnya dapat kita lihat pada gambar",
+   "temperature": 0.0,
+   "avg_logprob": -0.1044,
+   "compression_ratio": 1.805,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 84,
+   "start": 439.06,
+   "end": 443.9,
+   "text": " Proses modeling bisa dilakukan secara bersamaan dengan proses planning",
+   "temperature": 0.0,
+   "avg_logprob": -0.1044,
+   "compression_ratio": 1.805,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 85,
+   "start": 443.9,
+   "end": 452.22,
+   "text": " Atau pada titik waktu tertentu, aktivitas pada proses planning, modeling dan juga construction dapat dilakukan secara bersamaan",
+   "temperature": 0.0,
+   "avg_logprob": -0.0839,
+   "compression_ratio": 1.693,
+   "no_speech_prob": 0.0001
+  },
+  {
+   "id": 86,
+   "start": 452.22,
+   "end": 459.92,
+   "text": " Keempat bentuk alur proses ini menunjukkan bahwa walaupun secara umum proses yang dilewati saat mengembangkan software adalah sama",
+   "temperature": 0.0,
+   "avg_logprob": -0.0839,
+   "compression_ratio": 1.693,
+   "no_speech_prob": 0.0001
+  },
+  {
+   "id": 87,
+   "start": 459.92,
+   "end": 462.64,
+   "text": " Tetapi alur prosesnya bisa beragam",
+   "temperature": 0.0,
+   "avg_logprob": -0.0839,
+   "compression_ratio": 1.693,
+   "no_speech_prob": 0.0001
+  },
+  {
+   "id": 88,
+   "start": 462.64,
+   "end": 468.26,
+   "text": " Komponen lain dari kerangka proses rekayasa perangkat lunak adalah task set",
+   "temperature": 0.0,
+   "avg_logprob": -0.0839,
+   "compression_ratio": 1.693,
+   "no_speech_prob": 0.0001
+  },
+  {
+   "id": 89,
+   "start": 468.26,
+   "end": 474.26,
+   "text": " Task set ini adalah pekerjaan aktual yang harus diselesaikan pada setiap aktivitas framework",
+   "temperature": 0.0,
+   "avg_logprob": -0.0699,
+   "compression_ratio": 1.819,
+   "no_speech_prob": 0.0006
+  },
+  {
+   "id": 90,
+   "start": 474.26,
+   "end": 479.06,
+   "text": " Task set ditentukan setelah menentukan alur proses yang akan digunakan",
+   "temperature": 0.0,
+   "avg_logprob": -0.0699,
+   "compression_ratio": 1.819,
+   "no_speech_prob": 0.0006
+  },
+  {
+   "id": 91,
+   "start": 479.06,
+   "end": 483.62,
+   "text": " dan juga mendefinisikan framework activity pada setiap proses tersebut",
+   "temperature": 0.0,
+   "avg_logprob": -0.0699,
+   "compression_ratio": 1.819,
+   "no_speech_prob": 0.0006
+  },
+  {
+   "id": 92,
+   "start": 483.62,
+   "end": 489.82,
+   "text": " Jumlah dan tingkat kesulitan task set akan tergantung dari ukuran software yang dikembangkan",
+   "temperature": 0.0,
+   "avg_logprob": -0.0699,
+   "compression_ratio": 1.819,
+   "no_speech_prob": 0.0006
+  },
+  {
+   "id": 93,
+   "start": 489.82,
+   "end": 497.16,
+   "text": " Walaupun framework activity-nya sama, sebuah proyek yang besar biasanya memiliki jumlah task set yang lebih banyak",
+   "temperature": 0.0,
+   "avg_logprob": -0.0699,
+   "compression_ratio": 1.819,
+   "no_speech_prob": 0.0006
+  },
+  {
+   "id": 94,
+   "start": 497.16,
+   "end": 499.24,
+   "text": " dibandingkan dengan proyek yang kecil.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0988,
+   "compression_ratio": 1.77,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 95,
+   "start": 499.68,
+   "end": 504.92,
+   "text": " Selain itu juga, task set bersifat unik, berbeda antar proyek pengembangan software.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0988,
+   "compression_ratio": 1.77,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 96,
+   "start": 505.58,
+   "end": 507.94,
+   "text": " Jika semua task set sudah berhasil dilakukan,",
+   "temperature": 0.0,
+   "avg_logprob": -0.0988,
+   "compression_ratio": 1.77,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 97,
+   "start": 508.48,
+   "end": 511.94,
+   "text": " maka seharusnya tujuan dari proyek pelangkat lunaknya sudah tercapai.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0988,
+   "compression_ratio": 1.77,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 98,
+   "start": 512.56,
+   "end": 515.54,
+   "text": " Karena itulah saat menentukannya kita sudah tahu terlebih dahulu",
+   "temperature": 0.0,
+   "avg_logprob": -0.0988,
+   "compression_ratio": 1.77,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 99,
+   "start": 515.54,
+   "end": 518.38,
+   "text": " apa tujuan proyek pelangkat lunaknya dengan baik.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0988,
+   "compression_ratio": 1.77,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 100,
+   "start": 519.34,
+   "end": 523.46,
+   "text": " Agar lebih memahami tentang task set ini, mari kita lihat contohnya.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0988,
+   "compression_ratio": 1.77,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 101,
+   "start": 523.46,
+   "end": 530.64,
+   "text": " seperti yang sudah disebutkan tadi setiap framework activity memiliki sekumpulan task set atau tugas-tugas yang harus dilakukan",
+   "temperature": 0.0,
+   "avg_logprob": -0.0763,
+   "compression_ratio": 1.835,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 102,
+   "start": 530.64,
+   "end": 535.94,
+   "text": " mari kita ambil contoh framework activity yang selalu ada yaitu requirement gathering",
+   "temperature": 0.0,
+   "avg_logprob": -0.0763,
+   "compression_ratio": 1.835,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 103,
+   "start": 535.94,
+   "end": 540.3,
+   "text": " contoh task set pada aktivitas pengumpulan requirement ini misalnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.0763,
+   "compression_ratio": 1.835,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 104,
+   "start": 540.3,
+   "end": 546.58,
+   "text": " satu membuat daftar stakeholders lalu kedua adalah mengundang mereka untuk meeting",
+   "temperature": 0.0,
+   "avg_logprob": -0.0763,
+   "compression_ratio": 1.835,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 105,
+   "start": 546.58,
+   "end": 553.2,
+   "text": " ketiga adalah menanyakan fitur dan fungsi apa saja yang diputuhkan oleh stakeholder tersebut",
+   "temperature": 0.0,
+   "avg_logprob": -0.0763,
+   "compression_ratio": 1.835,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 106,
+   "start": 553.2,
+   "end": 559.36,
+   "text": " Keempat adalah mendiskusikan requirements yang terkumpul dan membuat daftar requirements yang sudah final",
+   "temperature": 0.0,
+   "avg_logprob": -0.0597,
+   "compression_ratio": 1.867,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 107,
+   "start": 559.36,
+   "end": 563.62,
+   "text": " Kelima adalah memberikan prioritas terhadap requirements tersebut",
+   "temperature": 0.0,
+   "avg_logprob": -0.0597,
+   "compression_ratio": 1.867,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 108,
+   "start": 563.62,
+   "end": 568.02,
+   "text": " Dan keenam adalah mencatat semua hal yang perlu diperjelas kembali",
+   "temperature": 0.0,
+   "avg_logprob": -0.0597,
+   "compression_ratio": 1.867,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 109,
+   "start": 568.02,
+   "end": 572.02,
+   "text": " Jika kita sudah berhasil melakukan keenam task set tersebut",
+   "temperature": 0.0,
+   "avg_logprob": -0.0597,
+   "compression_ratio": 1.867,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 110,
+   "start": 572.02,
+   "end": 575.98,
+   "text": " Maka seharusnya aktivitas requirement gathering ini sudah selesai",
+   "temperature": 0.0,
+   "avg_logprob": -0.0597,
+   "compression_ratio": 1.867,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 111,
+   "start": 575.98,
+   "end": 581.56,
+   "text": " Dan kita bisa melanjutkan pada framework activity berikutnya dengan task set yang berbeda tentunya",
+   "temperature": 0.0,
+   "avg_logprob": -0.0597,
+   "compression_ratio": 1.867,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 112,
+   "start": 581.56,
+   "end": 585.4,
+   "text": " Kita lanjutkan pada pembahasan tentang proses model",
+   "temperature": 0.0,
+   "avg_logprob": -0.0685,
+   "compression_ratio": 1.844,
+   "no_speech_prob": 0.002
+  },
+  {
+   "id": 113,
+   "start": 585.4,
+   "end": 593.1,
+   "text": " Proses model atau model proses merupakan bentuk implementasi dari alur proses perangkat lunak yang tadi sudah kita bahas",
+   "temperature": 0.0,
+   "avg_logprob": -0.0685,
+   "compression_ratio": 1.844,
+   "no_speech_prob": 0.002
+  },
+  {
+   "id": 114,
+   "start": 593.1,
+   "end": 599.1,
+   "text": " Secara umum ada dua jenis proses model, yaitu prescriptive model dan agile model",
+   "temperature": 0.0,
+   "avg_logprob": -0.0685,
+   "compression_ratio": 1.844,
+   "no_speech_prob": 0.002
+  },
+  {
+   "id": 115,
+   "start": 599.1,
+   "end": 603.42,
+   "text": " Pada materi kali ini yang kita bahas hanya prescriptive model terlebih dahulu",
+   "temperature": 0.0,
+   "avg_logprob": -0.0685,
+   "compression_ratio": 1.844,
+   "no_speech_prob": 0.002
+  },
+  {
+   "id": 116,
+   "start": 603.42,
+   "end": 606.98,
+   "text": " Dan untuk agile model dibahas pada video lain yang terpisah",
+   "temperature": 0.0,
+   "avg_logprob": -0.0685,
+   "compression_ratio": 1.844,
+   "no_speech_prob": 0.002
+  },
+  {
+   "id": 117,
+   "start": 606.98,
+   "end": 619.26,
+   "text": " Model proses preskriptif merupakan model yang sudah mendefinisikan dengan jelas aturan, aktivitas, tugas, luaran, dan berbagai elemen lain dalam proses rekayasa perangkat lunak",
+   "temperature": 0.0,
+   "avg_logprob": -0.0517,
+   "compression_ratio": 1.778,
+   "no_speech_prob": 0.0043
+  },
+  {
+   "id": 118,
+   "start": 619.26,
+   "end": 627.36,
+   "text": " Model proses preskriptif mengutamakan proses yang terukur, berurutan, dan mengikuti suatu panduan dalam setiap aktivitasnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.0517,
+   "compression_ratio": 1.778,
+   "no_speech_prob": 0.0043
+  },
+  {
+   "id": 119,
+   "start": 627.36,
+   "end": 632.32,
+   "text": " Ibarat sebuah resep dokter, kita tinggal mengikutinya saja agar dapat sembuh",
+   "temperature": 0.0,
+   "avg_logprob": -0.0517,
+   "compression_ratio": 1.778,
+   "no_speech_prob": 0.0043
+  },
+  {
+   "id": 120,
+   "start": 632.32,
+   "end": 639.96,
+   "text": " Seperti apa jenis obatnya, berapa banyak dosisnya, dalam kondisi seperti apa obat tersebut diminum, dan lain sebagainya",
+   "temperature": 0.0,
+   "avg_logprob": -0.0691,
+   "compression_ratio": 1.706,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 121,
+   "start": 639.96,
+   "end": 643.88,
+   "text": " Kira-kira seperti itulah analogi dari proses preskriptif ini",
+   "temperature": 0.0,
+   "avg_logprob": -0.0691,
+   "compression_ratio": 1.706,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 122,
+   "start": 643.88,
+   "end": 650.38,
+   "text": " Setidaknya ada 4 contoh yang termasuk dalam model proses preskriptif yang dapat kita temukan saat ini",
+   "temperature": 0.0,
+   "avg_logprob": -0.0691,
+   "compression_ratio": 1.706,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 123,
+   "start": 650.38,
+   "end": 660.38,
+   "text": " Yaitu The Waterfall Model, Prototyping Process Model, Evolutionary atau Spiral Process Model, dan terakhir adalah Unified Process Model",
+   "temperature": 0.0,
+   "avg_logprob": -0.0691,
+   "compression_ratio": 1.706,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 124,
+   "start": 660.38,
+   "end": 663.72,
+   "text": " Mari kita bahas satu persatu model proses tersebut",
+   "temperature": 0.0,
+   "avg_logprob": -0.0922,
+   "compression_ratio": 1.71,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 125,
+   "start": 663.72,
+   "end": 667.2,
+   "text": " Pertama adalah waterfall model",
+   "temperature": 0.0,
+   "avg_logprob": -0.0922,
+   "compression_ratio": 1.71,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 126,
+   "start": 667.2,
+   "end": 671.72,
+   "text": " Perhatikan gambar yang terlihat, ini adalah gambar dari waterfall model",
+   "temperature": 0.0,
+   "avg_logprob": -0.0922,
+   "compression_ratio": 1.71,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 127,
+   "start": 671.72,
+   "end": 679.6,
+   "text": " Waterfall model merupakan pendekatan untuk pengembangan perangkat lunak yang alur prosesnya sistematis, berurutan dan juga linear",
+   "temperature": 0.0,
+   "avg_logprob": -0.0922,
+   "compression_ratio": 1.71,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 128,
+   "start": 679.6,
+   "end": 688.04,
+   "text": " Dimulai dari pengumpulan kebutuhan customer, merencanakan tugas, modeling, construction, deployment",
+   "temperature": 0.0,
+   "avg_logprob": -0.0922,
+   "compression_ratio": 1.71,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 129,
+   "start": 688.04,
+   "end": 693.08,
+   "text": " dan berujung pada penyediaan dukungan secara berkelanjutan ketika software telah selesai.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0955,
+   "compression_ratio": 1.741,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 130,
+   "start": 694.56,
+   "end": 700.46,
+   "text": " Seperti yang sudah jelas terlihat, waterfall model ini adalah bentuk implementasi dari alur proses yang linier,",
+   "temperature": 0.0,
+   "avg_logprob": -0.0955,
+   "compression_ratio": 1.741,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 131,
+   "start": 701.02,
+   "end": 705.22,
+   "text": " tidak ada iterasi di sana, dan setiap proses hanya dilakukan satu kali.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0955,
+   "compression_ratio": 1.741,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 132,
+   "start": 705.78,
+   "end": 710.58,
+   "text": " Jika suatu proses belum tuntas, maka proses selanjutnya belum bisa kita lakukan.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0955,
+   "compression_ratio": 1.741,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 133,
+   "start": 711.92,
+   "end": 715.96,
+   "text": " Waterfall model ini merupakan pendekatan rekayasa perangkat lunak yang paling tua.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0955,
+   "compression_ratio": 1.741,
+   "no_speech_prob": 0.0014
+  },
+  {
+   "id": 134,
+   "start": 715.96,
+   "end": 724.46,
+   "text": " Waterfall model dikenal sebagai pendekatan yang rapih dan terstruktur, namun pendekatan ini bukan tanpa permasalahan.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0883,
+   "compression_ratio": 1.673,
+   "no_speech_prob": 0.0124
+  },
+  {
+   "id": 135,
+   "start": 725.06,
+   "end": 728.68,
+   "text": " Beberapa masalah yang sering muncul pada saat menggunakan waterfall model adalah",
+   "temperature": 0.0,
+   "avg_logprob": -0.0883,
+   "compression_ratio": 1.673,
+   "no_speech_prob": 0.0124
+  },
+  {
+   "id": 136,
+   "start": 728.68,
+   "end": 735.68,
+   "text": " Pertama, proyek pengembangan software di dunia nyata jarang mengikuti alur proses yang berurutan dan satu arah.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0883,
+   "compression_ratio": 1.673,
+   "no_speech_prob": 0.0124
+  },
+  {
+   "id": 137,
+   "start": 735.88,
+   "end": 742.8,
+   "text": " Kedua, seringkali pengguna kesulitan untuk mendeskripsikan semua requirement secara eksplisit di awal proses.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0883,
+   "compression_ratio": 1.673,
+   "no_speech_prob": 0.0124
+  },
+  {
+   "id": 138,
+   "start": 742.8,
+   "end": 750.4,
+   "text": " Dan ketiga, pengguna atau pelanggan harus bersabar karena software baru dapat terlihat pada tahap akhir proyek",
+   "temperature": 0.0,
+   "avg_logprob": -0.0748,
+   "compression_ratio": 1.759,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 139,
+   "start": 750.4,
+   "end": 758.06,
+   "text": " Ketiga masalah ini yang menjadi pertimbangan mengapa tim pengembangan software memilih pendekatan atau model proses yang lain",
+   "temperature": 0.0,
+   "avg_logprob": -0.0748,
+   "compression_ratio": 1.759,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 140,
+   "start": 758.06,
+   "end": 765.1,
+   "text": " Pada kenyataannya, model waterfall sudah sangat jarang digunakan dalam pengembangan perangkat lunak modern sekarang ini",
+   "temperature": 0.0,
+   "avg_logprob": -0.0748,
+   "compression_ratio": 1.759,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 141,
+   "start": 765.42,
+   "end": 771.25,
+   "text": " Model proses preskriptif yang kedua adalah prototyping proses model",
+   "temperature": 0.0,
+   "avg_logprob": -0.0748,
+   "compression_ratio": 1.759,
+   "no_speech_prob": 0.0004
+  },
+  {
+   "id": 142,
+   "start": 771.25,
+   "end": 775.43,
+   "text": " Gambar yang terlihat ini merupakan model proses prototyping",
+   "temperature": 0.0,
+   "avg_logprob": -0.0888,
+   "compression_ratio": 1.616,
+   "no_speech_prob": 0.0028
+  },
+  {
+   "id": 143,
+   "start": 775.43,
+   "end": 782.05,
+   "text": " Dalam praktek pengembangan perangkat lunak, seringkali pelanggan hanya menjabarkan kebutuhan secara umum saja",
+   "temperature": 0.0,
+   "avg_logprob": -0.0888,
+   "compression_ratio": 1.616,
+   "no_speech_prob": 0.0028
+  },
+  {
+   "id": 144,
+   "start": 782.05,
+   "end": 786.39,
+   "text": " Tanpa penjelasan rinci terkait fungsi atau fitur softwarenya",
+   "temperature": 0.0,
+   "avg_logprob": -0.0888,
+   "compression_ratio": 1.616,
+   "no_speech_prob": 0.0028
+  },
+  {
+   "id": 145,
+   "start": 786.39,
+   "end": 792.93,
+   "text": " Penyebabnya bisa beragam, yang jelas perlu proses communication yang berulang dan efektif",
+   "temperature": 0.0,
+   "avg_logprob": -0.0888,
+   "compression_ratio": 1.616,
+   "no_speech_prob": 0.0028
+  },
+  {
+   "id": 146,
+   "start": 792.93,
+   "end": 796.09,
+   "text": " Untuk bisa mendapatkan requirements yang paling sesuai",
+   "temperature": 0.0,
+   "avg_logprob": -0.0888,
+   "compression_ratio": 1.616,
+   "no_speech_prob": 0.0028
+  },
+  {
+   "id": 147,
+   "start": 796.09,
+   "end": 801.69,
+   "text": " Dalam situasi seperti ini, paradigma prototyping bisa menjadi pendekatan yang sesuai",
+   "temperature": 0.0,
+   "avg_logprob": -0.0674,
+   "compression_ratio": 1.73,
+   "no_speech_prob": 0.0016
+  },
+  {
+   "id": 148,
+   "start": 801.69,
+   "end": 811.19,
+   "text": " Seperti yang terlihat pada gambar, setelah proses communication dilakukan, tim akan dengan cepat melanjutkannya ke proses planning dan juga design atau modeling",
+   "temperature": 0.0,
+   "avg_logprob": -0.0674,
+   "compression_ratio": 1.73,
+   "no_speech_prob": 0.0016
+  },
+  {
+   "id": 149,
+   "start": 811.19,
+   "end": 815.01,
+   "text": " Dan setelahnya, prototipe dari software tersebut dikembangkan",
+   "temperature": 0.0,
+   "avg_logprob": -0.0674,
+   "compression_ratio": 1.73,
+   "no_speech_prob": 0.0016
+  },
+  {
+   "id": 150,
+   "start": 815.01,
+   "end": 825.43,
+   "text": " Prototipe ini kemudian ditunjukkan kepada pengguna, mereka kemudian diminta untuk menilai apakah requirement yang mereka maksud sudah dipenuhi oleh prototipe tersebut",
+   "temperature": 0.0,
+   "avg_logprob": -0.0674,
+   "compression_ratio": 1.73,
+   "no_speech_prob": 0.0016
+  },
+  {
+   "id": 151,
+   "start": 825.43,
+   "end": 831.21,
+   "text": " Idealnya prototipe ini berperan sebagai alat untuk mengidentifikasi software requirement",
+   "temperature": 0.0,
+   "avg_logprob": -0.068,
+   "compression_ratio": 1.649,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 152,
+   "start": 831.21,
+   "end": 837.95,
+   "text": " Seringkali dengan membuat prototipe, pengguna lebih bisa membayangkan seperti apa sistem yang mereka butuhkan",
+   "temperature": 0.0,
+   "avg_logprob": -0.068,
+   "compression_ratio": 1.649,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 153,
+   "start": 837.95,
+   "end": 843.61,
+   "text": " Dan kebutuhan atau requirement itulah yang kemudian harus dipenuhi pada software yang sebenarnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.068,
+   "compression_ratio": 1.649,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 154,
+   "start": 843.61,
+   "end": 849.65,
+   "text": " Model proses prototyping ini juga memiliki permasalahan atau tantangan",
+   "temperature": 0.0,
+   "avg_logprob": -0.068,
+   "compression_ratio": 1.649,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 155,
+   "start": 849.65,
+   "end": 855.45,
+   "text": " Ingat bahwa prototipe yang dihasilkan di sini bukanlah produk hasil yang sudah siap digunakan.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0859,
+   "compression_ratio": 1.76,
+   "no_speech_prob": 0.0015
+  },
+  {
+   "id": 156,
+   "start": 856.39,
+   "end": 861.39,
+   "text": " Suatu prototipe atau purwarupa bisa saja memiliki fungsi seperti software aslinya,",
+   "temperature": 0.0,
+   "avg_logprob": -0.0859,
+   "compression_ratio": 1.76,
+   "no_speech_prob": 0.0015
+  },
+  {
+   "id": 157,
+   "start": 861.93,
+   "end": 868.15,
+   "text": " namun karena dikembangkannya dengan cepat, aspek-aspek lain seperti kualitas umumnya belum diperhatikan.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0859,
+   "compression_ratio": 1.76,
+   "no_speech_prob": 0.0015
+  },
+  {
+   "id": 158,
+   "start": 869.05,
+   "end": 871.43,
+   "text": " Inilah yang biasanya menimbulkan permasalahan.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0859,
+   "compression_ratio": 1.76,
+   "no_speech_prob": 0.0015
+  },
+  {
+   "id": 159,
+   "start": 872.01,
+   "end": 874.89,
+   "text": " Permasalahan atau kelemahan utama dari prototyping adalah",
+   "temperature": 0.0,
+   "avg_logprob": -0.0859,
+   "compression_ratio": 1.76,
+   "no_speech_prob": 0.0015
+  },
+  {
+   "id": 160,
+   "start": 875.13,
+   "end": 879.59,
+   "text": " stakeholder sering menganggap prototipe software sebagai versi yang sudah berjalan",
+   "temperature": 0.0,
+   "avg_logprob": -0.0859,
+   "compression_ratio": 1.76,
+   "no_speech_prob": 0.0015
+  },
+  {
+   "id": 161,
+   "start": 879.59,
+   "end": 885.79,
+   "text": " atau produk finalnya, dan tidak menyadari bahwa kualitasnya secara keseluruhan belum terjamin.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0879,
+   "compression_ratio": 1.697,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 162,
+   "start": 886.77,
+   "end": 893.31,
+   "text": " Di satu sisi, sebagai software engineer, kita sering mengimplementasikan software yang mengabaikan banyak aspek,",
+   "temperature": 0.0,
+   "avg_logprob": -0.0879,
+   "compression_ratio": 1.697,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 163,
+   "start": 893.85,
+   "end": 899.19,
+   "text": " misalnya kualitas atau keamanan, demi menghasilkan prototipe yang lebih cepat.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0879,
+   "compression_ratio": 1.697,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 164,
+   "start": 900.09,
+   "end": 907.43,
+   "text": " Akan menjadi masalah apabila tim pengembang lebih fokus pada kecepatan dan menomor duakan aspek lain yang sama pentingnya,",
+   "temperature": 0.0,
+   "avg_logprob": -0.0879,
+   "compression_ratio": 1.697,
+   "no_speech_prob": 0.0003
+  },
+  {
+   "id": 165,
+   "start": 907.43,
+   "end": 914.49,
+   "text": " Apalagi jika stakeholders mengira bahwa prototipe ini adalah bentuk yang hampir selesai dari software yang akan digunakan",
+   "temperature": 0.0,
+   "avg_logprob": -0.0373,
+   "compression_ratio": 1.835,
+   "no_speech_prob": 0.0006
+  },
+  {
+   "id": 166,
+   "start": 914.49,
+   "end": 920.07,
+   "text": " Kunci untuk mengatasi permasalahan tersebut adalah dengan membuat kesepakatan di awal",
+   "temperature": 0.0,
+   "avg_logprob": -0.0373,
+   "compression_ratio": 1.835,
+   "no_speech_prob": 0.0006
+  },
+  {
+   "id": 167,
+   "start": 920.07,
+   "end": 928.03,
+   "text": " Dan semua stakeholders harus setuju bahwa prototipe ini dibuat untuk mendapatkan requirement software versi akhirnya nanti",
+   "temperature": 0.0,
+   "avg_logprob": -0.0373,
+   "compression_ratio": 1.835,
+   "no_speech_prob": 0.0006
+  },
+  {
+   "id": 168,
+   "start": 928.03,
+   "end": 935.21,
+   "text": " Dengan demikian stakeholders paham bahwa masih memerlukan waktu hingga softwarenya benar-benar siap untuk digunakan",
+   "temperature": 0.0,
+   "avg_logprob": -0.0373,
+   "compression_ratio": 1.835,
+   "no_speech_prob": 0.0006
+  },
+  {
+   "id": 169,
+   "start": 935.21,
+   "end": 939.69,
+   "text": " Dan tim pengembang pun punya banyak waktu mengembangkan software dengan selayaknya.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0988,
+   "compression_ratio": 1.856,
+   "no_speech_prob": 0.0001
+  },
+  {
+   "id": 170,
+   "start": 941.69,
+   "end": 945.97,
+   "text": " Berikutnya adalah evolutionary atau spiral model. Ini adalah gambarnya.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0988,
+   "compression_ratio": 1.856,
+   "no_speech_prob": 0.0001
+  },
+  {
+   "id": 171,
+   "start": 946.83,
+   "end": 952.25,
+   "text": " Pada pendekatan ini, software dikembangkan dengan rangkaian versi rilis yang bersifat evolutionary.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0988,
+   "compression_ratio": 1.856,
+   "no_speech_prob": 0.0001
+  },
+  {
+   "id": 172,
+   "start": 953.35,
+   "end": 958.51,
+   "text": " Setiap versi rilis mengikuti aktivitas kerangka kerja yang ditentukan oleh tim pengembang.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0988,
+   "compression_ratio": 1.856,
+   "no_speech_prob": 0.0001
+  },
+  {
+   "id": 173,
+   "start": 959.25,
+   "end": 964.43,
+   "text": " Pada iterasi awal, software yang dirilis mungkin saja masih berbentuk model atau prototipe.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0988,
+   "compression_ratio": 1.856,
+   "no_speech_prob": 0.0001
+  },
+  {
+   "id": 174,
+   "start": 964.43,
+   "end": 970.69,
+   "text": " kemudian berkembang pada iterasi selanjutnya hingga versi terbaik dari software tersebut didapatkan.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0799,
+   "compression_ratio": 1.757,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 175,
+   "start": 971.69,
+   "end": 977.61,
+   "text": " Spiral model ini merupakan pendekatan yang realistis untuk mengembangkan sistem dan software berskala besar.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0799,
+   "compression_ratio": 1.757,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 176,
+   "start": 978.65,
+   "end": 983.57,
+   "text": " Namun sama halnya dengan model proses lain, spiral model juga memiliki permasalahan.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0799,
+   "compression_ratio": 1.757,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 177,
+   "start": 983.83,
+   "end": 991.65,
+   "text": " Permasalahan pada spiral model adalah sulitnya meyakinkan pelanggan atau pengguna bahwa pendekatan ini dapat terukur dan terkendali.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0799,
+   "compression_ratio": 1.757,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 178,
+   "start": 991.65,
+   "end": 997.33,
+   "text": " Sebagian pengguna bisa saja meragukan proses ini karena softwarenya yang berubah-ubah",
+   "temperature": 0.0,
+   "avg_logprob": -0.0859,
+   "compression_ratio": 1.726,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 179,
+   "start": 997.33,
+   "end": 1001.95,
+   "text": " Dan terkadang butuh waktu lama untuk bisa melihat titik akhirnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.0859,
+   "compression_ratio": 1.726,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 180,
+   "start": 1001.95,
+   "end": 1008.62,
+   "text": " Contoh model proses preskriptif yang terakhir adalah unified process model",
+   "temperature": 0.0,
+   "avg_logprob": -0.0859,
+   "compression_ratio": 1.726,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 181,
+   "start": 1008.62,
+   "end": 1011.92,
+   "text": " Ini adalah gambar dari model proses tersebut",
+   "temperature": 0.0,
+   "avg_logprob": -0.0859,
+   "compression_ratio": 1.726,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 182,
+   "start": 1011.92,
+   "end": 1019.7,
+   "text": " Yang menjadi ciri khas dari the unified process ini adalah mengakui pentingnya komunikasi dengan pengguna atau customer",
+   "temperature": 0.0,
+   "avg_logprob": -0.0859,
+   "compression_ratio": 1.726,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 183,
+   "start": 1019.7,
+   "end": 1026.24,
+   "text": " dan juga memilih metode yang disederhanakan untuk menjelaskan sistem dari sudut pandang pengguna.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0827,
+   "compression_ratio": 1.64,
+   "no_speech_prob": 0.0001
+  },
+  {
+   "id": 184,
+   "start": 1027.26,
+   "end": 1031.9,
+   "text": " Tujuannya adalah agar pengguna juga paham tentang model dan rancangan dari software-nya.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0827,
+   "compression_ratio": 1.64,
+   "no_speech_prob": 0.0001
+  },
+  {
+   "id": 185,
+   "start": 1032.94,
+   "end": 1038.5,
+   "text": " Pada The Unified Process Model ini, selain menjalankan proses-proses rekayasa perangkat lenak secara umum,",
+   "temperature": 0.0,
+   "avg_logprob": -0.0827,
+   "compression_ratio": 1.64,
+   "no_speech_prob": 0.0001
+  },
+  {
+   "id": 186,
+   "start": 1038.5,
+   "end": 1043.84,
+   "text": " kita juga secara paralel menjalankan 5 fase yang unik pada Unified Process.",
+   "temperature": 0.0,
+   "avg_logprob": -0.0827,
+   "compression_ratio": 1.64,
+   "no_speech_prob": 0.0001
+  },
+  {
+   "id": 187,
+   "start": 1043.84,
+   "end": 1052.32,
+   "text": " Kelima fase tersebut adalah inception, elaboration, construction, transition, dan juga production",
+   "temperature": 0.0,
+   "avg_logprob": -0.0825,
+   "compression_ratio": 1.807,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 188,
+   "start": 1052.32,
+   "end": 1057.84,
+   "text": " Fase inception melibatkan komunikasi dengan pengguna dalam perencanaan aktivitas",
+   "temperature": 0.0,
+   "avg_logprob": -0.0825,
+   "compression_ratio": 1.807,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 189,
+   "start": 1057.84,
+   "end": 1066.1,
+   "text": " Pada fase elaboration, tim pengembang menggunakan aktivitas-aktivitas komunikasi dan modeling seperti use case dan lain sebagainya",
+   "temperature": 0.0,
+   "avg_logprob": -0.0825,
+   "compression_ratio": 1.807,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 190,
+   "start": 1066.1,
+   "end": 1071.3,
+   "text": " Dengan demikian, pengguna akan paham tentang model requirement dan juga rancangan softwarenya",
+   "temperature": 0.0,
+   "avg_logprob": -0.0825,
+   "compression_ratio": 1.807,
+   "no_speech_prob": 0.0007
+  },
+  {
+   "id": 191,
+   "start": 1071.3,
+   "end": 1078.48,
+   "text": " Selanjutnya adalah fase construction, ini merupakan tahap pengembangan software, misalnya melakukan coding",
+   "temperature": 0.0,
+   "avg_logprob": -0.0738,
+   "compression_ratio": 1.837,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 192,
+   "start": 1078.48,
+   "end": 1085.54,
+   "text": " Lalu ada fase transition, yaitu transisi dari tahap pengembangan software ke tahap implementasi",
+   "temperature": 0.0,
+   "avg_logprob": -0.0738,
+   "compression_ratio": 1.837,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 193,
+   "start": 1085.54,
+   "end": 1089.2,
+   "text": " Misalnya mengeluarkan release candidate atau beta version",
+   "temperature": 0.0,
+   "avg_logprob": -0.0738,
+   "compression_ratio": 1.837,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 194,
+   "start": 1089.2,
+   "end": 1095.68,
+   "text": " Dan terakhir adalah fase production, yaitu penyerahan software kepada pelanggan atau pengguna",
+   "temperature": 0.0,
+   "avg_logprob": -0.0738,
+   "compression_ratio": 1.837,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 195,
+   "start": 1095.68,
+   "end": 1099.04,
+   "text": " Software sudah digunakan dan penggunaannya dipantau",
+   "temperature": 0.0,
+   "avg_logprob": -0.0738,
+   "compression_ratio": 1.837,
+   "no_speech_prob": 0.0009
+  },
+  {
+   "id": 196,
+   "start": 1099.04,
+   "end": 1102.86,
+   "text": " Unified model ini juga bersifat iteratif",
+   "temperature": 0.0,
+   "avg_logprob": -0.0727,
+   "compression_ratio": 1.772,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 197,
+   "start": 1102.86,
+   "end": 1108.2,
+   "text": " Dan sama seperti spiral model, proses deploymentnya menghasilkan software increment",
+   "temperature": 0.0,
+   "avg_logprob": -0.0727,
+   "compression_ratio": 1.772,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 198,
+   "start": 1108.2,
+   "end": 1114.78,
+   "text": " Unified proses model ini sebetulnya berusaha mengambil kebaikan dari model preskriptif secara umum",
+   "temperature": 0.0,
+   "avg_logprob": -0.0727,
+   "compression_ratio": 1.772,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 199,
+   "start": 1114.78,
+   "end": 1118.06,
+   "text": " Dengan model agile yang adaptif terhadap perubahan",
+   "temperature": 0.0,
+   "avg_logprob": -0.0727,
+   "compression_ratio": 1.772,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 200,
+   "start": 1118.06,
+   "end": 1125.74,
+   "text": " Sebagai penutup materi kali ini, mari kita lihat perbandingan antar model yang sudah dibahas tadi",
+   "temperature": 0.0,
+   "avg_logprob": -0.0727,
+   "compression_ratio": 1.772,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 201,
+   "start": 1125.74,
+   "end": 1129.56,
+   "text": " Tabel ini merangkum poin-poin perbandingan antar model",
+   "temperature": 0.0,
+   "avg_logprob": -0.0727,
+   "compression_ratio": 1.772,
+   "no_speech_prob": 0.0002
+  },
+  {
+   "id": 202,
+   "start": 1129.56,
+   "end": 1132.04,
+   "text": " Dilihat dari pro dan kontranya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1121,
+   "compression_ratio": 1.33,
+   "no_speech_prob": 0.0043
+  },
+  {
+   "id": 203,
+   "start": 1132.04,
+   "end": 1136.02,
+   "text": " Pro dapat kita artikan sebagai kekuatan modelnya",
+   "temperature": 0.0,
+   "avg_logprob": -0.1121,
+   "compression_ratio": 1.33,
+   "no_speech_prob": 0.0043
+  },
+  {
+   "id": 204,
+   "start": 1136.02,
+   "end": 1139.8,
+   "text": " Dan kontra adalah kelemahan atau tantangan yang dimiliki oleh",
+   "temperature": 0.0,
+   "avg_logprob": -0.1121,
+   "compression_ratio": 1.33,
+   "no_speech_prob": 0.0043
+  }
+ ]
+}

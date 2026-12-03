@@ -1,0 +1,8 @@
+﻿,nilai
+epoch_lengkap,2
+WER validasi terbaik (%),5.7
+epoch terbaik,0.8
+WER 5 validasi terakhir (%),5.70-6.34
+loss validasi terendah,0.1724
+epoch loss validasi terendah,2.39
+loss validasi terakhir,0.1724

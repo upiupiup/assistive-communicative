@@ -1,0 +1,24 @@
+﻿,nilai
+perangkat pelatihan,NVIDIA L40
+host pelatihan,labkc-l40-debian
+jumlah sesi pelatihan,1
+durasi sesi total (jam),0.78
+waktu langkah latih (jam),0.53
+waktu validasi (jam),0.25
+jumlah validasi,7
+detik per langkah optimizer (median),3.208
+detik per batch maju-mundur (median),0.802
+uji kelayakan: detik per batch maju-mundur,1.849
+puncak VRAM pelatihan dicadangkan (MB),7712
+uji kelayakan: puncak VRAM (MB),3854
+parameter terlatih,15728640
+% terlatih,1.009
+ukuran adapter (MB),60.06
+ukuran model CTranslate2 T3 (MB),2949.1
+status pelatihan,berhenti_dini
+langkah terbaik,200
+epoch terbaik,0.8
+RTF T3,0.1576
+RTF T1-E,0.1619
+VRAM inferensi T3 (MB),3649
+muat model T3 (detik),4.07

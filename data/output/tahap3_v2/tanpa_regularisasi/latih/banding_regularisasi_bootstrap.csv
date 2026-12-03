@@ -1,0 +1,8 @@
+﻿pembanding,selisih_WER_poin,CI95_bawah,CI95_atas,CI memuat 0
+langkah 100,-0.126,-0.351,0.028,True
+langkah 200,-0.014,-0.111,0.071,True
+langkah 300,0.056,-0.141,0.267,True
+langkah 400,0.112,-0.11,0.348,True
+langkah 500,-0.042,-0.326,0.264,True
+langkah 600,0.014,-0.51,0.478,True
+terbaik masing-masing (200 dan 200),-0.014,-0.111,0.071,True

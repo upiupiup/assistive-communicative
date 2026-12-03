@@ -1,0 +1,4 @@
+﻿epoch,langkah_akhir,n_langkah,loss_latih,loss_latih_sd,lengkap,perubahan_loss_%,langkah_validasi,WER_validasi,loss_validasi
+1,251,251,0.40525,0.13871,True,,200.0,5.69709,0.28746
+2,502,251,0.22031,0.09347,True,-45.63439,500.0,6.04703,0.17517
+3,600,98,0.18176,0.09438,False,-17.49954,600.0,6.34099,0.17243

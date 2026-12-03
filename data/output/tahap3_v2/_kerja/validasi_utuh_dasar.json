@@ -1,0 +1,51 @@
+{
+ "nama": "dasar",
+ "model": "large-v3",
+ "device": "cuda",
+ "compute_type": "float16",
+ "parameter": {
+  "language": "id",
+  "task": "transcribe",
+  "beam_size": 5,
+  "temperature": [
+   0.0,
+   0.2,
+   0.4,
+   0.6,
+   0.8,
+   1.0
+  ],
+  "vad_filter": true,
+  "condition_on_previous_text": false,
+  "word_timestamps": false
+ },
+ "ulangan": 1,
+ "rekaman": [
+  {
+   "file_id": "AOK-01",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\audio\\AOK-01.wav",
+   "durasi": 832.234
+  },
+  {
+   "file_id": "APS-02",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\audio\\APS-02.wav",
+   "durasi": 668.41
+  },
+  {
+   "file_id": "JARNIR-05",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\audio\\JARNIR-05.wav",
+   "durasi": 882.014
+  },
+  {
+   "file_id": "RPL-02",
+   "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\audio\\RPL-02.wav",
+   "durasi": 1140.014
+  }
+ ],
+ "pemanasan": {
+  "path": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\processed\\audio\\APS-02.wav",
+  "detik": 120
+ },
+ "arsip_mentah": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\output\\tahap3_v2\\validasi_utuh\\mentah\\dasar",
+ "log_waktu": "C:\\Users\\Aufii\\Documents\\Informatika\\OTHERS\\8. RISET-SKRIPSI\\assistive-communicative\\data\\output\\tahap3_v2\\validasi_utuh\\waktu_transkripsi.jsonl"
+}

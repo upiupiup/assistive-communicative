@@ -1,0 +1,5 @@
+﻿,WER,WER,WER,WER,WER,CER,CER,CER,CER,CER,TTER,TTER,TTER,TTER,TTER,rekaman,segmen_latih
+kode,T1-E,T2,T3,selisih vs T1-E,selisih vs T2,T1-E,T2,T3,selisih vs T1-E,selisih vs T2,T1-E,T2,T3,selisih vs T1-E,selisih vs T2,,
+jalur_acuan,,,,,,,,,,,,,,,,,
+whisper,0.82,5.8,3.34,2.53,-2.46,0.24,3.21,1.45,1.21,-1.76,3.88,9.12,8.32,4.45,-0.8,5,486
+wav2vec2,8.36,12.19,8.13,-0.23,-4.06,3.09,6.04,2.84,-0.25,-3.2,6.99,12.67,7.56,0.57,-5.1,4,515

@@ -1,0 +1,248 @@
+{
+  "tanggal": "2026-12-02T20:45:37",
+  "tahap": "Tahap 3 v2: fine-tuning LoRA dengan konfigurasi revisi",
+  "python": "3.12.4",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "gpu": {
+    "nama": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "vram_total_mb": "6144",
+    "vram_terpakai_mb": "0",
+    "driver": "577.02"
+  },
+  "varian": "large-v3",
+  "kode": "T3",
+  "pembanding": [
+    "T1-E",
+    "T2"
+  ],
+  "pelatihan": {
+    "konfigurasi": {
+      "nama": "T3",
+      "model_id": "openai/whisper-large-v3",
+      "lora": {
+        "r": 32,
+        "alpha": 64,
+        "dropout": 0.05,
+        "target_modules": [
+          "q_proj",
+          "v_proj"
+        ]
+      },
+      "laju_belajar": 1e-05,
+      "epoch": 15,
+      "batch": 1,
+      "akumulasi": 4,
+      "rasio_pemanasan": 0.02,
+      "gradient_checkpointing": true,
+      "seed": 42,
+      "eval_tiap": 100,
+      "eval_langkah_akhir": true,
+      "eval_batch": 8,
+      "maks_token_baru": 440,
+      "adamw": {
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-08,
+        "weight_decay": 0.01
+      },
+      "spec_augment": {
+        "mask_time_prob": 0.05
+      },
+      "patience": 4,
+      "segmen_latih": "data/output/segmen_latih.csv",
+      "audio_dir": "data/processed/segmen_latih",
+      "kamus": "data/processed/kamus_normalisasi.json",
+      "glosarium": "data/processed/glosarium/glosarium_semua.csv",
+      "folder": "data/output/tahap3_v2/latih",
+      "folder_state": "data/output/tahap3_v2/_kerja/state",
+      "perangkat": "cuda"
+    },
+    "rencana": {
+      "segmen_per_langkah": 4,
+      "langkah_per_epoch": 251,
+      "total_langkah": 3765,
+      "langkah_pemanasan": 76,
+      "batch_maju_mundur": 15015
+    },
+    "sidik": "8bdd23c8044f690f",
+    "terbaik": {
+      "langkah": 200,
+      "epoch": 0.796812749003984,
+      "N": 7144,
+      "S": 270,
+      "D": 79,
+      "I": 58,
+      "WER": 0.056970884658454644,
+      "loss_validasi": 0.28746,
+      "detik_eval": 126.6,
+      "sidik": "8bdd23c8044f690f"
+    },
+    "sesi": [
+      {
+        "mulai": "2026-11-16T21:25:35",
+        "selesai": "2026-11-16T22:12:18",
+        "langkah_awal": 0,
+        "langkah_akhir": 600,
+        "status": "berhenti_dini",
+        "durasi_jam": 0.779,
+        "host": "labkc-l40-debian",
+        "platform": "Linux-6.1.0-43-amd64-x86_64-with-glibc2.36",
+        "python": "3.12.4",
+        "torch": "2.4.1+cu121",
+        "CUDA_VISIBLE_DEVICES": "1",
+        "gpu": "NVIDIA L40",
+        "vram_total_mb": 45386,
+        "vram_terpakai_awal_mb": 11566,
+        "vram_puncak_dicadangkan_mb": 7712
+      }
+    ],
+    "metadata_server": "data/output/tahap3_v2/latih/run_meta_latih.json",
+    "pelatihan_pertama": {
+      "folder": "data/output/tahap3/latih",
+      "dijalankan_pada_data_uji": false,
+      "sidik": "282f759eef5a3e9c"
+    }
+  },
+  "konversi": {
+    "T3": {
+      "nama": "T3",
+      "model_id": "openai/whisper-large-v3",
+      "adapter": "data/output/tahap3_v2/latih/adapter_terbaik",
+      "skala_alpha_per_r": [
+        2.0
+      ],
+      "modul_digabung": 192,
+      "selisih_gabung_maks": 0.0,
+      "hf_mb": 2949.5,
+      "ct2_mb": 2949.1,
+      "n_mels": 128,
+      "detik": 30.5,
+      "langkah_adapter": 200
+    },
+    "dasar": {
+      "nama": "dasar",
+      "model_id": "openai/whisper-large-v3",
+      "adapter": null,
+      "hf_mb": 2949.5,
+      "ct2_mb": 2949.1,
+      "n_mels": 128,
+      "detik": 21.2
+    }
+  },
+  "kesetaraan": {
+    "ambang_poin": 0.5,
+    "setara": true,
+    "kontrol_setara": true,
+    "pasangan": [
+      {
+        "model_A": "peft_terbaik",
+        "model_B": "ct2_t3",
+        "peran": "kriteria",
+        "WER_A": 5.6691,
+        "WER_B": 5.7251,
+        "selisih_poin": 0.056,
+        "identik_ternormalisasi_%": 75.8389,
+        "identik_mentah_%": 62.4161,
+        "setara": true
+      },
+      {
+        "model_A": "peft_terbaik",
+        "model_B": "hf_gabung",
+        "peran": "rincian: penggabungan",
+        "WER_A": 5.6691,
+        "WER_B": 5.6691,
+        "selisih_poin": 0.0,
+        "identik_ternormalisasi_%": 100.0,
+        "identik_mentah_%": 100.0,
+        "setara": null
+      },
+      {
+        "model_A": "hf_gabung",
+        "model_B": "ct2_t3",
+        "peran": "rincian: konversi",
+        "WER_A": 5.6691,
+        "WER_B": 5.7251,
+        "selisih_poin": 0.056,
+        "identik_ternormalisasi_%": 75.8389,
+        "identik_mentah_%": 62.4161,
+        "setara": null
+      },
+      {
+        "model_A": "ct2_dasar_systran",
+        "model_B": "ct2_dasar_sendiri",
+        "peran": "kontrol",
+        "WER_A": 6.369,
+        "WER_B": 6.369,
+        "selisih_poin": 0.0,
+        "identik_ternormalisasi_%": 100.0,
+        "identik_mentah_%": 100.0,
+        "setara": true
+      }
+    ]
+  },
+  "validasi_utuh": {
+    "rekaman": [
+      "AOK-01",
+      "APS-02",
+      "JARNIR-05",
+      "RPL-02"
+    ],
+    "pemanasan": {
+      "file_id": "APS-02",
+      "detik": 120
+    },
+    "ulangan": 1,
+    "berkas": "data/output/tahap3_v2/validasi_utuh/metrik_rekaman.csv"
+  },
+  "parameter_decoding": {
+    "language": "id",
+    "task": "transcribe",
+    "beam_size": 5,
+    "temperature": [
+      0.0,
+      0.2,
+      0.4,
+      0.6,
+      0.8,
+      1.0
+    ],
+    "vad_filter": true,
+    "condition_on_previous_text": false,
+    "word_timestamps": false
+  },
+  "compute_type": "float16",
+  "sumber_parameter": "data/output/tahap1/run_meta_tahap1.json",
+  "rtf": {
+    "ulangan": 3,
+    "pemanasan": {
+      "file_id": "APS-05",
+      "detik": 120
+    }
+  },
+  "metrik": {
+    "panjang_blok_detik": 180.0,
+    "ambang_p_blok": 0.001
+  },
+  "kamus": {
+    "status": "terkunci",
+    "tanggal_kunci": "2026-10-13"
+  },
+  "versi_pustaka": {
+    "faster-whisper": "1.2.1",
+    "ctranslate2": "4.7.2",
+    "onnxruntime": "1.26.0",
+    "tokenizers": "0.20.0",
+    "jiwer": "4.0.0",
+    "scipy": "1.17.1",
+    "numpy": "2.0.2",
+    "pandas": "3.0.3",
+    "torch": "2.4.1+cu121",
+    "transformers": "4.45.2",
+    "peft": "0.20.0",
+    "accelerate": "1.14.0",
+    "safetensors": "0.7.0",
+    "soundfile": "0.13.1"
+  }
+}

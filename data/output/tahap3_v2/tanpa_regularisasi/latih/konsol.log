@@ -1,0 +1,32 @@
+[T3-tanpa-reg] 1001 segmen latih, 149 segmen validasi; 251 langkah/epoch x 15 = 3765 langkah optimizer, pemanasan 76
+2026-12-02 08:58:22.855511: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-02 08:58:29.930478: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+=== percobaan 2: USE_TF=0, faulthandler (2026-12-02 08:58:57) ===
+[T3-tanpa-reg] 1001 segmen latih, 149 segmen validasi; 251 langkah/epoch x 15 = 3765 langkah optimizer, pemanasan 76
+C:\Users\Aufii\Documents\Informatika\OTHERS\8. RISET-SKRIPSI\assistive-communicative\.venv\Lib\site-packages\transformers\models\whisper\modeling_whisper.py:599: UserWarning: 1Torch was not compiled with flash attention. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\builder\windows\pytorch\aten\src\ATen\native\transformers\cuda\sdp_utils.cpp:555.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+[T3-tanpa-reg] validasi langkah     0: WER 6.30%, loss 0.3392 (343 detik)
+C:\Users\Aufii\Documents\Informatika\OTHERS\8. RISET-SKRIPSI\assistive-communicative\.venv\Lib\site-packages\peft\utils\save_and_load.py:438: UserWarning: Could not find a config file in openai/whisper-large-v3 - will assume that the vocabulary was not modified.
+  warnings.warn(
+C:\Users\Aufii\Documents\Informatika\OTHERS\8. RISET-SKRIPSI\assistive-communicative\.venv\Lib\site-packages\torch\utils\checkpoint.py:1399: FutureWarning: `torch.cpu.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cpu', args...)` instead.
+  with device_autocast_ctx, torch.cpu.amp.autocast(**cpu_autocast_kwargs), recompute_context:  # type: ignore[attr-defined]
+[T3-tanpa-reg] langkah    50/3765 epoch  1 loss 0.3992 lr 6.45e-06 16.54 detik/langkah, sisa +-17.1 jam
+[T3-tanpa-reg] langkah   100/3765 epoch  1 loss 0.3917 lr 9.94e-06 17.86 detik/langkah, sisa +-18.2 jam
+[T3-tanpa-reg] validasi langkah   100: WER 6.06%, loss 0.3232 (798 detik)  <- terbaik
+[T3-tanpa-reg] langkah   150/3765 epoch  1 loss 0.4332 lr 9.80e-06 16.54 detik/langkah, sisa +-16.6 jam
+[T3-tanpa-reg] langkah   200/3765 epoch  1 loss 0.3505 lr 9.67e-06 20.79 detik/langkah, sisa +-20.6 jam
+[T3-tanpa-reg] validasi langkah   200: WER 5.68%, loss 0.2820 (737 detik)  <- terbaik
+[T3-tanpa-reg] langkah   250/3765 epoch  1 loss 0.3347 lr 9.53e-06 14.32 detik/langkah, sisa +-14.0 jam
+[T3-tanpa-reg] langkah   300/3765 epoch  2 loss 0.2645 lr 9.40e-06 21.23 detik/langkah, sisa +-20.4 jam
+[T3-tanpa-reg] validasi langkah   300: WER 6.16%, loss 0.2067 (575 detik)  [tanpa perbaikan 1/4]
+[T3-tanpa-reg] langkah   350/3765 epoch  2 loss 0.2223 lr 9.26e-06 18.62 detik/langkah, sisa +-17.7 jam
+[T3-tanpa-reg] langkah   400/3765 epoch  2 loss 0.1850 lr 9.12e-06 22.10 detik/langkah, sisa +-20.7 jam
+[T3-tanpa-reg] validasi langkah   400: WER 6.27%, loss 0.1774 (744 detik)  [tanpa perbaikan 2/4]
+[T3-tanpa-reg] langkah   450/3765 epoch  2 loss 0.1712 lr 8.99e-06 13.88 detik/langkah, sisa +-12.8 jam
+[T3-tanpa-reg] langkah   500/3765 epoch  2 loss 0.1786 lr 8.85e-06 11.02 detik/langkah, sisa +-10.0 jam
+[T3-tanpa-reg] validasi langkah   500: WER 6.01%, loss 0.1701 (351 detik)  [tanpa perbaikan 3/4]
+[T3-tanpa-reg] langkah   550/3765 epoch  3 loss 0.1448 lr 8.72e-06 11.06 detik/langkah, sisa +-9.9 jam
+[T3-tanpa-reg] langkah   600/3765 epoch  3 loss 0.1790 lr 8.58e-06 10.85 detik/langkah, sisa +-9.5 jam
+[T3-tanpa-reg] validasi langkah   600: WER 6.35%, loss 0.1673 (452 detik)  [tanpa perbaikan 4/4]
+[T3-tanpa-reg] berhenti dini di langkah 600: 4 evaluasi berturut-turut tanpa WER lebih rendah dari 5.68% (langkah 200)
+[T3-tanpa-reg] berhenti_dini di langkah 600/3765; terbaik WER 5.68% di langkah 200
