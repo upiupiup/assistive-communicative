@@ -1,0 +1,5 @@
+kode,metrik,n_blok,memburuk,sama,membaik,median,lima_blok_teratas_persen_kenaikan
+T2,WER,54,38,11,5,1.98,45.3
+T2,TTER,53,23,23,7,0.0,52.6
+T3,WER,54,29,14,11,0.39,40.1
+T3,TTER,53,16,36,1,0.0,57.4
